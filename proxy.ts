@@ -1,7 +1,21 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import wpIds from '@/data/wp-ids.json';
+import wpRedirects from '@/data/redirects.json';
+import crawlRedirects from '@/data/crawl-redirects.json';
 
 const pageById = wpIds as Record<string, string>;
+
+// The site's redirects (also in next.config.ts), by source path. Used to send
+// a URL with a trailing slash or capitals (/zenfire/blog-egress-door/) straight
+// to the final page in one redirect instead of a chain of two or three, which
+// Google reports as a redirect error.
+type Rule = { source: string; destination: string; permanent: boolean; regex?: boolean };
+const redirectTo = new Map<string, { to: string; status: 301 | 302 }>();
+for (const r of [...(wpRedirects as Rule[]), ...(crawlRedirects as Rule[])]) {
+  if (r.regex || r.source === r.destination) continue;
+  const key = r.source.toLowerCase().replace(/(.)\/+$/, '$1');
+  if (!redirectTo.has(key)) redirectTo.set(key, { to: r.destination, status: r.permanent ? 301 : 302 });
+}
 
 const GONE_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Page removed – ZenTrades</title>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Inter,system-ui,sans-serif;background:#fff;color:#010101;text-align:center;padding:24px}h1{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;margin:0 0 12px}p{color:#5E5853;margin:0 0 28px;font-size:17px}a{display:inline-block;background:#010101;color:#fff;text-decoration:none;padding:14px 24px;border-radius:12px;font-weight:600}a:hover{background:#EE5566}</style></head>
@@ -35,20 +49,23 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // Page URLs are all lowercase, but links and typed URLs often aren't
-  // (/zenHVAC/, /ZenFire/blog/…), and paths are case-sensitive, so those 404.
-  // Send them to the lowercase URL instead. Files keep their case (uploads,
-  // /NFPA.xml): the matcher skips asset folders and anything with an extension.
-  const lower = pathname.toLowerCase();
-  if (lower === pathname) return NextResponse.next();
-  const url = request.nextUrl.clone();
-  url.pathname = lower.length > 1 ? lower.replace(/\/+$/, '') : lower;
-  url.search = search;
-  return NextResponse.redirect(url, 301);
+  // Page URLs are lowercase with no trailing slash, but links and typed URLs
+  // often aren't (/zenHVAC/, /ZenFire/blog/…, WordPress-style /pricing/).
+  // Send them to the clean URL, or, if that URL is itself redirected, straight
+  // to where it redirects, so it is always one hop. Files keep their case
+  // (uploads, /NFPA.xml): the matcher skips asset folders and anything with an
+  // extension.
+  const clean = pathname.length > 1 ? pathname.toLowerCase().replace(/\/+$/, '') || '/' : pathname;
+  const rule = redirectTo.get(clean);
+  if (clean === pathname && !rule) return NextResponse.next();
+  // A plain URL, not a clone of nextUrl: the clone re-adds the trailing slash.
+  const to = rule ? rule.to : clean;
+  const url = /^https?:\/\//.test(to) ? new URL(to) : new URL(to + (to.includes('?') ? '' : search), request.nextUrl.origin);
+  return NextResponse.redirect(url, rule ? rule.status : 301);
 }
 
 export const config = {
-  // The homepage (for shortlinks), and paths with a capital letter outside
-  // asset folders and files.
-  matcher: ['/', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)(?=[^.]*[A-Z])[^.]*)'],
+  // The homepage (for shortlinks), and paths with a capital letter or a
+  // trailing slash, outside asset folders and files.
+  matcher: ['/', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)(?=[^.]*[A-Z])[^.]*)', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)[^.]*/)'],
 };
