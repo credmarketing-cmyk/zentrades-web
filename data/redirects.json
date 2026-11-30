@@ -406,5 +406,11 @@
         "destination": "/field-service-management/blog/get-ein-number-in-florida",
         "permanent": true,
         "regex": false
+    },
+    {
+        "source": "/tools",
+        "destination": "/tool/roi-calculator",
+        "permanent": true,
+        "regex": false
     }
 ]
