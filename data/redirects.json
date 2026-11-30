@@ -19,19 +19,19 @@
     },
     {
         "source": "/tool/hvac-duct-calculator",
-        "destination": "/tools",
+        "destination": "/tool/roi-calculator",
         "permanent": true,
         "regex": false
     },
     {
         "source": "/zenfire/blog/sprinkler-system-cost/3Demo1",
-        "destination": "/zenfire/blog/sprinkler-system-cost/",
+        "destination": "/zenfire/blog/sprinkler-system-cost",
         "permanent": true,
         "regex": false
     },
     {
         "source": "/free-estimate-generator",
-        "destination": "/tool/free-estimate-generator",
+        "destination": "/feature/estimate-proposals",
         "permanent": true,
         "regex": false
     },
@@ -49,19 +49,19 @@
     },
     {
         "source": "/service-price-calculator",
-        "destination": "/tool/service-price-calculator",
+        "destination": "/tool/roi-calculator",
         "permanent": true,
         "regex": false
     },
     {
         "source": "/free-estimate-generator",
-        "destination": "/tool/free-estimate-generator/",
+        "destination": "/feature/estimate-proposals",
         "permanent": true,
         "regex": false
     },
     {
         "source": "/before-after-image-generator",
-        "destination": "/tool/before-after-image-generator",
+        "destination": "/tool/roi-calculator",
         "permanent": true,
         "regex": false
     },
@@ -97,13 +97,13 @@
     },
     {
         "source": "/zenfire/checklist/blog/fire-safety-policy-and-procedure-document-review-checklist",
-        "destination": "/zenfire/checklist/fire-safety-policy-and-procedure-document-review-checklist/",
+        "destination": "/zenfire/checklist/fire-safety-policy-and-procedure-document-review-checklist",
         "permanent": true,
         "regex": false
     },
     {
         "source": "/zenfire/checklist/blog/accuracy-and-compliance-fire-alarms-systems",
-        "destination": "/zenfire/checklist/",
+        "destination": "/zenfire/checklist",
         "permanent": true,
         "regex": false
     },
@@ -344,6 +344,66 @@
     {
         "source": "/zenfire/blog-fire-exit-door-inspection",
         "destination": "/zenfire/blog/fire-exit-door-inspection",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zentrades-pricing-duplicate-92251",
+        "destination": "/pricing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/the-best-service-fusion-alternative-for-electrical-contractors-in-2026-duplicate-110238",
+        "destination": "/zenelectrical/blog/the-best-electrical-contractor-software-in-2026",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog-the-best-electrical-contractor-software-for-us-businesses-in-2026",
+        "destination": "/zenelectrical/blog/the-best-electrical-contractor-software-in-2026",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/10-best-mobile-fire-inspection-software-in-2026-what-you-should-know-before-buying",
+        "destination": "/zenfire/blog/top-10-fire-inspection-software-in-2026",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/residential-fire-sprinklers-system-maintenance",
+        "destination": "/zenfire/blog/fire-sprinklers-maintenance",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/field-service-managemnt/blog/key-insights-from-field-service-conferences",
+        "destination": "/field-service-management/blog/key-insights-from-field-service-conferences",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zt-inventory-management-feature-page-demo",
+        "destination": "/features/inventory-management",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-suppression-system-testing-coordination-with-occupants-checklist-2",
+        "destination": "/zenfire/checklist/fire-suppression-system-testing-coordination-with-occupants-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/upcoming-events-copy",
+        "destination": "/previous-events",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/field-service-management/blog/ein-florida",
+        "destination": "/field-service-management/blog/get-ein-number-in-florida",
         "permanent": true,
         "regex": false
     }

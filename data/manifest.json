@@ -11,7 +11,7 @@
   "type": "page",
   "modified": "2026-08-27T16:48:28+00:00",
   "title": "Test Page | ZenTrades",
-  "noindex": false
+  "noindex": true
  },
  "/independence-day-offer": {
   "file": "independence-day-offer.json",
@@ -25,13 +25,6 @@
   "type": "page",
   "modified": "2026-06-23T14:49:08+00:00",
   "title": "PASS Fire Extinguisher: How to Use One | ZenFire",
-  "noindex": false
- },
- "/zentrades-pricing-duplicate-92251": {
-  "file": "zentrades-pricing-duplicate-92251.json",
-  "type": "page",
-  "modified": "2026-10-15T20:25:08+00:00",
-  "title": "ZenTrades Pricing Plans for Trade Businesses",
   "noindex": false
  },
  "/zentrades-vs-servicetitan": {
@@ -902,13 +895,6 @@
   "title": "All Features: Electrical Contractor Software",
   "noindex": false
  },
- "/zt-inventory-management-feature-page-demo": {
-  "file": "zt-inventory-management-feature-page-demo.json",
-  "type": "page",
-  "modified": "2025-02-21T12:00:58+00:00",
-  "title": "Inventory Management Feature Demo | ZenTrades",
-  "noindex": false
- },
  "/feature/estimate-proposals": {
   "file": "feature__estimate-proposals.json",
   "type": "page",
@@ -1215,7 +1201,7 @@
   "type": "page",
   "modified": "2026-05-20T17:19:16+00:00",
   "title": "Memorial Day Offer for Trade Contractors | ZenTrades",
-  "noindex": false
+  "noindex": true
  },
  "/zenfire/nfpa2024": {
   "file": "zenfire__nfpa2024.json",
@@ -1257,7 +1243,7 @@
   "type": "page",
   "modified": "2025-12-30T19:56:02+00:00",
   "title": "Pricing Calculator Demo | ZenTrades",
-  "noindex": false
+  "noindex": true
  },
  "/ai": {
   "file": "ai.json",
@@ -1570,7 +1556,7 @@
  "/zenfire/blog/understanding-dry-sprinkler-systems-a-practical-guide-for-building-owners": {
   "file": "zenfire__blog__understanding-dry-sprinkler-systems-a-practical-guide-for-building-owners.json",
   "type": "post",
-  "modified": "2026-09-28T14:02:55+00:00",
+  "modified": "2026-11-30T13:35:09+00:00",
   "title": "Dry Sprinkler Systems: Guide for Building Owners",
   "noindex": false
  },
@@ -1642,13 +1628,6 @@
   "type": "post",
   "modified": "2026-09-25T15:54:37+00:00",
   "title": "How to Grow Your HVAC Business in 2026 | ZenHVAC",
-  "noindex": false
- },
- "/zenelectrical/the-best-service-fusion-alternative-for-electrical-contractors-in-2026-duplicate-110238": {
-  "file": "zenelectrical__the-best-service-fusion-alternative-for-electrical-contractors-in-2026-duplicate-110238.json",
-  "type": "post",
-  "modified": "2026-09-25T16:35:18+00:00",
-  "title": "Best Electrical Contractor Software in 2026",
   "noindex": false
  },
  "/zenelectrical/the-best-electrician-app-to-run-your-electrical-business-in-2026": {
@@ -1964,13 +1943,6 @@
   "type": "post",
   "modified": "2026-06-04T12:38:38+00:00",
   "title": "10 Best Mobile Fire Inspection Software in 2026",
-  "noindex": false
- },
- "/zenfire/blog/10-best-mobile-fire-inspection-software-in-2026-what-you-should-know-before-buying": {
-  "file": "zenfire__blog__10-best-mobile-fire-inspection-software-in-2026-what-you-should-know-before-buying.json",
-  "type": "post",
-  "modified": "2026-03-16T14:48:28+00:00",
-  "title": "Mobile Fire Inspection Software: 2026 Buyer Guide",
   "noindex": false
  },
  "/zenfire/blog/real-time-benefits-of-fire-protection-software": {
@@ -3401,13 +3373,6 @@
   "title": "Fire Safety Business Marketing Tips | ZenFire",
   "noindex": false
  },
- "/field-service-managemnt/blog/key-insights-from-field-service-conferences": {
-  "file": "field-service-managemnt__blog__key-insights-from-field-service-conferences.json",
-  "type": "post",
-  "modified": "2025-02-17T14:05:36+00:00",
-  "title": "Field Service Conference Insights for Contractors",
-  "noindex": false
- },
  "/field-seervice-management/blog/understanding-assembly-bill-2257": {
   "file": "field-seervice-management__blog__understanding-assembly-bill-2257.json",
   "type": "post",
@@ -3966,13 +3931,6 @@
   "type": "post",
   "modified": "2025-02-18T14:58:57+00:00",
   "title": "Inspect Point Alternatives With Better Support | ZenFire",
-  "noindex": false
- },
- "/zenfire/blog/residential-fire-sprinklers-system-maintenance": {
-  "file": "zenfire__blog__residential-fire-sprinklers-system-maintenance.json",
-  "type": "post",
-  "modified": "2024-09-30T18:48:45+00:00",
-  "title": "Residential Fire Sprinkler Maintenance | ZenFire",
   "noindex": false
  },
  "/zenplumbing/blog/plumbing-software-in-canada": {
@@ -6360,13 +6318,6 @@
   "type": "post",
   "modified": "2025-01-23T14:51:56+00:00",
   "title": "Equipment Hazard Identification Checklist | ZenFire",
-  "noindex": false
- },
- "/zenfire/checklist/fire-suppression-system-testing-coordination-with-occupants-checklist-2": {
-  "file": "zenfire__checklist__fire-suppression-system-testing-coordination-with-occupants-checklist-2.json",
-  "type": "post",
-  "modified": "2025-12-16T19:39:33+00:00",
-  "title": "Coordinating Suppression Tests With Occupants | ZenFire",
   "noindex": false
  },
  "/zenfire/checklist/fire-alarm-system-periodic-testing-coordination-with-occupant-activities": {
@@ -9001,13 +8952,6 @@
   "title": "California Electrician License: How to Get Certified",
   "noindex": false
  },
- "/field-service-management/blog/ein-florida": {
-  "file": "field-service-management__blog__ein-florida.json",
-  "type": "post",
-  "modified": "2024-12-12T17:54:01+00:00",
-  "title": "How to Get an EIN Number in Florida: Step by Step",
-  "noindex": false
- },
  "/zenplumbing/blog/plumbing-price-book": {
   "file": "zenplumbing__blog__plumbing-price-book.json",
   "type": "post",
@@ -9295,13 +9239,6 @@
   "title": "Previous Events and Trade Shows | ZenTrades",
   "noindex": false
  },
- "/upcoming-events-copy": {
-  "file": "upcoming-events-copy.json",
-  "type": "page",
-  "modified": "2025-05-26T18:34:05+00:00",
-  "title": "Past Field Service Events | ZenTrades",
-  "noindex": false
- },
  "/upcoming-events": {
   "file": "upcoming-events.json",
   "type": "page",
@@ -9342,7 +9279,7 @@
   "type": "page",
   "modified": "2025-06-05T15:45:54+00:00",
   "title": "AI Powered Field Service Management | ZenTrades",
-  "noindex": false
+  "noindex": true
  },
  "/thank-you-webinar": {
   "file": "thank-you-webinar.json",
@@ -11867,7 +11804,7 @@
  "/field-service-management/blog/elevator-maintenance-management-software": {
   "file": "field-service-management__blog__elevator-maintenance-management-software.json",
   "type": "post",
-  "modified": "2026-09-25T15:54:09+00:00",
+  "modified": "2026-11-30T13:35:09+00:00",
   "title": "Elevator Maintenance Management Software Guide",
   "noindex": false
  },

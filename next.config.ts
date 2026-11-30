@@ -14,6 +14,9 @@ const wpBackend = process.env.WP_BACKEND_URL?.replace(/\/$/, '');
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // proxy.ts strips trailing slashes itself, together with any redirect for
+  // the URL, so it takes one hop instead of Next's 308 followed by the 301.
+  skipTrailingSlashRedirect: true,
   // Unknown URLs render app/global-not-found.tsx, which (unlike not-found.tsx)
   // isn't embedded in every page.
   experimental: { globalNotFound: true },
