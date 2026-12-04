@@ -412,5 +412,11 @@
         "destination": "/tool/roi-calculator",
         "permanent": true,
         "regex": false
+    },
+    {
+        "source": "/field-seervice-management/blog/understanding-assembly-bill-2257",
+        "destination": "/field-service-management/blog/understanding-assembly-bill-2257",
+        "permanent": true,
+        "regex": false
     }
 ]

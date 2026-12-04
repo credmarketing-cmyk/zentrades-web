@@ -235,7 +235,7 @@
   "type": "page",
   "modified": "2025-11-17T18:34:28+00:00",
   "title": "ZenHVAC Navigation | ZenTrades",
-  "noindex": false
+  "noindex": true
  },
  "/nfpa-2025": {
   "file": "nfpa-2025.json",
@@ -3371,13 +3371,6 @@
   "type": "post",
   "modified": "2024-12-12T16:36:41+00:00",
   "title": "Fire Safety Business Marketing Tips | ZenFire",
-  "noindex": false
- },
- "/field-seervice-management/blog/understanding-assembly-bill-2257": {
-  "file": "field-seervice-management__blog__understanding-assembly-bill-2257.json",
-  "type": "post",
-  "modified": "2024-09-20T14:02:58+00:00",
-  "title": "Assembly Bill 2257 (AB 2257) Explained for Contractors",
   "noindex": false
  },
  "/zenelectrical/blog/top-features-in-electrician-business-software": {
@@ -11911,6 +11904,13 @@
   "type": "post",
   "modified": "2026-11-24T17:02:32+00:00",
   "title": "Lift Service Software for Modern Elevator Maintenance",
+  "noindex": false
+ },
+ "/field-service-management/blog/understanding-assembly-bill-2257": {
+  "file": "field-service-management__blog__understanding-assembly-bill-2257.json",
+  "type": "post",
+  "modified": "2024-09-20T14:02:58+00:00",
+  "title": "Assembly Bill 2257 (AB 2257) Explained for Contractors",
   "noindex": false
  }
 }
