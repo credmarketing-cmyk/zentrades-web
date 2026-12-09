@@ -418,5 +418,59 @@
         "destination": "/field-service-management/blog/understanding-assembly-bill-2257",
         "permanent": true,
         "regex": false
+    },
+    {
+        "source": "/bookdemo",
+        "destination": "/book-demo",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/how-to-get-massachusetts-electrical-license",
+        "destination": "/zenelectrical/how-to-get-massachusetts-electrical-license",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/how-to-get-maryland-electrical-license",
+        "destination": "/zenelectrical/blog",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/guide-to-electrical-flat-rate-pricing",
+        "destination": "/field-service-management/blog/flat-rate-pricing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/top-5-best-software-for-electrical-contractors-in-2024",
+        "destination": "/zenelectrical/top-5-electrical-contractor-software-options-in-2026",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/compliance-and-improvement-in-fire-safety-policies",
+        "destination": "/zenfire/blog",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-safety-equipment-protective-enclosure-inspection-checklist",
+        "destination": "/zenfire/checklist/inspection-of-fire-alarm-system-enclosures-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/author/abel-dany",
+        "destination": "/author",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-suppression-system-inspection-for-environmental-impact-checklist",
+        "destination": "/zenfire/checklist/fire-suppression-system-inspection-for-environmental-impact-checklist",
+        "permanent": true,
+        "regex": false
     }
 ]
