@@ -21,8 +21,22 @@ const GONE_HTML = `<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Inter,system-ui,sans-serif;background:#fff;color:#010101;text-align:center;padding:24px}h1{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;margin:0 0 12px}p{color:#5E5853;margin:0 0 28px;font-size:17px}a{display:inline-block;background:#010101;color:#fff;text-decoration:none;padding:14px 24px;border-radius:12px;font-weight:600}a:hover{background:#EE5566}</style></head>
 <body><main><h1>This page has been removed</h1><p>The page you’re looking for no longer exists.</p><a href="/">Go to ZenTrades</a></main></body></html>`;
 
+// Spam pages injected while the old WordPress site was hacked (casino
+// "games", fake authors, random /word/word/xxxxxxxxxxxxxxx.htm pages). They
+// never existed on the real site; 410 Gone gets them dropped from Google
+// faster than a 404.
+const SPAM = [/^\/(en\/)?games?\//i, /^\/author\/(w88kyc|ww88)(\/|$)/i, /^\/[a-z]+\/[a-z]+\/[a-z0-9]{12,20}\.htm$/i];
+
+function gone() {
+  return new NextResponse(GONE_HTML, {
+    status: 410,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'public, max-age=3600' },
+  });
+}
+
 export function proxy(request: NextRequest) {
   const { pathname, search, searchParams } = request.nextUrl;
+  if (SPAM.some((re) => re.test(pathname))) return gone();
 
   // WordPress shortlinks (/?p=9704, /?page_id=…, /?attachment_id=…) used to
   // redirect to the post. Here they would just show the homepage, so Google
@@ -41,10 +55,7 @@ export function proxy(request: NextRequest) {
       // Spam posts injected while the old WordPress site was hacked live on
       // in Google's index under these URLs: 410 Gone + noindex gets them
       // dropped faster than a 404.
-      return new NextResponse(GONE_HTML, {
-        status: 410,
-        headers: { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex, nofollow', 'cache-control': 'public, max-age=3600' },
-      });
+      return gone();
     }
     return NextResponse.next();
   }
@@ -65,7 +76,7 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // The homepage (for shortlinks), and paths with a capital letter or a
-  // trailing slash, outside asset folders and files.
-  matcher: ['/', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)(?=[^.]*[A-Z])[^.]*)', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)[^.]*/)'],
+  // The homepage (for shortlinks), paths with a capital letter or a trailing
+  // slash outside asset folders and files, and the spam URL patterns.
+  matcher: ['/', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)(?=[^.]*[A-Z])[^.]*)', '/((?!_next/|api/|wp-content/|wp-includes/|wp-admin/|redesign/)[^.]*/)', '/((?:en/)?games?/.*)', '/author/:path*', '/:a/:b/:file([A-Za-z0-9]+\\.htm)'],
 };
