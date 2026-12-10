@@ -279,5 +279,480 @@
   "testimonial": { "a": "Being able to add job details and notes on the fly? ", "b": "That was a real game changer.", "name": "Sheryl Exler", "role": "Co-owner, EDS" },
   "card": { "title": "How EDS automated its workflow using ZenElectrical", "img": "/wp-content/uploads/2024/05/ChatGPT-Image-May-27-2025-01_04_30-AM.png", "stat": "Days", "statLabel": "to get the team on board" },
   "ctaText": "See how ZenElectrical can sort your scheduling and keep your business moving forward."
+ },
+ "/zenfire/case-study/fire-alarm-services-zen-fire-success-story": {
+  "company": "Fire Alarm Services",
+  "product": "ZenFire",
+  "vertical": "/zenfire",
+  "tag": "Fire & Security",
+  "h1a": "From spreadsheets to ",
+  "h1b": "one source of truth",
+  "h1c": ".",
+  "intro": "How Fire Alarm Services, a commercial fire alarm company that grew from two people to a team of more than 10, replaced spreadsheets with ZenFire and now sees every job and technician in real time.",
+  "heroImg": "/redesign/hero-fire.webp",
+  "heroAlt": "Fire protection technicians at a fire alarm control panel",
+  "facts": [
+   {
+    "k": "Customer",
+    "v": "Fire Alarm Services"
+   },
+   {
+    "k": "Established",
+    "v": "~2015"
+   },
+   {
+    "k": "Team size",
+    "v": "10+ employees"
+   },
+   {
+    "k": "Industry",
+    "v": "Commercial fire alarm systems"
+   },
+   {
+    "k": "Product",
+    "v": "ZenFire"
+   }
+  ],
+  "kpis": [
+   {
+    "n": 10,
+    "suf": "+",
+    "l": "Technicians and staff on one platform"
+   },
+   {
+    "n": 100,
+    "suf": "%",
+    "l": "Project and customer data centralized"
+   },
+   {
+    "text": "Real-time",
+    "l": "Field visibility across all job sites"
+   },
+   {
+    "text": "Zero",
+    "l": "Information falling through the cracks"
+   }
+  ],
+  "person": {
+   "name": "Joanne",
+   "role": "Fire Alarm Services"
+  },
+  "chapters": [
+   {
+    "id": "challenge",
+    "label": "The challenge",
+    "title": "Growth outran the spreadsheet",
+    "body": "As the company took on more customers and several projects per general contractor, there was no reliable way to see which jobs were active, which technicians were on which sites, or whether labor was being estimated accurately. Much of the team wasn’t comfortable with technology, so data often went in the wrong place.",
+    "quote": "It’s one thing to keep things in your head or maybe on a spreadsheet when you have a handful of customers, but as you grow, you have to have a way of managing that work process."
+   },
+   {
+    "id": "solution",
+    "label": "The solution",
+    "title": "Every customer, project and technician in one place",
+    "body": "ZenFire’s live map shows who is in transit and who is on site. Every customer, project and ticket sits in one structure, and the team’s load test form is now a digital form technicians fill out on their phones, feeding straight into submittals and permits. Patient, hands-on support retrained staff and cleaned up the database until it worked.",
+    "quote": "We can actually come and see where everybody is. Are you in transit? Are you actually at this site? I can see on a map, and that really helps us keep everything in front of us."
+   },
+   {
+    "id": "results",
+    "label": "The results",
+    "title": "Organized, and customers notice",
+    "body": "Since adopting ZenFire, Fire Alarm Services has seen a clear shift in how the business runs day to day.",
+    "list": [
+     {
+      "h": "Complete visibility",
+      "t": "A real-time view of every job and every technician."
+     },
+     {
+      "h": "One source of truth",
+      "t": "Records, history, photos and notes ready for every annual inspection."
+     },
+     {
+      "h": "Smoother permits",
+      "t": "Load test data flows from the field into submittals."
+     },
+     {
+      "h": "A real partnership",
+      "t": "Several of their suggestions are now built into ZenFire."
+     }
+    ],
+    "quote": "They’ve definitely noticed that we are more organized. Things are not falling through the cracks."
+   },
+   {
+    "id": "why",
+    "label": "Why it worked",
+    "title": "A platform built for the trade, and support that didn’t give up",
+    "body": "ZenFire gave every customer, project, ticket and technician a clear place to live. What made it stick was customer service: even when data went in wrong and people struggled with the technology, the ZenFire team kept retraining, fixing and rebuilding until it worked.",
+    "quote": "I would say the biggest strength was having that customer service to help our folks. Your patience with us was commendable."
+   }
+  ],
+  "aboutLabel": "About Fire Alarm Services",
+  "about": "Fire Alarm Services is a commercial fire alarm company that has served customers for over a decade, growing from a two-person operation to a team of more than 10. It designs, installs, monitors and services commercial fire alarm systems in line with national, state and local fire codes, for medical facilities, retail spaces, offices and homeowner associations, often alongside general contractors on large projects.",
+  "testimonial": {
+   "a": "The biggest strength of ZenTrades is customer service. ",
+   "b": "We finally have everybody straightened out.",
+   "name": "Joanne",
+   "role": "Fire Alarm Services"
+  },
+  "card": {
+   "title": "How Fire Alarm Services streamlined operations and scaled their team with ZenFire",
+   "img": "/redesign/hero-fire.webp",
+   "stat": "10+",
+   "statLabel": "staff on one platform"
+  },
+  "ctaText": "See how ZenFire can give your fire alarm business one place for every customer, project and technician."
+ },
+ "/case-study/yago-electric-zentrades-success-story": {
+  "company": "Yago Electric",
+  "product": "ZenTrades",
+  "vertical": "/",
+  "tag": "Electrical",
+  "h1a": "Many apps out. ",
+  "h1b": "One schedule",
+  "h1c": " in.",
+  "intro": "How Yago Electric moved scheduling, estimates and billing from several separate apps into ZenTrades and stopped losing track of jobs and quotes.",
+  "heroImg": "/redesign/story-electrician.webp",
+  "heroAlt": "Electrician working at a panel with a tablet",
+  "facts": [
+   {
+    "k": "Customer",
+    "v": "Yago Electric"
+   },
+   {
+    "k": "Owner",
+    "v": "Nicholas Lopez"
+   },
+   {
+    "k": "Industry",
+    "v": "Electrical contracting"
+   },
+   {
+    "k": "Product",
+    "v": "ZenTrades"
+   }
+  ],
+  "kpis": [
+   {
+    "n": 1,
+    "l": "Platform for scheduling, estimates and billing"
+   },
+   {
+    "text": "10/10",
+    "l": "Rating for onboarding support"
+   },
+   {
+    "text": "1 calendar",
+    "l": "For every job, appointment and quote visit"
+   },
+   {
+    "text": "Already",
+    "l": "Recommending ZenTrades to other businesses"
+   }
+  ],
+  "person": {
+   "name": "Nicholas Lopez",
+   "role": "Owner, Yago Electric"
+  },
+  "chapters": [
+   {
+    "id": "challenge",
+    "label": "The challenge",
+    "title": "Three apps, and nothing talked to anything else",
+    "body": "One app handled scheduling, another estimates, another billing, so Nicholas had to keep the full picture in his head. Scheduling hurt most: jobs overlapped, appointments slipped through and quotes never went out. For an electrical contractor, a forgotten quote is lost work.",
+    "quote": "The biggest issue with my company was scheduling. Overlapping jobs, forgetting about appointments, forgetting about jobs, forgetting to go do quotes, all that kind of stuff."
+   },
+   {
+    "id": "solution",
+    "label": "The solution",
+    "title": "One app instead of many",
+    "body": "Scheduling, estimates and billing now sit in one platform, so a booked job, its quote and its invoice come from the same place. Every job, appointment and quote visit is on one calendar, so Nicholas sees what’s booked before he commits to something new. The onboarding team walked him through it step by step.",
+    "quote": "On the first day, there’s definitely a lot to it. But obviously with the training, it got pretty easy."
+   },
+   {
+    "id": "results",
+    "label": "The results",
+    "title": "Early days, and the shift is already clear",
+    "body": "Yago Electric is still early in its time on ZenTrades, but the change is already visible.",
+    "list": [
+     {
+      "h": "Everything in one place",
+      "t": "Scheduling, estimates and billing no longer live in separate apps."
+     },
+     {
+      "h": "A clear schedule",
+      "t": "One calendar tackles the overlaps and missed appointments."
+     },
+     {
+      "h": "A smooth start",
+      "t": "Nicholas rated onboarding support 10 out of 10."
+     }
+    ],
+    "quote": "It’s still learning, but it’s been really good."
+   },
+   {
+    "id": "why",
+    "label": "Why it worked",
+    "title": "Less software, not more",
+    "body": "ZenTrades replaced a pile of separate apps with one platform built around how a trade business runs, and the onboarding team stayed with Nicholas until it clicked. He’s already sending other businesses our way.",
+    "quote": "Would I recommend ZenTrades to other businesses? Yes, I already have."
+   }
+  ],
+  "aboutLabel": "About Yago Electric",
+  "about": "Yago Electric is an electrical contracting business owned and run by Nicholas Lopez. Like many owner-led trade shops, Nicholas handles the work in the field and the work behind it: booking jobs, sending estimates, going out for quotes and getting invoices paid. As the business picked up more work, he needed a better way to run the office side without it taking over his day.",
+  "testimonial": {
+   "a": "I was using multiple applications to do a bunch of different things. ",
+   "b": "ZenTrades pretty much offered one application to do it all in one place.",
+   "name": "Nicholas Lopez",
+   "role": "Owner, Yago Electric"
+  },
+  "card": {
+   "title": "How Yago Electric replaced multiple apps and took control of scheduling with ZenTrades",
+   "img": "/redesign/story-electrician.webp",
+   "stat": "1 app",
+   "statLabel": "instead of many"
+  },
+  "ctaText": "See how ZenTrades can put your scheduling, estimates and billing in one place."
+ },
+ "/case-study/silver-fox-electric-jobber-to-zentrades": {
+  "company": "Silver Fox Electric",
+  "product": "ZenTrades",
+  "vertical": "/",
+  "tag": "Electrical",
+  "h1a": "From Jobber to ZenTrades, and ",
+  "h1b": "a clear view of margins",
+  "h1c": ".",
+  "intro": "Why Silver Fox Electric, a two-person electrical contractor in New Brunswick, left Jobber for ZenTrades to quote and invoice on site and finally see the real cost behind every job.",
+  "heroImg": "/redesign/story-silverfox.webp",
+  "heroAlt": "Electrician using a tablet on site",
+  "facts": [
+   {
+    "k": "Customer",
+    "v": "Silver Fox Electric"
+   },
+   {
+    "k": "Location",
+    "v": "Salisbury, New Brunswick"
+   },
+   {
+    "k": "Established",
+    "v": "~2020"
+   },
+   {
+    "k": "Team size",
+    "v": "Owner plus one electrician"
+   },
+   {
+    "k": "Switched from",
+    "v": "Jobber"
+   },
+   {
+    "k": "Product",
+    "v": "ZenTrades"
+   }
+  ],
+  "kpis": [
+   {
+    "text": "Hassle-free",
+    "l": "Switch from Jobber, QuickBooks included"
+   },
+   {
+    "text": "On site",
+    "l": "Quotes and invoices from the mobile app"
+   },
+   {
+    "text": "Live",
+    "l": "Material cost next to sale price"
+   },
+   {
+    "text": "8.5/10",
+    "l": "Rating, still early in the learning curve"
+   }
+  ],
+  "person": {
+   "name": "Luc",
+   "role": "Owner, Silver Fox Electric"
+  },
+  "chapters": [
+   {
+    "id": "challenge",
+    "label": "The challenge",
+    "title": "Jobber never fit, and quotes went home at night",
+    "body": "Luc found Jobber’s support thin and the pricing kept changing. Other programs were missing what he needed or were far too complicated for a two-person shop. With no way to build quotes in the field, he was finishing them at home after a full day on the tools.",
+    "quote": "When I get home after a day of work, I’m exhausted. I don’t feel like opening a computer and working on the quote when I could have done it right on site."
+   },
+   {
+    "id": "solution",
+    "label": "The solution",
+    "title": "Everything on his phone, at a price that made sense",
+    "body": "Luc’s full supply list lives in the app. On a job he adds materials, adjusts a price if needed and logs his time, then builds the invoice before he leaves. The ZenTrades onboarding team handled the move off Jobber, including the QuickBooks connection.",
+    "quote": "It was all taken care of by you guys. It was basically a hassle-free transition. I’m very happy with switching over. I’d recommend it to anyone."
+   },
+   {
+    "id": "results",
+    "label": "The results",
+    "title": "Prices that finally keep up with costs",
+    "body": "Quoting and invoicing moved to the job site, and one feature changed how Luc prices his work.",
+    "list": [
+     {
+      "h": "Quotes from the job site",
+      "t": "Built, sent and approved on the spot."
+     },
+     {
+      "h": "No missed materials",
+      "t": "Invoices are written at the job with everything in view."
+     },
+     {
+      "h": "Clear margins",
+      "t": "Material cost shown next to the sale price."
+     },
+     {
+      "h": "An honest score",
+      "t": "8.5 out of 10, and his best experience with any program so far."
+     }
+    ],
+    "quote": "Other programs didn’t show you how much you paid for your materials. Seeing that in your platform, you go, oh geez, this is what I used to pay, this is what I paid today. I never adjusted my pricing. I’m losing money over here."
+   },
+   {
+    "id": "why",
+    "label": "Why it worked",
+    "title": "Complete enough to run the business, simple enough for a job site",
+    "body": "ZenTrades put inventory, quoting, invoicing and time tracking in one mobile app, and the onboarding team made the move from Jobber easy. The clear view of margins is what lets a small shop build a solid foundation to grow from.",
+    "quote": "I would definitely make more money with ZenTrades because I can see how much I’m paying for my materials and I can adjust the price right away."
+   }
+  ],
+  "aboutLabel": "About Silver Fox Electric",
+  "about": "Silver Fox Electric is a small electrical contractor run by owner Luc, based in Salisbury, NB and serving the Greater Moncton Area, including Moncton, Riverview, Dieppe, Salisbury and Petitcodiac. It handles residential maintenance, upgrades, renovations, new construction and troubleshooting, plus commercial maintenance, replacements and small upgrades. After trying a bigger crew, Luc scaled back to himself and one electrician to keep quality high while sales keep growing.",
+  "testimonial": {
+   "a": "I feel like this is a very complete program that anybody can use. ",
+   "b": "Everything is right in my hand on my mobile app.",
+   "name": "Luc",
+   "role": "Owner, Silver Fox Electric"
+  },
+  "card": {
+   "title": "How Silver Fox Electric switched from Jobber to ZenTrades and took control of its margins",
+   "img": "/redesign/story-silverfox.webp",
+   "stat": "8.5/10",
+   "statLabel": "best experience so far"
+  },
+  "ctaText": "See how ZenTrades can help you quote on site and see the real cost behind every job."
+ },
+ "/zenfire/case-study/hm-mechanical-zenfire-success-story": {
+  "company": "H&M Mechanical",
+  "product": "ZenFire",
+  "vertical": "/zenfire",
+  "tag": "Fire & Security",
+  "h1a": "Pen and paper to ",
+  "h1b": "five-minute reports",
+  "h1c": ".",
+  "intro": "How H&M Mechanical, a Connecticut fire sprinkler company, replaced pen and paper with ZenFire and now sends inspection reports and estimates from the job site in minutes.",
+  "heroImg": "/redesign/zf-hero-tech.webp",
+  "heroAlt": "Fire protection equipment being inspected",
+  "facts": [
+   {
+    "k": "Customer",
+    "v": "H&M Mechanical"
+   },
+   {
+    "k": "Established",
+    "v": "2019"
+   },
+   {
+    "k": "Experience",
+    "v": "20+ years in fire sprinkler work"
+   },
+   {
+    "k": "Industry",
+    "v": "Fire sprinkler installation, inspection and service"
+   },
+   {
+    "k": "Product",
+    "v": "ZenFire"
+   }
+  ],
+  "kpis": [
+   {
+    "n": 5,
+    "suf": " min",
+    "l": "To finish a report and estimate on site"
+   },
+   {
+    "text": "Hours",
+    "l": "Of paperwork cut down to minutes"
+   },
+   {
+    "text": "Anywhere",
+    "l": "Access to customer reports from phone or tablet"
+   },
+   {
+    "text": "10/10",
+    "l": "Rating for onboarding"
+   }
+  ],
+  "person": {
+   "name": "Pablo Romero",
+   "role": "Owner, H&M Mechanical"
+  },
+  "chapters": [
+   {
+    "id": "challenge",
+    "label": "The challenge",
+    "title": "Slow paperwork was costing customers",
+    "body": "Every inspection meant filling out the same forms again, and more paperwork came before a customer saw a report or an estimate. When estimates took days or a week, some customers didn’t wait, and Pablo couldn’t resend a report unless he was back at his office computer.",
+    "quote": "I was losing customers because I took a couple of days to get an estimate, or a week or so. Or they would ask for a copy of the report again, and if I wasn’t in the office, I didn’t have access to it."
+   },
+   {
+    "id": "solution",
+    "label": "The solution",
+    "title": "Reports and estimates done before he leaves the building",
+    "body": "Pablo chose ZenFire for its features, a cost that fit his budget and the service he got from the start. He now inspects on his phone or tablet, sends the estimate on site, and pulls up any customer’s report from anywhere. The ZenFire team onboarded him at his own pace.",
+    "quote": "You guys made it very easy. It took me a while because I’m not too tech-savvy. That’s the reason why everything was paper and pen. But even now it saves me so many hours throughout the day."
+   },
+   {
+    "id": "results",
+    "label": "The results",
+    "title": "Days of paperwork down to about five minutes",
+    "body": "What used to take days now gets done on site, and reports are always on hand.",
+    "list": [
+     {
+      "h": "Reports and estimates in minutes",
+      "t": "Done on site in about five minutes."
+     },
+     {
+      "h": "Hours back every day",
+      "t": "Far less paperwork, and quick weekly reviews."
+     },
+     {
+      "h": "No waiting on the office",
+      "t": "Reports and customer details on his phone and tablet."
+     },
+     {
+      "h": "A 10 for onboarding",
+      "t": "Pablo rated onboarding 10 out of 10."
+     }
+    ],
+    "quote": "It simplified the whole process for work to just a couple of minutes at a time instead of a couple of hours."
+   },
+   {
+    "id": "why",
+    "label": "Why it worked",
+    "title": "Simple enough to learn, quick enough for the job site",
+    "body": "ZenFire turned a paper process that dragged on for days into a few taps on a phone. Pablo also got the same attention a much bigger company would get, with help always an email, call or text away, and he has been recommending ZenFire in the trade ever since.",
+    "quote": "I’m big on relationships. Just having that one-to-one relationship, not treating me differently than maybe a bigger company, was really a great experience."
+   }
+  ],
+  "aboutLabel": "About H&M Mechanical",
+  "about": "H&M Mechanical is a fire sprinkler company run by owner Pablo Romero. It covers consulting, design, installation, inspection, service and repair of fire sprinkler systems, plus 24/7 emergency service. Pablo spent more than 20 years in the trade, first with other fire protection companies, before going out on his own in 2019, and has been steadily building up his accounts since.",
+  "testimonial": {
+   "a": "Now it’s just off my cell phone or my tablet. I can do it right there within five minutes. ",
+   "b": "The customer can have an accurate report and an accurate estimate.",
+   "name": "Pablo Romero",
+   "role": "Owner, H&M Mechanical"
+  },
+  "card": {
+   "title": "How H&M Mechanical went from pen and paper to five-minute inspection reports with ZenFire",
+   "img": "/redesign/zf-hero-tech.webp",
+   "stat": "5 min",
+   "statLabel": "per report and estimate"
+  },
+  "ctaText": "See how ZenFire can get your inspection reports and estimates out from the job site."
  }
 }

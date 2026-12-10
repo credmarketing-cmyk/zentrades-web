@@ -409,6 +409,50 @@
   "jsonLd": []
  },
  {
+  "file": "ZenFire Case Study - Pastion v2.dc.html",
+  "name": "CaseStudy",
+  "path": "/zenfire/case-study/fire-alarm-services-zen-fire-success-story",
+  "vertical": "/zenfire",
+  "jsonLd": [],
+  "seo": {
+   "title": "How Fire Alarm Services Scaled Operations With Zen Fire Software",
+   "description": "See how Fire Alarm Services replaced spreadsheets, organized 10+ technicians, and gained complete project visibility using Zen Fire's scheduling, inspection, and tracking tools."
+  }
+ },
+ {
+  "file": "ZenFire Case Study - Pastion v2.dc.html",
+  "name": "CaseStudy",
+  "path": "/case-study/yago-electric-zentrades-success-story",
+  "vertical": "/",
+  "jsonLd": [],
+  "seo": {
+   "title": "How Yago Electric Fixed Scheduling With ZenTrades",
+   "description": "See how Yago Electric moved scheduling, estimates, and billing from several apps into one ZenTrades platform and stopped losing track of jobs."
+  }
+ },
+ {
+  "file": "ZenFire Case Study - Pastion v2.dc.html",
+  "name": "CaseStudy",
+  "path": "/case-study/silver-fox-electric-jobber-to-zentrades",
+  "vertical": "/",
+  "jsonLd": [],
+  "seo": {
+   "title": "Why Silver Fox Electric Switched from Jobber",
+   "description": "See why Silver Fox Electric left Jobber for ZenTrades to quote on site, track material costs, and price every job right."
+  }
+ },
+ {
+  "file": "ZenFire Case Study - Pastion v2.dc.html",
+  "name": "CaseStudy",
+  "path": "/zenfire/case-study/hm-mechanical-zenfire-success-story",
+  "vertical": "/zenfire",
+  "jsonLd": [],
+  "seo": {
+   "title": "How H&M Mechanical Ditched Paper Inspections With ZenFire",
+   "description": "See how H&M Mechanical, a fire sprinkler business, went from pen and paper to ZenFire and now sends inspection reports and estimates in minutes."
+  }
+ },
+ {
   "file": "ZenTrades Case Studies v2.dc.html",
   "name": "CaseStudies",
   "path": "/case-study",
