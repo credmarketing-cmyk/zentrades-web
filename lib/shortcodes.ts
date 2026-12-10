@@ -24,5 +24,11 @@ export function applyShortcodes(body: string, pageTitle: string): string {
       return html;
     })
     .replace(/\[ymc_filter id=['"](\d+)['"]\]/g, (_, id) => renderPostGrid(id));
-  return usesForms ? FORMS_ASSETS + out : out;
+  if (!usesForms) return out;
+  // The HubSpot form in the page's own "Download Now" popup: the checklist's
+  // download gate (/zt-forms.js) sends its leads there. Elementor removes the
+  // popup markup from the page when it loads, so it is passed on here.
+  const popupForm = body.match(/data-elementor-type="popup"[\s\S]*?formId:\s*\\?["']([0-9a-f-]{36})/)?.[1];
+  const formAttr = popupForm ? `<span hidden data-zt-download-form="${popupForm}"></span>` : '';
+  return FORMS_ASSETS + formAttr + out;
 }
