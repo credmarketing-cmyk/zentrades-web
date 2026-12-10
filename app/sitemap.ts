@@ -4,7 +4,7 @@ import designPages from '@/components/redesign/pages.json';
 
 // Pages built in React only (no WordPress data in the manifest); redesigned
 // pages at new URLs (components/redesign/pages.json) are added too.
-const EXTRA_PAGES = ['/black-friday'];
+const EXTRA_PAGES = ['/black-friday', '/year-end-offer'];
 
 const PRIORITY: Record<string, number> = { home: 1, page: 0.8, post: 0.6, category: 0.4, post_tag: 0.3 };
 
