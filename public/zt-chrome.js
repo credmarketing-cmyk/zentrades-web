@@ -13,9 +13,12 @@
       st.hidden = !on;
     });
   });
+  document.querySelectorAll('[data-zt-xmas]').forEach(function (el) {
+    if (now > Date.parse(el.getAttribute('data-end'))) el.remove();
+  });
   var season = document.querySelector('[data-zt-season]');
   if (season && now > Date.parse(season.getAttribute('data-end'))) {
-    document.querySelectorAll('.zt-hat').forEach(function (h) {
+    document.querySelectorAll('.zt-hat, [data-zt-xmas]').forEach(function (h) {
       h.remove();
     });
     season = null;

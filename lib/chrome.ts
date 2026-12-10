@@ -211,7 +211,22 @@ const PROMO = {
     { until: '2027-01-10T23:59:59-05:00', tag: 'New Year offer', text: '50% off your first 3 months', long: ' · Sign before January 10', go: 'Claim 50% off →' },
   ],
 };
-const STAR = '<svg class="star" viewBox="-10 -10 20 20" aria-hidden="true"><polygon points="0,-9 2,-2 9,0 2,2 0,9 -2,2 -9,0 -2,-2" fill="#E9CF8E"/></svg>';
+// A small Christmas tree whose lights twinkle and whose star glows; it sways a little.
+const LIGHTS = ['#F6E3A8', '#EE5566', '#8FD3FF', '#F6E3A8', '#EE5566', '#8FD3FF', '#F6E3A8'];
+function tree(cls: string): string {
+  const pts: [number, number][] = [[12, 15], [19, 19], [9, 24], [16, 28], [23, 31], [7, 34], [14, 37]];
+  const lights = pts
+    .map(([x, y], i) => `<circle class="lt" cx="${x}" cy="${y}" r="1.6" fill="${LIGHTS[i]}" style="animation-delay:${(i * 0.37).toFixed(2)}s"/>`)
+    .join('');
+  return (
+    `<svg class="${cls}" viewBox="0 0 30 46" aria-hidden="true"><g class="sway">` +
+    '<rect x="13" y="38" width="4" height="6" rx="1" fill="#7A4A2A"/>' +
+    '<path d="M15 5 L24 19 H20 L27 29 H22 L29 39 H1 L8 29 H3 L10 19 H6 Z" fill="#2E7D4F"/>' +
+    '<path d="M15 5 L24 19 H20 L27 29 H22 L29 39 H15 Z" fill="#256B42"/>' +
+    `${lights}<polygon class="tstar" points="15,0 16.4,3.2 19.8,3.4 17.2,5.6 18,9 15,7.2 12,9 12.8,5.6 10.2,3.4 13.6,3.2" fill="#F6C94A"/></g></svg>`
+  );
+}
+const STAR = tree('star');
 const PROMO_CSS = `
 .zt-promo, .zt-promo *:not(svg, svg *) { all: revert; box-sizing: border-box; }
 .zt-promo { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 10px 20px;
@@ -221,12 +236,16 @@ const PROMO_CSS = `
 .zt-promo, .zt-promo span, .zt-promo:hover, .zt-promo:visited { color: #F4EBDC !important; text-decoration: none; }
 .zt-promo .tag { background: #1F5640; color: #F6E3A8 !important; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .zt-promo .go { color: #F6E3A8 !important; text-decoration: underline !important; text-underline-offset: 3px; font-weight: 800; white-space: nowrap; }
-.zt-promo .star { width: 14px; height: 14px; flex-shrink: 0; animation: zt-twinkle 2.4s ease-in-out infinite; }
-.zt-promo .star:last-of-type { animation-delay: 1.2s; }
+.zt-promo .star { width: 15px; height: 23px; flex-shrink: 0; margin: -4px 0; }
 .zt-promo [data-stage][hidden] { display: none !important; }
-@keyframes zt-twinkle { 0%, 100% { opacity: .35; transform: scale(.8) rotate(0deg); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
+@keyframes zt-twinkle { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+@keyframes zt-sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes zt-glow { 0%, 100% { filter: drop-shadow(0 0 0 #F6C94A); } 50% { filter: drop-shadow(0 0 3px #F6C94A); } }
+.zt-promo .lt, .zt-ft .zt-trees .lt { animation: zt-twinkle 1.6s ease-in-out infinite; }
+.zt-promo .sway, .zt-ft .zt-trees .sway { transform-box: view-box; transform-origin: 50% 100%; animation: zt-sway 5s ease-in-out infinite; }
+.zt-promo .tstar, .zt-ft .zt-trees .tstar { animation: zt-glow 2.4s ease-in-out infinite; }
 @media (max-width: 640px) { .zt-promo { font-size: 13px; gap: 6px 8px; padding: 9px 14px; } .zt-promo .long, .zt-promo .star { display: none; } }
-@media (prefers-reduced-motion: reduce) { .zt-promo .star { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .zt-promo .lt, .zt-promo .sway, .zt-promo .tstar, .zt-ft .zt-trees * { animation: none !important; } }
 /* Santa hat on the logo */
 .zt-nav .logo { position: relative; }
 .zt-nav .logo .zt-hat { position: absolute; left: -9px; top: -13px; width: 24px; height: 24px; transform: rotate(-24deg); pointer-events: none; }
@@ -283,6 +302,18 @@ export function renderNav(nav: NavData, current: string): string {
 
 // ---------------------------------------------------------------- footer
 
+const TREES_CSS = `
+.zt-ft { position: relative; }
+.zt-ft .zt-trees { position: absolute; top: 22px; right: var(--zt-gutter); display: flex; align-items: flex-end; gap: 4px; pointer-events: none; }
+.zt-ft .zt-trees::after { content: ''; position: absolute; left: -14px; right: -14px; bottom: -3px; height: 5px; border-radius: 999px; background: #E9EEF3; opacity: .9; }
+.zt-ft .zt-trees svg { display: block; height: 52px; width: auto; }
+.zt-ft .zt-trees svg:nth-child(2) { height: 66px; }
+.zt-ft .zt-trees svg:nth-child(2) .sway { animation-delay: -1.7s; }
+.zt-ft .zt-trees svg:nth-child(3) { height: 44px; }
+.zt-ft .zt-trees svg:nth-child(3) .sway { animation-delay: -3.1s; }
+@media (max-width: 640px) { .zt-ft .zt-trees { top: 18px; } .zt-ft .zt-trees svg { height: 40px; } .zt-ft .zt-trees svg:nth-child(2) { height: 52px; } .zt-ft .zt-trees svg:nth-child(3) { height: 34px; } }
+`;
+
 const FOOTER_CSS = `
 .zt-ft, .zt-ft *:not(svg, svg *) { all: revert; box-sizing: border-box; }
 .zt-ft { --zt-gutter: clamp(24px, 6vw, 80px); display: block; background: #010101; color: #fff; padding: 96px var(--zt-gutter) 32px; overflow: hidden;
@@ -327,7 +358,9 @@ export function renderFooter(links: Record<string, string>, vertical: Vertical):
     (c) => `<div class="col"><div class="col-title">${esc(c.title)}</div><ul>${c.links.map((l) => `<li><a ${linkAttrs(H(l))}>${esc(l)}</a></li>`).join('')}</ul></div>`,
   ).join('');
   return (
-    `<footer class="zt-ft" data-zt-footer><style>${FOOTER_CSS}</style><div class="wrap">` +
+    `<footer class="zt-ft" data-zt-footer><style>${FOOTER_CSS}${promoActive() ? TREES_CSS + PROMO_CSS.slice(PROMO_CSS.indexOf('@keyframes zt-twinkle')) : ''}</style>` +
+    (promoActive() ? `<div class="zt-trees" aria-hidden="true" data-zt-xmas data-end="${PROMO.end}">${tree('t')}${tree('t')}${tree('t')}</div>` : '') +
+    `<div class="wrap">` +
     `<div class="news"><p class="news-title">Field service updates,<br>in your inbox.</p>` +
     `<form onsubmit="return false" aria-label="Newsletter"><input type="email" placeholder="you@company.com" aria-label="Email address"><button type="submit">Subscribe</button></form></div>` +
     `<div class="cols">${cols}<div class="card"><div class="stars">★★★★★</div><strong>Recognized by field service businesses nationwide</strong>` +
