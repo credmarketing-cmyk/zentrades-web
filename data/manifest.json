@@ -1220,7 +1220,7 @@
  "/zenfire/blog": {
   "file": "zenfire__blog.json",
   "type": "page",
-  "modified": "2026-11-24T19:55:58+00:00",
+  "modified": "2026-12-10T15:41:48+00:00",
   "title": "ZenFire Blog: Fire Protection and Inspection Tips",
   "noindex": false
  },
@@ -11911,6 +11911,34 @@
   "type": "post",
   "modified": "2024-09-20T14:02:58+00:00",
   "title": "Assembly Bill 2257 (AB 2257) Explained for Contractors",
+  "noindex": false
+ },
+ "/zenfire/blog/asset-tracking-software": {
+  "file": "zenfire__blog__asset-tracking-software.json",
+  "type": "post",
+  "modified": "2026-12-10T15:41:48+00:00",
+  "title": "Asset Tracking Software: Features, Tools and Fire Safety Use",
+  "noindex": false
+ },
+ "/zenfire/blog/asset-management-inspection-software": {
+  "file": "zenfire__blog__asset-management-inspection-software.json",
+  "type": "post",
+  "modified": "2026-12-10T15:41:48+00:00",
+  "title": "Asset Management Inspection Software: Buyer's Guide",
+  "noindex": false
+ },
+ "/zenfire/blog/the-compliance-engine": {
+  "file": "zenfire__blog__the-compliance-engine.json",
+  "type": "post",
+  "modified": "2026-12-10T15:41:48+00:00",
+  "title": "The Compliance Engine: A Guide for Fire Contractors",
+  "noindex": false
+ },
+ "/zenfire/blog/brycer-compliance-engine": {
+  "file": "zenfire__blog__brycer-compliance-engine.json",
+  "type": "post",
+  "modified": "2026-12-10T15:41:48+00:00",
+  "title": "Brycer Compliance Engine: A Contractor's Filing Guide",
   "noindex": false
  }
 }
