@@ -1,10 +1,48 @@
 // Behaviour for the site navigation rendered by lib/chrome.ts: desktop
 // dropdowns (hover, click, keyboard), and the mobile menu.
 (function () {
-  // Offer banner: gone once the offer has ended.
+  // Offer banner: shows the offer's current stage, and is gone (with the
+  // Santa hat and the snow) once the offer has ended.
+  var now = Date.now();
   document.querySelectorAll('[data-zt-promo]').forEach(function (el) {
-    if (Date.now() > Date.parse(el.getAttribute('data-end'))) el.remove();
+    if (now > Date.parse(el.getAttribute('data-end'))) return el.remove();
+    var shown = false;
+    el.querySelectorAll('[data-stage]').forEach(function (st) {
+      var on = !shown && now < Date.parse(st.getAttribute('data-until'));
+      if (on) shown = true;
+      st.hidden = !on;
+    });
   });
+  var season = document.querySelector('[data-zt-season]');
+  if (season && now > Date.parse(season.getAttribute('data-end'))) {
+    document.querySelectorAll('.zt-hat').forEach(function (h) {
+      h.remove();
+    });
+    season = null;
+  }
+  // Light snow: a few slow, faint flakes that never block clicks. Not for
+  // visitors who prefer reduced motion.
+  if (season && !document.querySelector('.zt-snow') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var css = document.createElement('style');
+    css.textContent =
+      '.zt-snow{position:fixed;inset:0;pointer-events:none;z-index:2147483000;overflow:hidden}' +
+      '.zt-snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;box-shadow:0 0 3px rgba(150,170,200,.6);animation:zt-fall linear infinite}' +
+      '@keyframes zt-fall{0%{transform:translate3d(0,-12px,0)}100%{transform:translate3d(var(--dx),105vh,0)}}';
+    document.head.appendChild(css);
+    var snow = document.createElement('div');
+    snow.className = 'zt-snow';
+    snow.setAttribute('aria-hidden', 'true');
+    var n = window.innerWidth < 640 ? 10 : 18;
+    for (var i = 0; i < n; i++) {
+      var f = document.createElement('i');
+      var size = 3 + Math.random() * 4;
+      f.style.cssText =
+        'left:' + (Math.random() * 100).toFixed(1) + '%;width:' + size.toFixed(1) + 'px;height:' + size.toFixed(1) + 'px;opacity:' + (0.35 + Math.random() * 0.4).toFixed(2) +
+        ';--dx:' + ((Math.random() - 0.5) * 120).toFixed(0) + 'px;animation-duration:' + (14 + Math.random() * 14).toFixed(1) + 's;animation-delay:' + (-Math.random() * 28).toFixed(1) + 's';
+      snow.appendChild(f);
+    }
+    document.body.appendChild(snow);
+  }
 
   function init(nav) {
     if (nav.dataset.ready) return;

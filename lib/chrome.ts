@@ -199,28 +199,58 @@ function panelContent(item: NavItem, mobile: boolean, current: string) {
   return `<div class="cols"><div class="groups" style="grid-template-columns:${groupCols}">${groups}</div>${all}</div>${promo}`;
 }
 
-// Site-wide offer banner above the navigation. /zt-chrome.js removes it once
-// the offer has ended (data-end); it is left off the offer page itself.
-const PROMO = { href: '/black-friday', end: '2026-11-30T23:59:59-05:00' };
+// Site-wide offer banner above the navigation, and the season's small touches
+// (a Santa hat on the logo, light snow from /zt-chrome.js). The banner shows the
+// offer's current stage; /zt-chrome.js switches stages and removes everything
+// once the offer has ended (data-end). Left off the offer page itself.
+const PROMO = {
+  href: '/year-end-offer',
+  end: '2027-01-10T23:59:59-05:00',
+  stages: [
+    { until: '2026-12-25T00:00:00-05:00', tag: 'Year-end offer', text: '50% off your first 5 months', long: ' · Sign before Christmas', go: 'Claim 50% off →' },
+    { until: '2027-01-10T23:59:59-05:00', tag: 'New Year offer', text: '50% off your first 3 months', long: ' · Sign before January 10', go: 'Claim 50% off →' },
+  ],
+};
+const STAR = '<svg class="star" viewBox="-10 -10 20 20" aria-hidden="true"><polygon points="0,-9 2,-2 9,0 2,2 0,9 -2,2 -9,0 -2,-2" fill="#E9CF8E"/></svg>';
 const PROMO_CSS = `
 .zt-promo, .zt-promo *:not(svg, svg *) { all: revert; box-sizing: border-box; }
-.zt-promo { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 10px 20px; background: #EE5566; color: #0E0E10;
+.zt-promo { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 10px 20px;
+  background: linear-gradient(90deg, #7E1E1A, #B3302B 50%, #7E1E1A); color: #F4EBDC;
   font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; line-height: 1.35; text-align: center; text-decoration: none; -webkit-font-smoothing: antialiased; }
-.zt-promo:hover { background: #E8475A; }
-.zt-promo, .zt-promo span, .zt-promo:hover, .zt-promo:visited { color: #0E0E10 !important; text-decoration: none; }
-.zt-promo .tag { color: #fff !important; }
-.zt-promo .tag { background: #0E0E10; color: #fff; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.zt-promo .go { text-decoration: underline !important; text-underline-offset: 3px; font-weight: 800; white-space: nowrap; }
-@media (max-width: 640px) { .zt-promo { font-size: 13px; gap: 6px 8px; padding: 9px 14px; } .zt-promo .long { display: none; } }
+.zt-promo:hover { background: linear-gradient(90deg, #6E1916, #A12A26 50%, #6E1916); }
+.zt-promo, .zt-promo span, .zt-promo:hover, .zt-promo:visited { color: #F4EBDC !important; text-decoration: none; }
+.zt-promo .tag { background: #1F5640; color: #F6E3A8 !important; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.zt-promo .go { color: #F6E3A8 !important; text-decoration: underline !important; text-underline-offset: 3px; font-weight: 800; white-space: nowrap; }
+.zt-promo .star { width: 14px; height: 14px; flex-shrink: 0; animation: zt-twinkle 2.4s ease-in-out infinite; }
+.zt-promo .star:last-of-type { animation-delay: 1.2s; }
+.zt-promo [data-stage][hidden] { display: none !important; }
+@keyframes zt-twinkle { 0%, 100% { opacity: .35; transform: scale(.8) rotate(0deg); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
+@media (max-width: 640px) { .zt-promo { font-size: 13px; gap: 6px 8px; padding: 9px 14px; } .zt-promo .long, .zt-promo .star { display: none; } }
+@media (prefers-reduced-motion: reduce) { .zt-promo .star { animation: none; } }
+/* Santa hat on the logo */
+.zt-nav .logo { position: relative; }
+.zt-nav .logo .zt-hat { position: absolute; left: -9px; top: -13px; width: 24px; height: 24px; transform: rotate(-24deg); pointer-events: none; }
+@media (max-width: 480px) { .zt-nav .logo .zt-hat { width: 19px; height: 19px; left: -7px; top: -11px; } }
 `;
+const HAT =
+  '<svg class="zt-hat" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24 C8 12 14 5 22 6 C26 7 28 11 29 15 C26 12 22 11 20 13 C17 16 17 21 18 24 Z" fill="#C8352E"/>' +
+  '<rect x="2" y="22" width="19" height="6" rx="3" fill="#F7F4EE"/><circle cx="29" cy="16" r="3.2" fill="#F7F4EE"/></svg>';
+
+function promoActive(): boolean {
+  return Date.now() <= Date.parse(PROMO.end);
+}
 
 function renderPromo(current: string): string {
-  if (current === PROMO.href || Date.now() > Date.parse(PROMO.end)) return '';
-  return (
-    `<style>${PROMO_CSS}</style><a class="zt-promo" href="${PROMO.href}" data-zt-promo data-end="${PROMO.end}">` +
-    `<span class="tag">Black Friday</span><span>3 extra months free on any 12-month ZenTrades plan<span class="long"> · Ends Cyber Monday, Nov 30</span></span>` +
-    `<span class="go">Claim the deal →</span></a>`
-  );
+  if (current === PROMO.href || !promoActive()) return '';
+  const now = Date.now();
+  const live = PROMO.stages.findIndex((s) => now < Date.parse(s.until));
+  const stages = PROMO.stages
+    .map(
+      (s, i) =>
+        `<span data-stage data-until="${s.until}"${i === live ? '' : ' hidden'}><span class="tag">${s.tag}</span> <span>${s.text}<span class="long">${s.long}</span></span> <span class="go">${s.go}</span></span>`,
+    )
+    .join('');
+  return `<style>${PROMO_CSS}</style><a class="zt-promo" href="${PROMO.href}" data-zt-promo data-end="${PROMO.end}">${STAR}${stages}${STAR}</a>`;
 }
 
 export function renderNav(nav: NavData, current: string): string {
@@ -242,8 +272,8 @@ export function renderNav(nav: NavData, current: string): string {
   const login = nav.login ? `<a class="login" ${linkAttrs(nav.login.href)}>Log in</a>` : '';
   const cta = nav.cta ? `<a class="cta" ${linkAttrs(nav.cta.href)}>${esc(nav.cta.label)} <span aria-hidden="true">→</span></a>` : '';
   return (
-    `<link rel="stylesheet" href="${FONTS}">${renderPromo(current)}<header class="zt-nav" data-zt-nav><style>${NAV_CSS}</style>` +
-    `<div class="bar"><a class="logo" ${linkAttrs(nav.logo.href)} aria-label="Home"><img src="${esc(nav.logo.src)}" alt="${esc(nav.logo.alt)}"></a>` +
+    `<link rel="stylesheet" href="${FONTS}">${renderPromo(current)}${promoActive() && !current.startsWith(PROMO.href) ? `<span hidden data-zt-season data-end="${PROMO.end}"></span>` : ''}<header class="zt-nav" data-zt-nav><style>${NAV_CSS}${promoActive() ? PROMO_CSS.slice(PROMO_CSS.indexOf('/* Santa hat')) : ''}</style>` +
+    `<div class="bar"><a class="logo" ${linkAttrs(nav.logo.href)} aria-label="Home"><img src="${esc(nav.logo.src)}" alt="${esc(nav.logo.alt)}">${promoActive() ? HAT : ''}</a>` +
     `<nav aria-label="Main"><ul class="menu">${menu}</ul></nav>` +
     `<div class="actions">${login}${cta}<button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div>` +
     `<div class="sheet" role="dialog" aria-label="Menu" hidden>${sheet}<div class="sheet-actions">${cta}${login}</div></div>` +
