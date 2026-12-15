@@ -200,11 +200,11 @@ function panelContent(item: NavItem, mobile: boolean, current: string) {
 }
 
 // While the year-end offer runs, the menus' gift card promo shows the offer
-// instead; /zt-chrome.js puts the gift card back once the offer image's
-// deadline (Christmas) has passed (data-end, data-orig-*).
-const OFFER_MENU = { image: '/redesign/year-end-offer-menu.webp', alt: 'Year-end holiday offer: 50% off your first 5 months. Sign before Christmas.', end: '2026-12-25T00:00:00-05:00' };
+// instead; /zt-chrome.js puts the gift card back once the offer has ended
+// (data-end, data-orig-*).
+const OFFER_MENU = { image: '/redesign/year-end-offer-menu.webp', alt: 'Year-end holiday offer: 50% off your first months of ZenTrades.' };
 function offerPromo(orig: NavPromo, mobile: boolean) {
-  return `<a class="promo" href="${PROMO.href}" data-zt-offer data-end="${OFFER_MENU.end}" data-orig-href="${esc(orig.href)}" data-orig-src="${esc(orig.image)}" data-orig-alt="${esc(orig.alt || '')}"><img src="${OFFER_MENU.image}" alt="${esc(OFFER_MENU.alt)}" loading="lazy">${mobile ? '' : '<span class="promo-go">Claim 50% off →</span>'}</a>`;
+  return `<a class="promo" href="${PROMO.href}" data-zt-offer data-end="${PROMO.end}" data-orig-href="${esc(orig.href)}" data-orig-src="${esc(orig.image)}" data-orig-alt="${esc(orig.alt || '')}"><img src="${OFFER_MENU.image}" alt="${esc(OFFER_MENU.alt)}" loading="lazy">${mobile ? '' : '<span class="promo-go">Claim 50% off →</span>'}</a>`;
 }
 
 // Site-wide offer banner above the navigation, and the season's small touches
