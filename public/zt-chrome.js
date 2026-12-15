@@ -13,7 +13,7 @@
       st.hidden = !on;
     });
   });
-  // Menu promo: back to the gift card once the offer image's deadline passed.
+  // Menu promo: back to the gift card once the offer has ended.
   document.querySelectorAll('[data-zt-offer]').forEach(function (el) {
     if (now <= Date.parse(el.getAttribute('data-end'))) return;
     el.setAttribute('href', el.getAttribute('data-orig-href'));
