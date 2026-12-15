@@ -74,7 +74,7 @@ class Logic extends DCLogic {
       navItems, verts, wide, cur: { ...cd, n: String(vi + 1).padStart(2,'0') }, curImg, curAnim, countText: total, ticker, res, more, q: this.state.q, setQ: e => this.setState({ q: e.target.value }), noMatch: more.length === 0, tradeTotal: String(allNames.length),
       footerCols: [
         { title:'Features', links:['Invoicing & Estimates','Online Payments','Schedule & Dispatch','Recurring Inspection','Project Management','Crew Management','Inventory Management','Job Costing','See all features'] },
-        { title:'Verticals', links:['HVAC','Plumbing','Water','Fire','Kitchen','Electrical','Elevator','See all verticals'] },
+        { title:'Verticals', links:['HVAC','Plumbing','Water','Fire','Kitchen','Electrical','Elevator','Pest Control','See all verticals'] },
         { title:'Resources', links:['Calculators','Templates','NFPA Handbook','Checklists','Blog','Forms','Podcast','Guides','See all resources'] },
         { title:'Company', links:['Our Story','Contact Us','Referrals','Events','FAQs','Integrations'] },
       ],

@@ -226,6 +226,14 @@ export function verticalSlugOf(nav: NavData): string | null {
 }
 
 // Keeps nav links pointing at pages that exist (see resolveLink).
+// Pest Control has its own page but no entry in the WordPress menu: add it to
+// the Industry menu's trades group (the one that lists Kitchen and Water).
+function withPestControl(links: NavLink[]): NavLink[] {
+  const isTrades = links.some((l) => /\/trades\/(kitchen|water)/.test(l.href));
+  if (!isTrades || links.some((l) => /pest-control/.test(l.href))) return links;
+  return [...links, { label: 'Pest Control', href: '/pest-control-software' }];
+}
+
 export function repairNav(nav: NavData): NavData {
   const v = verticalSlugOf(nav);
   const fallback = nav.cta?.href ?? '/';
@@ -235,7 +243,7 @@ export function repairNav(nav: NavData): NavData {
     items: nav.items.map((it) => ({
       ...it,
       ...(it.href ? { href: fix(it.href, it.label) } : {}),
-      groups: it.groups.map((g) => ({ ...g, links: g.links.map((l) => ({ ...l, href: fix(l.href, l.label) })) })),
+      groups: it.groups.map((g) => ({ ...g, links: withPestControl(g.links.map((l) => ({ ...l, href: fix(l.href, l.label) }))) })),
       ...(it.all ? { all: { ...it.all, href: fix(it.all.href, it.all.label) } } : {}),
       ...(it.promo ? { promo: { ...it.promo, href: fix(it.promo.href, '') } } : {}),
     })),

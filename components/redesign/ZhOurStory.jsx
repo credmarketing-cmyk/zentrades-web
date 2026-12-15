@@ -98,7 +98,7 @@ class Logic extends DCLogic {
       offices, beliefs,
       footerCols: [
         { title: 'Features', links: ['Invoicing & Estimates','Online Payments','Schedule & Dispatch','Recurring Inspection','Project Management','Crew Management','Inventory Management','Job Costing','See all features'] },
-        { title: 'Verticals', links: ['HVAC','Plumbing','Water','Fire','Kitchen','Electrical','Elevator','See all verticals'] },
+        { title: 'Verticals', links: ['HVAC','Plumbing','Water','Fire','Kitchen','Electrical','Elevator','Pest Control','See all verticals'] },
         { title: 'Resources', links: ['Calculators','Templates','NFPA Handbook','Checklists','Blog','Forms','Podcast','Guides','See all resources'] },
         { title: 'Company', links: ['Our Story','Contact Us','Referrals','Events','FAQs','Integrations'] },
       ],
