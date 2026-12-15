@@ -2,6 +2,7 @@ import { getManifest, loadNotFoundPage, loadPage, renderDocument } from '@/lib/w
 import { applySiteChrome, chromeFromBody } from '@/lib/chrome';
 import { applyBlogTemplate, isArticle } from '@/lib/blog';
 import { applyShortcodes } from '@/lib/shortcodes';
+import { applyDemoLinks } from '@/lib/demo-links';
 import { isWpAsset, stripWpBody } from '@/lib/lean';
 import redesigned from '@/components/redesign/pages.json';
 
@@ -40,6 +41,8 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
     article = body.includes('data-zt-blog');
   }
   body = applyShortcodes(body, page.title);
+  // Every demo button goes to the product's book-demo page.
+  body = applyDemoLinks(body, pathname);
   let withChrome = { ...page, body: applySiteChrome(body, page.path === '/404' ? '/404' : pathname) };
   // A post in the article layout is all our own markup, so it goes without
   // WordPress's theme and plugin CSS and scripts (lib/lean.ts).
