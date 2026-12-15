@@ -291,6 +291,7 @@
   "intro": "How Fire Alarm Services, a commercial fire alarm company that grew from two people to a team of more than 10, replaced spreadsheets with ZenFire and now sees every job and technician in real time.",
   "heroImg": "/redesign/hero-fire.webp",
   "heroAlt": "Fire protection technicians at a fire alarm control panel",
+  "video": {"href": "https://drive.google.com/file/d/11H1xirWezeHHBqvMmeErs-RZm9BD_X5M/view", "title": "Hear it from Joanne", "sub": "Fire Alarm Services · Customer review"},
   "facts": [
    {
     "k": "Customer",
@@ -412,6 +413,7 @@
   "intro": "How Yago Electric moved scheduling, estimates and billing from several separate apps into ZenTrades and stopped losing track of jobs and quotes.",
   "heroImg": "/redesign/story-electrician.webp",
   "heroAlt": "Electrician working at a panel with a tablet",
+  "video": {"href": "https://drive.google.com/file/d/1uXomW8_lndPjB5s1IVpxep_AEFu7IMZY/view", "title": "Hear it from Nicholas", "sub": "Owner · Customer review"},
   "facts": [
    {
     "k": "Customer",
@@ -523,6 +525,7 @@
   "intro": "Why Silver Fox Electric, a two-person electrical contractor in New Brunswick, left Jobber for ZenTrades to quote and invoice on site and finally see the real cost behind every job.",
   "heroImg": "/redesign/story-silverfox.webp",
   "heroAlt": "Electrician using a tablet on site",
+  "video": {"href": "https://drive.google.com/file/d/11pkan6HTDq_BG-B_sqTw4IT7CUzTvlIJ/view", "title": "Hear it from Luc", "sub": "Owner · Customer review"},
   "facts": [
    {
     "k": "Customer",
@@ -646,6 +649,7 @@
   "intro": "How H&M Mechanical, a Connecticut fire sprinkler company, replaced pen and paper with ZenFire and now sends inspection reports and estimates from the job site in minutes.",
   "heroImg": "/redesign/zf-hero-tech.webp",
   "heroAlt": "Fire protection equipment being inspected",
+  "video": {"href": "https://drive.google.com/file/d/1M3nbH64YH_aUXndrVIZr8klznDIzB4nu/view", "title": "Hear it from Pablo", "sub": "Owner · Customer review"},
   "facts": [
    {
     "k": "Customer",
