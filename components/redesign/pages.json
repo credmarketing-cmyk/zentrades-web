@@ -458,5 +458,158 @@
   "path": "/case-study",
   "vertical": "/",
   "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Pest Control.dc.html",
+  "name": "PestControl",
+  "path": "/pest-control-software",
+  "vertical": "/",
+  "jsonLd": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is pest control software?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pest control software helps pest control companies schedule recurring services, dispatch technicians, record inspections, create reports, and invoice customers from one system. It replaces paper forms, spreadsheets, and separate calendar and billing tools.\"}},{\"@type\":\"Question\",\"name\":\"Can I schedule recurring pest control services automatically?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Set up a service plan once, monthly, quarterly, or on a custom schedule, and ZenTrades creates each visit automatically and reminds the customer before the tech arrives.\"}},{\"@type\":\"Question\",\"name\":\"Does ZenTrades work for commercial pest control?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You can manage multiple sites under one customer, keep a full service history per location, and send branded inspection reports after every visit.\"}},{\"@type\":\"Question\",\"name\":\"Can my technicians use it without internet?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The technician app has an offline mode, so techs can complete forms and job details in low-signal areas. Everything syncs once they are back online.\"}},{\"@type\":\"Question\",\"name\":\"Does ZenTrades integrate with QuickBooks?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. ZenTrades syncs invoices, payments, and customers with QuickBooks Online and QuickBooks Desktop. The integration is included in every plan.\"}},{\"@type\":\"Question\",\"name\":\"How much does pest control software cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pricing depends on how many licenses your team needs. Book a demo, and we will give you a quote based on your business.\"}}]}"
+  ],
+  "seo": {
+   "title": "Pest Control Software for Inspections & Service | ZenTrades",
+   "description": "Pest control software that schedules recurring inspections, builds reports on site, and gets you paid. Built for residential and commercial pest pros."
+  }
+ },
+ {
+  "file": "ZenTrades About.dc.html",
+  "name": "About",
+  "path": "/about-us",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Referrals.dc.html",
+  "name": "Referrals",
+  "path": "/referral",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Events.dc.html",
+  "name": "Events",
+  "path": "/events",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Guides.dc.html",
+  "name": "Guides",
+  "path": "/guides",
+  "vertical": "/zenfire",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenFire Forms Library.dc.html",
+  "name": "ZfFormsLibrary",
+  "path": "/zenfire/forms/free-digital-forms",
+  "vertical": "/zenfire",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Testimonials.dc.html",
+  "name": "Testimonials",
+  "path": "/testimonials",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Comparisons.dc.html",
+  "name": "Comparisons",
+  "path": "/zentrades-vs-the-competitors",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades vs FieldEdge.dc.html",
+  "name": "VsFieldEdge",
+  "path": "/zentrades-vs-fieldedge",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades vs BuildOps.dc.html",
+  "name": "VsBuildOps",
+  "path": "/zentrades-vs-buildops",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades vs Jobber.dc.html",
+  "name": "VsJobber",
+  "path": "/zentrades-vs-jobber",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades vs Housecall Pro.dc.html",
+  "name": "VsHousecallPro",
+  "path": "/zentrades-vs-housecall-pro",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades vs ServiceTrade.dc.html",
+  "name": "VsServiceTrade",
+  "path": "/zentrades-vs-service-trade",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades vs ServiceTitan.dc.html",
+  "name": "VsServiceTitan",
+  "path": "/zentrades-vs-servicetitan",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Integrations.dc.html",
+  "name": "Integrations",
+  "path": "/integrations",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades + Stripe Integration.dc.html",
+  "name": "IntStripe",
+  "path": "/integrations/stripe",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades + Stax Integration.dc.html",
+  "name": "IntStax",
+  "path": "/integrations/stax",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades + Gravity Integration.dc.html",
+  "name": "IntGravity",
+  "path": "/integrations/gravity",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenFire + TCE Integration.dc.html",
+  "name": "ZfTce",
+  "path": "/zenfire/the-compliance-engine",
+  "vertical": "/zenfire",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades + QuickBooks Desktop Integration.dc.html",
+  "name": "IntQbDesktop",
+  "path": "/integrations/quickbooksdesktop",
+  "vertical": "/",
+  "jsonLd": []
+ },
+ {
+  "file": "ZenTrades + QuickBooks Online Integration.dc.html",
+  "name": "IntQbOnline",
+  "path": "/integrations/quickbooksonline",
+  "vertical": "/",
+  "jsonLd": []
  }
 ]

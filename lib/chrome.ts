@@ -1,6 +1,6 @@
 import * as cheerio from 'cheerio';
 import type { Element } from 'domhandler';
-import { extractNav, repairNav, resolveLink, verticalSlugOf, type NavData, type NavItem, type NavLink } from '@/lib/nav';
+import { extractNav, repairNav, resolveLink, verticalSlugOf, type NavData, type NavItem, type NavLink, type NavPromo } from '@/lib/nav';
 import { loadPage } from '@/lib/wp';
 import { makeHref } from '@/lib/links';
 
@@ -193,10 +193,18 @@ function panelContent(item: NavItem, mobile: boolean, current: string) {
     .map((g) => `<div>${g.heading ? `<div class="group-head">${esc(g.heading)}</div>` : ''}${linkList(g.links, cols, current)}</div>`)
     .join('');
   const all = item.all ? `<a class="all" ${linkAttrs(item.all.href)}>${esc(item.all.label)} <span aria-hidden="true">→</span></a>` : '';
-  const promo = item.promo
+  const promo = item.promo && promoActive() && /gift-card/i.test(item.promo.image) ? offerPromo(item.promo, mobile) : item.promo
     ? `<a class="promo" ${linkAttrs(item.promo.href)}>${item.promo.image ? `<img src="${esc(item.promo.image)}" alt="${esc(item.promo.alt || item.promo.text || item.label)}" loading="lazy">` : ''}${item.promo.text ? `<span class="promo-text">${esc(item.promo.text)}</span>` : ''}${mobile ? '' : '<span class="promo-go">Learn more →</span>'}</a>`
     : '';
   return `<div class="cols"><div class="groups" style="grid-template-columns:${groupCols}">${groups}</div>${all}</div>${promo}`;
+}
+
+// While the year-end offer runs, the menus' gift card promo shows the offer
+// instead; /zt-chrome.js puts the gift card back once the offer image's
+// deadline (Christmas) has passed (data-end, data-orig-*).
+const OFFER_MENU = { image: '/redesign/year-end-offer-menu.webp', alt: 'Year-end holiday offer: 50% off your first 5 months. Sign before Christmas.', end: '2026-12-25T00:00:00-05:00' };
+function offerPromo(orig: NavPromo, mobile: boolean) {
+  return `<a class="promo" href="${PROMO.href}" data-zt-offer data-end="${OFFER_MENU.end}" data-orig-href="${esc(orig.href)}" data-orig-src="${esc(orig.image)}" data-orig-alt="${esc(orig.alt || '')}"><img src="${OFFER_MENU.image}" alt="${esc(OFFER_MENU.alt)}" loading="lazy">${mobile ? '' : '<span class="promo-go">Claim 50% off →</span>'}</a>`;
 }
 
 // Site-wide offer banner above the navigation, and the season's small touches
