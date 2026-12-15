@@ -13,6 +13,15 @@
       st.hidden = !on;
     });
   });
+  // Menu promo: back to the gift card once the offer image's deadline passed.
+  document.querySelectorAll('[data-zt-offer]').forEach(function (el) {
+    if (now <= Date.parse(el.getAttribute('data-end'))) return;
+    el.setAttribute('href', el.getAttribute('data-orig-href'));
+    var img = el.querySelector('img');
+    if (img) { img.src = el.getAttribute('data-orig-src'); img.alt = el.getAttribute('data-orig-alt'); }
+    var go = el.querySelector('.promo-go');
+    if (go) go.textContent = 'Learn more →';
+  });
   document.querySelectorAll('[data-zt-xmas]').forEach(function (el) {
     if (now > Date.parse(el.getAttribute('data-end'))) el.remove();
   });
