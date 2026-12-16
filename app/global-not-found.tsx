@@ -1,7 +1,7 @@
 import { loadNotFoundPage } from '@/lib/wp';
 import { WpHead } from '@/lib/wp-react';
 import { applySiteChrome } from '@/lib/chrome';
-import { CHATBOT, GOOGLE_TAG_ID, GTAG_INLINE, GTM_INLINE, OFFER_SCRIPT, TRACKING_BODY } from '@/lib/tracking';
+import { CHATBOT, CLARITY_INLINE, GOOGLE_TAG_ID, GTAG_INLINE, GTM_INLINE, OFFER_SCRIPT, TRACKING_BODY } from '@/lib/tracking';
 
 // WordPress's 404 template, with its theme styles, header and footer, for any
 // URL that isn't a page. As a global 404 it renders outside the root layout,
@@ -15,6 +15,7 @@ export default function GlobalNotFound() {
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}`} />
         <script dangerouslySetInnerHTML={{ __html: GTAG_INLINE }} />
         <script dangerouslySetInnerHTML={{ __html: GTM_INLINE }} />
+        <script dangerouslySetInnerHTML={{ __html: CLARITY_INLINE }} />
         <script async src={CHATBOT.src} data-widget-key={CHATBOT.widgetKey} />
         <script defer src={OFFER_SCRIPT} />
       </head>
