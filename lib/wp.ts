@@ -54,11 +54,17 @@ function readJson(file: string) {
 export function loadPage(pathname: string): WpPage | null {
   const entry = getManifest()[pathname];
   if (!entry) return null;
-  return readJson(path.join(DATA_DIR, 'pages', entry.file));
+  return withoutWpClarity(readJson(path.join(DATA_DIR, 'pages', entry.file)));
+}
+
+// Clarity is loaded for every page from lib/tracking.ts; drop the copy All in
+// One SEO printed into the WordPress heads so it doesn't load twice.
+function withoutWpClarity(page: WpPage): WpPage {
+  return { ...page, head: page.head.filter((t) => !(t.tag === 'script' && t.inner.includes('clarity.ms/tag/'))) };
 }
 
 export function loadNotFoundPage(): WpPage {
-  return readJson(path.join(DATA_DIR, '404.json'));
+  return withoutWpClarity(readJson(path.join(DATA_DIR, '404.json')));
 }
 
 // Head tags were saved with a placeholder for the site origin so canonical

@@ -7,6 +7,11 @@
 
 export const GOOGLE_TAG_ID = 'GT-TWZG7JP';
 export const GTM_ID = 'GTM-K229SLJ';
+// Microsoft Clarity project (WordPress added it through All in One SEO, so the
+// pages built after the migration had none). Loaded here for every page; the
+// copy in the crawled WordPress heads is dropped in lib/wp.ts.
+export const CLARITY_ID = 'locs2wtz0v';
+export const CLARITY_INLINE = `(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY_ID}");`;
 // Site-wide promotional popup (public/zt-offer.js); it hides itself once the offer ends.
 export const OFFER_SCRIPT = '/zt-offer.js';
 export const CHATBOT = { src: 'https://chatbot.hiaimate.com/chatbot-widget.js', widgetKey: 'aw_4wyjY-klVZJkz3vFJWG9NtTWTPBTA806' };
@@ -19,6 +24,7 @@ export const TRACKING_HEAD =
   `<script async src="https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}"></script>` +
   `<script>${GTAG_INLINE}</script>` +
   `<script>${GTM_INLINE}</script>` +
+  `<script>${CLARITY_INLINE}</script>` +
   `<script src="${CHATBOT.src}" data-widget-key="${CHATBOT.widgetKey}" async></script>` +
   `<script src="${OFFER_SCRIPT}" defer></script>`;
 
