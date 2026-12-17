@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { SITE_ICONS } from '@/lib/tracking';
 import { loadPage, SITE_URL } from '@/lib/wp';
 import { chromeFromBody, renderFooter, renderNav } from '@/lib/chrome';
 import YearEndOffer from '@/components/redesign/YearEndOffer';
@@ -14,6 +15,7 @@ const FONTS =
   'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap';
 
 export const metadata: Metadata = {
+  icons: SITE_ICONS,
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: SITE_URL + PATH },

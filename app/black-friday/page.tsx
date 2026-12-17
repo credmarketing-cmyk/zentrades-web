@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { SITE_ICONS } from '@/lib/tracking';
 import { loadPage, SITE_URL } from '@/lib/wp';
 import { chromeFromBody, renderFooter, renderNav } from '@/lib/chrome';
 import BlackFriday from '@/components/redesign/BlackFriday';
@@ -14,6 +15,7 @@ const FONTS =
   'https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;700;800&display=swap';
 
 export const metadata: Metadata = {
+  icons: SITE_ICONS,
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: SITE_URL + PATH },
