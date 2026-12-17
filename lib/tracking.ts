@@ -30,3 +30,13 @@ export const TRACKING_HEAD =
 
 /** For right after <body> opens (GTM without JavaScript). */
 export const TRACKING_BODY = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+
+// The site icon WordPress used (Site Identity). The WordPress heads carry these
+// links already; pages built without one (campaign pages) use SITE_ICONS.
+export const SITE_ICONS = {
+  icon: [
+    { url: '/wp-content/uploads/2023/12/cropped-App-Icons-ZT_with-Curve-1-32x32.png', sizes: '32x32', type: 'image/png' },
+    { url: '/wp-content/uploads/2023/12/cropped-App-Icons-ZT_with-Curve-1-192x192.png', sizes: '192x192', type: 'image/png' },
+  ],
+  apple: '/wp-content/uploads/2023/12/cropped-App-Icons-ZT_with-Curve-1-180x180.png',
+};
