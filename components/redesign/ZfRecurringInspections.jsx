@@ -84,10 +84,10 @@ class Logic extends DCLogic {
       desc: { display:'block', fontSize:14, lineHeight:1.6, marginTop:8, color: on ? '#A8A29D' : '#5A5450' } }; });
 
     const flow = [
-      ['Digital Inspection Forms','NFPA forms and your own checklists, filled out on a phone.','/features/inspection-forms',['M7 3h10v18H7z','M10 8h4','M10 12h4','M10 16h2']],
-      ['Inspection Reports','Reports that build themselves from the completed inspection.','/features/inspection-reports',['M6 3h9l4 4v14H6z','M14 3v5h5','M9 13h7','M9 17h5']],
+      ['Digital Inspection Forms','NFPA forms and your own checklists, filled out on a phone.','/zenfire/features/inspection-forms',['M7 3h10v18H7z','M10 8h4','M10 12h4','M10 16h2']],
+      ['Inspection Reports','Reports that build themselves from the completed inspection.','/zenfire/features/inspection-reports',['M6 3h9l4 4v14H6z','M14 3v5h5','M9 13h7','M9 17h5']],
       ['Deficiency Management','Turn what failed into a branded repair quote on the spot.','/zenfire/features/deficiency-management',['M12 3l9 16H3z','M12 10v4','M12 17h.01']],
-      ['Compliance Reporting','Send inspection data straight to The Compliance Engine.','/features/compliance-reporting',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
+      ['Compliance Reporting','Send inspection data straight to The Compliance Engine.','/feature/reports',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
     ].map((f, i) => ({ t:f[0], d:f[1], href:f[2], icon: ico(f[3]), n: String(i + 2).padStart(2,'0') }));
 
     const faqsRaw = [["Can different systems in one building run on different cycles?","Yes. The sprinkler system, the alarm panel, and the extinguishers can each carry their own frequency under the same building record."],["Does it follow NFPA inspection frequencies?","You set the frequency per system, including the weekly, monthly, quarterly, semi-annual, annual, and five-year cycles that NFPA work runs on. What a specific building requires is still your authority having jurisdiction's call."],["What happens if an inspection gets rescheduled?","Move it on the calendar. The next one in the cycle is dated from when the inspection was actually completed, so the schedule does not drift."],["Can I see what is overdue?","Yes. Upcoming and overdue inspections show in one view."],["Can I import my existing inspection schedule?","Yes. Buildings, systems, and their cycles can be imported rather than rebuilt by hand."]];

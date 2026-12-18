@@ -85,7 +85,7 @@ class Logic extends DCLogic {
 
     const flow = [
       ['Recurring Inspections','Every repeat visit created on its own cycle.','/zenfire/features/recurring-inspection',['M21 12a9 9 0 1 1-3-6.7','M21 4v5h-5']],
-      ['Digital Inspection Forms','NFPA forms and your own checklists, filled out on a phone.','/features/inspection-forms',['M7 3h10v18H7z','M10 8h4','M10 12h4','M10 16h2']],
+      ['Digital Inspection Forms','NFPA forms and your own checklists, filled out on a phone.','/zenfire/features/inspection-forms',['M7 3h10v18H7z','M10 8h4','M10 12h4','M10 16h2']],
       ['Inspection Reports','Reports that build themselves from the completed inspection.','/zenfire/features/inspection-reports',['M6 3h9l4 4v14H6z','M14 3v5h5','M9 13h7','M9 17h5']],
       ['Deficiency Management','Turn what failed into a branded repair quote on the spot.','/zenfire/features/deficiency-management',['M12 3l9 16H3z','M12 10v4','M12 17h.01']],
     ].map((f, i) => ({ t:f[0], d:f[1], href:f[2], icon: ico(f[3]), n: String(i + 2).padStart(2,'0') }));

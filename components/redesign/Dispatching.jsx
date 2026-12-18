@@ -86,8 +86,8 @@ class Logic extends DCLogic {
     const flow = [
       ['Scheduling','Build the week on one calendar before the day starts.','/feature/scheduling-and-dispatching',['M4 6h16v14H4z','M4 10h16','M8 3v4','M16 3v4']],
       ['Technician App','Jobs, site history and forms in your crew’s pocket.','/feature/technician-app',['M7 3h10v18H7z','M11 18h2']],
-      ['Recurring Inspections','Compliance work scheduled on its own cycle.','/features/recurring-inspections',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
-      ['Time Cards','Hours captured against the job they belong to.','/features/time-cards',['M12 7v5l3 2','M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9z']],
+      ['Recurring Inspections','Compliance work scheduled on its own cycle.','/feature/recurring-inspection',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
+      ['Time Cards','Hours captured against the job they belong to.','/feature/time-tracking',['M12 7v5l3 2','M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9z']],
     ].map((f, i) => ({ t:f[0], d:f[1], href:f[2], icon: ico(f[3]), n: String(i + 2).padStart(2,'0') }));
 
     const faqsRaw = [["What is field service dispatch software?","It is software that assigns jobs to technicians and tracks them through the day. The office sees who is where and what stage each job is at, and technicians get their next job on a phone instead of a phone call."],["What is the difference between scheduling and dispatching?","Scheduling is planning the work ahead of time: which jobs happen on which day. Dispatching is running it on the day: who goes where next, and what happens when something changes. ZenTrades does both, and they share the same job records."],["Can I see where my technicians are?","Yes, the board shows technician locations so you can send the closest person to an urgent call."],["How do technicians get the job?","It appears in their app with the site address, the customer's history and any notes, and updates straight away if you move it."],["Can I fit an emergency call into a full day?","Yes. Drop it on the board and move whatever it displaces. The technicians affected see the change on their phones right away."]];
