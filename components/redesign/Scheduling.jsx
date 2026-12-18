@@ -57,7 +57,7 @@ class Logic extends DCLogic {
       ['Job scheduling on a drag-and-drop calendar','Move a job by dragging it. See the whole crew by day, week or month, so you know who has room before you promise a customer a time. Set recurring maintenance and inspections once, and they generate on their own cycle.',0,['M4 6h16v14H4z','M4 10h16','M8 3v4','M16 3v4','M8 14h4v3H8z'],'/redesign/f-scheduler-jpg.webp'],
       ['Technician scheduling your crew can see','Every tech opens the app to their own day, in order, with the site address and past job history attached. Change a job in the office, and it updates on their phone, so nobody drives to the wrong building.',2,['M7 3h10v18H7z','M11 18h2'],'/redesign/device-combo.webp'],
       ['Crew scheduling across sites','Assign crews to sites, move people between jobs, and keep longer project work on the same calendar as day-to-day service calls.',-1,['M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2','M10 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8z','M21 20v-2a4 4 0 0 0-3-3.9','M16 4.1a4 4 0 0 1 0 7.8'],'/redesign/f-map-framed.webp'],
-      ['Scheduling and dispatch together','Scheduling sets the week; dispatch runs the day. Send the right tech to the right job and watch the day as it changes.',-1,['M3 12h13','M12 6l6 6-6 6','M21 5v14'],'/redesign/f-dashboard.webp','See field service dispatch software','/features/dispatch'],
+      ['Scheduling and dispatch together','Scheduling sets the week; dispatch runs the day. Send the right tech to the right job and watch the day as it changes.',-1,['M3 12h13','M12 6l6 6-6 6','M21 5v14'],'/redesign/f-dashboard.webp','See field service dispatch software','/feature/dispatching'],
     ];
     const fi = this.state.feat, wide = this.state.vw >= 1000;
     const feats = featDefs.map((f, i) => { const on = i === fi; return { t:f[0], d:f[1], n: String(i + 1).padStart(2,'0'), icon: ico(f[3]), hasLink: f[2] >= 0, hasExt: !!f[5], extLabel: f[5] || '', extHref: f[6] || '#', link:'See this in the demo (Chapter ' + (f[2] + 1) + ')',
@@ -84,10 +84,10 @@ class Logic extends DCLogic {
       desc: { display:'block', fontSize:14, lineHeight:1.6, marginTop:8, color: on ? '#A8A29D' : '#5A5450' } }; });
 
     const flow = [
-      ['Dispatch','Send the right tech and track the day as it moves.','/features/dispatch',['M3 12h13','M12 6l6 6-6 6','M21 5v14']],
+      ['Dispatch','Send the right tech and track the day as it moves.','/feature/dispatching',['M3 12h13','M12 6l6 6-6 6','M21 5v14']],
       ['Technician App','Jobs, site history and forms in your crew’s pocket.','/feature/technician-app',['M7 3h10v18H7z','M11 18h2']],
-      ['Recurring Inspections','Compliance work scheduled on its own cycle.','/features/recurring-inspections',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
-      ['Time Cards','Hours captured against the job they belong to.','/features/time-cards',['M12 7v5l3 2','M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9z']],
+      ['Recurring Inspections','Compliance work scheduled on its own cycle.','/feature/recurring-inspection',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
+      ['Time Cards','Hours captured against the job they belong to.','/feature/time-tracking',['M12 7v5l3 2','M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9z']],
     ].map((f, i) => ({ t:f[0], d:f[1], href:f[2], icon: ico(f[3]), n: String(i + 2).padStart(2,'0') }));
 
     const faqsRaw = [["What is field service scheduling software?","It is software that puts every job, technician, and recurring visit on one calendar, replacing the whiteboard and spreadsheet. The office schedules and dispatches from one screen, and technicians see their jobs on a phone."],["Can I see all my technicians on one calendar?","Yes. View the whole crew by day, week, or month, or filter down to one tech."],["Can I schedule recurring maintenance and inspections?","Yes. Set the frequency once, and each future visit is created automatically on that cycle."],["What happens when a job gets rescheduled?","Drag it to the new slot. The customer record, notes, and history move with it, and the technician sees the change on their phone."]];

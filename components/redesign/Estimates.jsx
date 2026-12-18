@@ -84,8 +84,8 @@ class Logic extends DCLogic {
       desc: { display:'block', fontSize:14, lineHeight:1.6, marginTop:8, color: on ? '#A8A29D' : '#5A5450' } }; });
 
     const flow = [
-      ['Flat Rate Pricebook','Your prices, ready on every estimate.','/features/flat-rate-pricing',['M4 4h10l6 6v10H4z','M8 12h8','M8 16h5']],
-      ['Invoicing','Approved estimates become invoices with nothing re-entered.','/features/invoicing',['M6 3h12v18l-3-2-3 2-3-2-3 2z','M9 8h6','M9 12h6']],
+      ['Flat Rate Pricebook','Your prices, ready on every estimate.','/feature/estimate-proposals',['M4 4h10l6 6v10H4z','M8 12h8','M8 16h5']],
+      ['Invoicing','Approved estimates become invoices with nothing re-entered.','/feature/invoicing',['M6 3h12v18l-3-2-3 2-3-2-3 2z','M9 8h6','M9 12h6']],
       ['Scheduling','Approved work lands on the calendar straight away.','/feature/scheduling-and-dispatching',['M4 6h16v14H4z','M4 10h16','M8 3v4','M16 3v4']],
       ['Technician App','Build and send the estimate from the field.','/feature/technician-app',['M7 3h10v18H7z','M11 18h2']],
     ].map((f, i) => ({ t:f[0], d:f[1], href:f[2], icon: ico(f[3]), n: String(i + 2).padStart(2,'0') }));

@@ -84,7 +84,7 @@ class Logic extends DCLogic {
       desc: { display:'block', fontSize:14, lineHeight:1.6, marginTop:8, color: on ? '#A8A29D' : '#5A5450' } }; });
 
     const flow = [
-      ['Recurring Inspections','Compliance work scheduled on its own cycle.','/features/recurring-inspections',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
+      ['Recurring Inspections','Compliance work scheduled on its own cycle.','/feature/recurring-inspection',['M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z','M9 12l2 2 4-4']],
       ['Estimates','Quote on site from the same customer record.','/feature/estimate-proposals',['M4 4h10l6 6v10H4z','M14 4v6h6','M8 14h8','M8 18h5']],
       ['Technician App','The site’s history in your crew’s pocket.','/feature/technician-app',['M7 3h10v18H7z','M11 18h2']],
       ['Scheduling','Book the next visit straight from the record.','/feature/scheduling-and-dispatching',['M4 6h16v14H4z','M4 10h16','M8 3v4','M16 3v4']],

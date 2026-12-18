@@ -472,5 +472,611 @@
         "destination": "/zenfire/checklist/fire-suppression-system-inspection-for-environmental-impact-checklist",
         "permanent": true,
         "regex": false
+    },
+    {
+        "source": "/zenfire/blog/fire-extinguisher-inspection-log",
+        "destination": "/zenfire/blog/fire-extinguisher-inspection-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/smoke-detector-sensitivity-test-how-to-when-and-benefits",
+        "destination": "/zenfire/blog/fire-alarm-test-requirements",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/commercial-smoke-detector-requirements",
+        "destination": "/zenfire/blog/smoke-detector-requirements",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/michigan-electrician-license",
+        "destination": "/zenelectrical/blog/how-to-become-an-electrician-in-michigan",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/how-to-become-an-electrician-in-2025",
+        "destination": "/zenelectrical/blog/how-to-become-an-electrician",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/electrician-salary-in-the-us",
+        "destination": "/zenelectrical/blog/journeyman-electrician-salary-in-the-united-states",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/osha-fire-extinguisher-requirements",
+        "destination": "/zenfire/blog/nfpa-10-fire-extinguisher-inspection-requirements",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklist",
+        "destination": "/zenfire/checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/faq/fire-inspection-software",
+        "destination": "/zenfire/blog/best-fire-inspection-software",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/time-cards",
+        "destination": "/feature/time-tracking",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/recurring-inspections",
+        "destination": "/feature/recurring-inspection",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/electrical-estimating-software",
+        "destination": "/zenelectrical/blog/electrical-estimation",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/fire-safety-equipment-inspections",
+        "destination": "/zenfire/blog/inspection-frequency-and-record-management-for-fire-safety-equipment",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/integrations/quickbooks",
+        "destination": "/integrations/quickbooksonline",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/georgia-electrical-license",
+        "destination": "/zenelectrical/blog/how-to-become-a-licensed-electrician-in-georgia",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/best-electrician-gloves",
+        "destination": "/zenelectrical/blog/must-have-tools-of-an-electrician",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/time-to-start-an-electrical-company",
+        "destination": "/zenelectrical/blog/how-to-get-your-electrical-contractor-licensing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/the-ultimate-guide-to-electrical-estimation",
+        "destination": "/zenelectrical/blog/electrical-estimation",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/pennsylvania-electrical-license",
+        "destination": "/zenelectrical/blog/how-to-get-your-electrical-contractor-licensing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/electrician-boots",
+        "destination": "/zenelectrical/blog/must-have-tools-of-an-electrician",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/everything-about-portable-fire-extinguishers-nfpa-fire-extinguisher",
+        "destination": "/zenfire/blog/nfpa-10-fire-extinguisher",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/5-year-internal-sprinkler-inspection-the-need-and-benefits",
+        "destination": "/zenfire/blog/annual-fire-sprinkler-inspection",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/inspection-forms",
+        "destination": "/zenfire/features/inspection-forms",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenplumbing/blog/top-6-crm-for-plumbers-and-how-to-choose-the-right-one-for-you",
+        "destination": "/zenplumbing/blog/crm-for-plumbers",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/invoicing",
+        "destination": "/feature/invoicing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/flat-rate-pricing",
+        "destination": "/feature/estimate-proposals",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/dispatch",
+        "destination": "/feature/dispatching",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/private-equity/blog/the-role-of-ai-in-preventive-maintenance",
+        "destination": "/zenfire/private-equity-solutions/blogs/the-role-of-ai-in-preventive-maintenance",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/estimating-and-invoicing",
+        "destination": "/feature/estimating-and-invoicing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/quickbooks-integration",
+        "destination": "/feature/quickbooks-integration",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/scheduling-and-dispatching",
+        "destination": "/feature/scheduling-and-dispatching",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/ohio-electrical-license",
+        "destination": "/zenelectrical/blog/how-to-get-your-ohio-electrical-license",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/2023s-best-crm-for-electrical-contractors-and-why-you-need-it",
+        "destination": "/zenelectrical/blog/the-best-electrical-contractor-software-in-2026",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/how-to-be-an-electrical-contractor-5-easy-steps",
+        "destination": "/zenelectrical/blog/how-to-get-your-electrical-contractor-licensing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/case-study/inland-fire",
+        "destination": "/case-study",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/fire-safety-compliance",
+        "destination": "/zenfire/blog/everything-pros-should-know-about-fire-and-life-safety-inspections",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/fire-safety-policies",
+        "destination": "/zenfire/checklist/fire-safety-policy-review-and-update-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/how-hot-does-a-house-fire-get-causes-and-prevention-tips",
+        "destination": "/zenfire/blog/fire-safety-and-prevention-in-buildings",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/guide-to-fire-hydrant-fire-system",
+        "destination": "/zenfire/blog/guide-to-fire-hydrant-flow-test-kit",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/h/zenfire/blog/fire-safety-in-the-workplace",
+        "destination": "/zenfire/blog/fire-safety-in-the-workplace",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/templates/fire-systems-inspection-invoice",
+        "destination": "/zenfire/templates/fire-systems-inspection-invoice-template",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/uncategorized/blog/fire-alarm-system-component-installation-compliance-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-installation-compliance-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-component-and-device-inventory-accuracy-check",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-and-device-inventory-accuracy-check",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-component-redundancy-check-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-redundancy-check-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-component-vibration-resistance-testing-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-vibration-resistance-testing-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-component-compatibility-and-interchangeability-check",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-compatibility-and-interchangeability-check",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-component-compatibility",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-compatibility",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/nfpa/nfpa-101-2024-handbook",
+        "destination": "/nfpa",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklist/blog/fire-alarm-annunciator-panel-customization-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-annunciator-panel-customization-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-monitoring-service-performance-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-service-performance-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-monitoring-service-response-time-review",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-service-response-time-review",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-monitoring-service-agreement-compliance",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-service-agreement-compliance",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-monitoring-and-alarm-verification-process-review-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-and-alarm-verification-process-review-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-monitoring-and-control-interface-usability-test-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-and-control-interface-usability-test-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklist/blog/fire-command-center-inspection-checklist",
+        "destination": "/zenfire/checklist/fire-command-center-inspection-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklist/blog/fire-command-center-communication-systems-checklist",
+        "destination": "/zenfire/checklist/fire-command-center-communication-systems-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklist/blog/fire-command-center-ergonomics-checklist",
+        "destination": "/zenfire/checklist/fire-command-center-ergonomics-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklist/blog/fire-extinguisher-inspection-checklist",
+        "destination": "/zenfire/checklist/fire-extinguisher-inspection-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/nfpa/nfpa-901-2021-handbook",
+        "destination": "/nfpa",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/testing-of-fire-safety-communication-systems-for-clarity-and-reliability-checklist",
+        "destination": "/zenfire/checklist/fire-safety-communication-system-audit-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-safety-communication-system-audit-checklist",
+        "destination": "/zenfire/checklist/fire-safety-communication-system-audit-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-suppression-system-agent-efficacy-testing-checklist",
+        "destination": "/zenfire/checklist/fire-suppression-system-agent-efficacy-testing-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/nfpa/nfpa-2001-2022-handbook",
+        "destination": "/nfpa",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-safety-equipment-inspection-tag-review-checklist",
+        "destination": "/zenfire/checklist/fire-safety-equipment-inspection-tag-review-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-safety-equipment-inspection-record-accessibility-checklist",
+        "destination": "/zenfire/checklist/fire-safety-equipment-inspection-record-accessibility-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-safety-equipment-inspection-seal-integrity-checklist",
+        "destination": "/zenfire/checklist/fire-safety-equipment-inspection-seal-integrity-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/uncategorized/blog/fire-safety-equipment-inspection-frequency-review",
+        "destination": "/zenfire/checklist/fire-safety-equipment-inspection-frequency-review",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-component-dust-and-debris-inspection",
+        "destination": "/zenfire/checklist/fire-alarm-system-component-dust-and-debris-inspection",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-notification-appliance-location-optimization",
+        "destination": "/zenfire/checklist/fire-alarm-system-notification-appliance-location-optimization",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-wireless-component-battery-life-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-wireless-component-battery-life-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-wireless-signal-strength-and-interference-test-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-wireless-signal-strength-and-interference-test-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/blog/fire-alarm-system-wireless-component-environmental-suitability-check-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-wireless-component-environmental-suitability-check-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/uncategorized/blog/fire-detection-system-coverage-and-detection-zone-optimization-checklist",
+        "destination": "/checklist/blog/fire-detection-system-coverage-and-detection-zone-optimization-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features",
+        "destination": "/zenfire/features/all-feature",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features/zenfire-recurring-inspection",
+        "destination": "/zenfire/features/recurring-inspection",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features/invoicing",
+        "destination": "/zenfire/features/payments",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features/quickbook-intergration",
+        "destination": "/feature/quickbooks-integration",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features/fire-mobile-app",
+        "destination": "/feature/technician-app",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features/callbooking",
+        "destination": "/zenfire/features/scheduling",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/features/reporting",
+        "destination": "/zenfire/features/inspection-reports",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/inspection-point-alternatives",
+        "destination": "/zenfire/blog/inspect-point-software-alternative",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/faq/fire-inspection",
+        "destination": "/zenfire/faq/fire-inspection-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/compliance-reporting",
+        "destination": "/feature/reports",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/inspection-reports",
+        "destination": "/zenfire/features/inspection-reports",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/private-equity/blog/make-your-exit-count-in-field-service-investments",
+        "destination": "/zenfire/private-equity-solutions/blogs/make-your-exit-count-in-field-service-investments",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/private-equity-solutions/blogs/getting-the-most-out-of-tech-in-field-services/zenfire/private-equity-solutions/blogs/getting-the-most-out-of-tech-in-field-services",
+        "destination": "/zenfire/private-equity-solutions/blogs/getting-the-most-out-of-tech-in-field-services",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenhvac/features/hvac-quickbook",
+        "destination": "/feature/quickbooks-integration",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenhvac/features/hvac-scheduling-software",
+        "destination": "/feature/scheduling-and-dispatching",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenplumbing/features/mobile-apps",
+        "destination": "/feature/technician-app",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenplumbing/blog/plumbing-pricing-app",
+        "destination": "/zenplumbing/blog/plumbers-pricing-guide",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/emergency-escape-route-and-exit-compliance-inspection-checklist",
+        "destination": "/zenfire/checklist/fire-escape-inspection-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-extinguisher-inspection-date-checklist",
+        "destination": "/zenfire/checklist/fire-extinguisher-inspection-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/emergency-lighting-function-test-checklist",
+        "destination": "/zenfire/checklist/exit-and-emergency-lighting-functionality-and-placement-check-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-alarm-monitoring-service-agreement-review-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-service-agreement-compliance",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-alarm-monitoring-service-connection-check-checklist",
+        "destination": "/zenfire/checklist/fire-alarm-system-monitoring-service-performance-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-safety-equipment-mounting-height-compliance-checklist",
+        "destination": "/zenfire/checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/fire-hydrant-flow-test-checklist",
+        "destination": "/zenfire/checklist/fire-hydrant-functionality-checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/nfpa-fire-hydrant-color-code",
+        "destination": "/zenfire/blog/why-fire-hydrant-system-works",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/fire-hydrant-history",
+        "destination": "/zenfire/blog/why-fire-hydrant-system-works",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenelectrical/blog/_wp_link_placeholder",
+        "destination": "/zenelectrical/blog",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/new-demo-grid-page-podcast",
+        "destination": "/zenfire/podcast",
+        "permanent": true,
+        "regex": false
     }
 ]
