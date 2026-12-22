@@ -4,11 +4,14 @@ import React from 'react';
 import { DCLogic, makeHref } from './runtime';
 import { submitLead, HS_INDUSTRIES } from '@/lib/hubspot-lead';
 
-// HubSpot forms. Each report's form sends that report's PDF by email
-// (a follow-up email / workflow set up in HubSpot). Until a report has its
-// own form, its downloads go to the newsletter form so no lead is lost.
+// HubSpot forms. Each report's form emails that report's PDF (follow-up
+// email set up in HubSpot). "Join the list" uses the newsletter form.
 const NEWSLETTER_FORM = 'aaa1fdf9-ce18-4553-aa28-a263123d3715';
-const REPORT_FORMS = ['', '', ''];
+const REPORT_FORMS = [
+  '72c36b44-7f0e-43d1-870a-bd8afb034e2f', // Fire and Life Safety Contractor Outlook 2027 Download
+  '7aec3ef4-6416-423c-ad3c-e6e872fdb20b', // AI in the Trades 2027 Download
+  '46e2ab39-b181-4601-ac28-83f65b546570', // 2026 Trades Industry News Recap Download
+];
 const EMPTY = { first: '', last: '', company: '', industry: '', phone: '', email: '' };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
