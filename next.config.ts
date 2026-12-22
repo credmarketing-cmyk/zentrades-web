@@ -67,6 +67,8 @@ const nextConfig: NextConfig = {
       cache('/wp-content/themes/:path*', YEAR),
       cache('/wp-content/uploads/:path*', MONTH),
       cache('/redesign/:path*', MONTH),
+      // Report PDFs are sent by email after the download form; keep them out of search results.
+      { source: '/reports/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] },
     ];
   },
 
