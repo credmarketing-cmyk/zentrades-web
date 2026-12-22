@@ -611,5 +611,20 @@
   "path": "/integrations/quickbooksonline",
   "vertical": "/",
   "jsonLd": []
+ },
+ {
+  "file": "ZenTrades Industry Reports.dc.html",
+  "name": "IndustryReports",
+  "path": "/industry-reports",
+  "vertical": "/",
+  "jsonLd": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"CollectionPage\", \"name\": \"Industry Reports for the Trades\", \"url\": \"https://zentrades.pro/industry-reports\", \"hasPart\": [{\"@type\": \"Article\", \"headline\": \"Fire Protection Contractor Report 2027\", \"url\": \"https://zentrades.pro/industry-reports/fire-protection-contractor-report-2027\"}, {\"@type\": \"Article\", \"headline\": \"AI in the Trades 2027\", \"url\": \"https://zentrades.pro/industry-reports/ai-in-the-trades-2027\"}, {\"@type\": \"Article\", \"headline\": \"2026 Trades Industry News Recap\", \"url\": \"https://zentrades.pro/industry-reports/trades-industry-news-recap-2026\"}]}",
+   "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What are ZenTrades industry reports?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"They’re research reports on the trades industry, covering topics like labor, compliance, cash flow and technology. Each one shows the key findings on its own page, with a full version you can download for the details.\"}}, {\"@type\": \"Question\", \"name\": \"Are the reports free?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Every report is a free download. We just ask for a few details so we know who’s reading.\"}}, {\"@type\": \"Question\", \"name\": \"How often do you publish new reports?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"We publish industry reports monthly, quarterly and yearly. Sign up above and we’ll email you when the next one is out.\"}}, {\"@type\": \"Question\", \"name\": \"Which trades do the reports cover?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Our current reports cover fire protection, HVAC, plumbing and electrical, plus reports on the trades as a whole. ZenTrades works with many more trades, and future reports will cover more of them.\"}}, {\"@type\": \"Question\", \"name\": \"Where does the data in the reports come from?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"We use public industry data, published research from across the trades, and real conversations with contractors on our podcast. Each report explains its sources and methods.\"}}]}",
+   "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://zentrades.pro/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Industry Reports\", \"item\": \"https://zentrades.pro/industry-reports\"}]}"
+  ],
+  "seo": {
+   "title": "Trades Industry Reports and Data | ZenTrades",
+   "description": "Industry reports for trade contractors on labor, compliance, cash flow, and AI. Read key findings free and download the full reports."
+  }
  }
 ]
