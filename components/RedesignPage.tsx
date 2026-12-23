@@ -1,7 +1,7 @@
 import type { ComponentType } from 'react';
 import { loadPage, SITE_URL } from '@/lib/wp';
 import { BodyClass, splitWpBody, WpHead } from '@/lib/wp-react';
-import { chromeFromBody, renderFooter, renderNav } from '@/lib/chrome';
+import { chromeFromBody, fontLinksHtml, renderFooter, renderNav } from '@/lib/chrome';
 import DemoModal from '@/components/DemoModal';
 import pages from '@/components/redesign/pages.json';
 
@@ -40,7 +40,8 @@ export default function RedesignPage({ path, Design }: Props) {
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: ld.replaceAll('https://zentrades.pro', SITE_URL) }} />
       ))}
       <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="stylesheet" href={FONTS} />
+      <link rel="preload" as="style" href={FONTS} />
+      <div style={{ display: 'contents' }} dangerouslySetInnerHTML={{ __html: fontLinksHtml(FONTS) }} />
       <style dangerouslySetInnerHTML={{ __html: BASE_CSS }} />
       <BodyClass className={wp.bodyAttrs.class} />
       <div style={{ display: 'contents' }} dangerouslySetInnerHTML={{ __html: chrome.before }} />
