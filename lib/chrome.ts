@@ -280,6 +280,26 @@ function renderPromo(current: string): string {
   return `<style>${PROMO_CSS}</style><a class="zt-promo" href="${PROMO.href}" data-zt-promo data-end="${PROMO.end}">${STAR}${stages}${STAR}</a>`;
 }
 
+// The WordPress nav logos are 2560px PNGs shown about 130-190px wide: serve
+// 560px WebP copies instead (sharp enough for 3x screens).
+const NAV_LOGOS: Record<string, string> = {
+  '/wp-content/uploads/2025/11/Group-5034-scaled.png': '/redesign/logo-zt-nav.webp',
+  '/wp-content/uploads/2024/02/Fire-scaled.png': '/redesign/logo-zenfire-nav.webp',
+  '/wp-content/uploads/2024/03/ZENHVAC-scaled.png': '/redesign/logo-zenhvac-nav.webp',
+  '/wp-content/uploads/2024/03/Plumbing-scaled.png': '/redesign/logo-zenplumbing-nav.webp',
+  '/wp-content/uploads/2024/02/Electrical-scaled.png': '/redesign/logo-zenelectrical-nav.webp',
+};
+function navLogoSrc(src: string): string {
+  return NAV_LOGOS[src] ?? src;
+}
+
+// Google Fonts without blocking the first paint: the stylesheet loads as
+// "print" and switches to "all" once it arrives (text shows in the fallback
+// font until then, as display=swap already allows).
+export function fontLinksHtml(href: string): string {
+  return `<link rel="stylesheet" href="${href}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="${href}"></noscript>`;
+}
+
 export function renderNav(nav: NavData, current: string): string {
   const menu = nav.items
     .map((item, i) =>
@@ -299,8 +319,8 @@ export function renderNav(nav: NavData, current: string): string {
   const login = nav.login ? `<a class="login" ${linkAttrs(nav.login.href)}>Log in</a>` : '';
   const cta = nav.cta ? `<a class="cta" ${linkAttrs(nav.cta.href)}>${esc(nav.cta.label)} <span aria-hidden="true">→</span></a>` : '';
   return (
-    `<link rel="stylesheet" href="${FONTS}">${renderPromo(current)}${promoActive() && !current.startsWith(PROMO.href) ? `<span hidden data-zt-season data-end="${PROMO.end}"></span>` : ''}<header class="zt-nav" data-zt-nav><style>${NAV_CSS}${promoActive() ? PROMO_CSS.slice(PROMO_CSS.indexOf('/* Santa hat')) : ''}</style>` +
-    `<div class="bar"><a class="logo" ${linkAttrs(nav.logo.href)} aria-label="Home"><img src="${esc(nav.logo.src)}" alt="${esc(nav.logo.alt)}">${promoActive() ? HAT : ''}</a>` +
+    `${fontLinksHtml(FONTS)}${renderPromo(current)}${promoActive() && !current.startsWith(PROMO.href) ? `<span hidden data-zt-season data-end="${PROMO.end}"></span>` : ''}<header class="zt-nav" data-zt-nav><style>${NAV_CSS}${promoActive() ? PROMO_CSS.slice(PROMO_CSS.indexOf('/* Santa hat')) : ''}</style>` +
+    `<div class="bar"><a class="logo" ${linkAttrs(nav.logo.href)} aria-label="Home"><img src="${esc(navLogoSrc(nav.logo.src))}" alt="${esc(nav.logo.alt)}">${promoActive() ? HAT : ''}</a>` +
     `<nav aria-label="Main"><ul class="menu">${menu}</ul></nav>` +
     `<div class="actions">${login}${cta}<button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div>` +
     `<div class="sheet" role="dialog" aria-label="Menu" hidden>${sheet}<div class="sheet-actions">${cta}${login}</div></div>` +
