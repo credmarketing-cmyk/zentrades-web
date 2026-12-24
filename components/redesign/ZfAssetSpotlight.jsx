@@ -165,9 +165,9 @@ const CSS = `
 #asset-tracking .zfa-in { max-width: 1250px; margin: 0 auto; background: #010101; color: #fff; border-radius: 36px; padding: clamp(36px,5vw,72px) clamp(20px,4vw,64px); display: flex; flex-wrap: wrap; gap: clamp(32px,4vw,64px); align-items: center; position: relative; overflow: hidden; }
 #asset-tracking .zfa-in::before { content: ''; position: absolute; right: -160px; top: -220px; width: 560px; height: 520px; background: radial-gradient(closest-side, rgba(238,85,102,.22), transparent); pointer-events: none; }
 #asset-tracking .zfa-copy { flex: 1 1 400px; min-width: 0; position: relative; }
-#asset-tracking .zfa-eyebrow { font-family: ${MONO}; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: ${PINK}; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; }
+#asset-tracking .zfa-eyebrow { font-family: ${MONO}; font-size: 12px; font-weight: 400; line-height: 1.4; letter-spacing: .1em; text-transform: uppercase; color: ${PINK}; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; }
 #asset-tracking .zfa-eyebrow::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: ${PINK}; box-shadow: 0 0 0 4px rgba(238,85,102,.18); }
-#asset-tracking h2 { font-size: clamp(30px,3.2vw,44px); font-weight: 600; letter-spacing: -.045em; line-height: 1.08; margin: 0 0 18px; color: #fff; }
+#asset-tracking .zfa-hook { font-size: clamp(30px,3.2vw,44px); font-weight: 600; letter-spacing: -.045em; line-height: 1.08; margin: 0 0 18px; color: #fff; }
 #asset-tracking .zfa-sub { font-size: 17px; line-height: 1.6; color: #B8B1AB; margin: 0 0 28px; max-width: 540px; }
 #asset-tracking .zfa-proof { list-style: none; margin: 0 0 32px; padding: 0; display: flex; flex-direction: column; gap: 14px; }
 #asset-tracking .zfa-proof li { display: flex; gap: 14px; align-items: flex-start; font-size: 15px; line-height: 1.55; color: #B8B1AB; }
@@ -248,8 +248,8 @@ export default function ZfAssetSpotlight({ demoHref = '/zenfire/book-demo' }) {
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <div className="zfa-in">
         <div className="zfa-copy">
-          <p className="zfa-eyebrow">New in ZenFire · Asset tracking</p>
-          <h2 id="zfa-h2">Unit 47, third floor, was due last Tuesday. ZenFire knew.</h2>
+          <h2 className="zfa-eyebrow" id="zfa-h2">New in ZenFire · Asset tracking</h2>
+          <h3 className="zfa-hook">Unit 47, third floor, was due last Tuesday. ZenFire knew.</h3>
           <p className="zfa-sub">
             Your techs don’t have to remember 600 due dates across 12 buildings. ZenFire’s fire extinguisher inspection software gives every unit its own schedule, and sets the next inspection from the day it was actually done.
           </p>
