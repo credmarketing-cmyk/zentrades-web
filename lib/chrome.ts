@@ -370,7 +370,19 @@ const FOOTER_CSS = `
 .zt-ft .legal nav { display: flex; gap: 20px; }
 .zt-ft .legal a { color: #8F8984; }
 .zt-ft .legal a:hover { color: #fff; }
+.zt-ft .social { display: flex; gap: 10px; margin-top: 6px; }
+.zt-ft .card .social a { width: 36px; height: 36px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; background: #1F1D1C; color: #CFC9C4; box-shadow: inset 0 0 0 1px #2E2B29; transition: background .15s, color .15s; }
+.zt-ft .card .social a:hover { background: #EE5566; color: #fff; }
+.zt-ft .social svg { width: 18px; height: 18px; fill: currentColor; display: block; }
 `;
+
+// Company social profiles, shown as icon links in the footer card.
+const SOCIAL: { label: string; href: string; path: string }[] = [
+  { label: 'YouTube', href: 'https://www.youtube.com/@zentrades-inc', path: 'M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/zentrades-ai', path: 'M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z' },
+  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61557542341112', path: 'M24 12.1C24 5.4 18.6 0 12 0S0 5.4 0 12.1c0 6 4.4 11 10.1 11.9v-8.4H7.1v-3.5h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9v2.3h3.4l-.5 3.5h-2.9V24C19.6 23.1 24 18.1 24 12.1z' },
+];
+const SOCIAL_HTML = `<div class="social">${SOCIAL.map((x) => `<a href="${esc(x.href)}" target="_blank" rel="noopener" aria-label="ZenTrades on ${x.label}" title="${x.label}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${x.path}"/></svg></a>`).join('')}</div>`;
 
 // Footer columns from the redesign; labels resolve to each vertical's pages.
 const FOOTER_COLS: { title: string; links: string[] }[] = [
@@ -393,7 +405,7 @@ export function renderFooter(links: Record<string, string>, vertical: Vertical):
     `<form onsubmit="return false" aria-label="Newsletter"><input type="email" placeholder="you@company.com" aria-label="Email address"><button type="submit">Subscribe</button></form></div>` +
     `<div class="cols">${cols}<div class="card"><div class="stars">★★★★★</div><strong>Recognized by field service businesses nationwide</strong>` +
     `<div>236 W 27th St, Floor 12, New York, NY 10001</div><div>A-302, Nyati Tech Park, Kalyani Nagar, Pune 411014</div>` +
-    `<a href="tel:+12064568988">(206) 456-8988</a><a href="mailto:hello@zentrades.pro">hello@zentrades.pro</a></div></div>` +
+    `<a href="tel:+12064568988">(206) 456-8988</a><a href="mailto:hello@zentrades.pro">hello@zentrades.pro</a>${SOCIAL_HTML}</div></div>` +
     `<div class="legal"><span>© ${new Date().getFullYear()} ZenTrades Inc. All rights reserved.</span><nav aria-label="Legal"><a ${linkAttrs(H('Privacy'))}>Privacy</a><a ${linkAttrs(H('Terms'))}>Terms</a></nav></div>` +
     `</div></footer>`
   );
