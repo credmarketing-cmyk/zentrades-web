@@ -4,6 +4,7 @@ import { applyBlogTemplate, isArticle } from '@/lib/blog';
 import { applyShortcodes } from '@/lib/shortcodes';
 import { applyDemoLinks } from '@/lib/demo-links';
 import { isWpAsset, stripWpBody } from '@/lib/lean';
+import { separateTitleAndH1 } from '@/lib/title-h1';
 import redesigned from '@/components/redesign/pages.json';
 
 // Every migrated WordPress URL is pre-rendered at build time from the crawled
@@ -47,6 +48,9 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
   // A post in the article layout is all our own markup, so it goes without
   // WordPress's theme and plugin CSS and scripts (lib/lean.ts).
   if (article) withChrome = { ...withChrome, head: page.head.filter((t) => !isWpAsset(t)), body: stripWpBody(withChrome.body) };
+
+  // A <title> and H1 that are word for word the same get told apart (lib/title-h1.ts).
+  withChrome = separateTitleAndH1(withChrome, pathname);
 
   return new Response(renderDocument(withChrome), {
     status: page.path === '/404' ? 404 : 200,
