@@ -1,6 +1,5 @@
-import DesignPage from '@/components/DesignPage';
-import VsHousecallPro from '@/components/redesign/VsHousecallPro';
+import ComparisonPage from '@/components/ComparisonPage';
 
 export default function Page() {
-  return <DesignPage path="/zentrades-vs-housecall-pro" vertical="/" Design={VsHousecallPro} />;
+  return <ComparisonPage path="/zentrades-vs-housecall-pro" />;
 }

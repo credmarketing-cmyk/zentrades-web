@@ -21,12 +21,26 @@ type Props = {
   vertical?: string;
   /** Rendered between the navigation and the page (e.g. an offer band). */
   top?: ReactNode;
+  /** Replaces the title and description kept from the old WordPress page. */
+  seo?: { title: string; description: string };
 };
 
 type PageInfo = { path: string; jsonLd?: string[]; seo?: { title?: string; description?: string } };
 
 // WordPress head without its FAQ schema: the old FAQ is not on the
 // redesigned page (the design brings its own schema when it has an FAQ).
+function withSeo(wp: WpPage, seo?: { title: string; description: string }): WpPage {
+  if (!seo) return wp;
+  const head = wp.head.map((t) => {
+    if (t.tag === 'title') return { ...t, inner: seo.title };
+    const key = t.attrs.name || t.attrs.property || '';
+    if (t.tag === 'meta' && /^(og:|twitter:)?title$/.test(key)) return { ...t, attrs: { ...t.attrs, content: seo.title } };
+    if (t.tag === 'meta' && /^(og:|twitter:)?description$/.test(key)) return { ...t, attrs: { ...t.attrs, content: seo.description } };
+    return t;
+  });
+  return { ...wp, title: seo.title, head };
+}
+
 function wpHeadFor(wp: WpPage, dropFaq: boolean): WpPage {
   if (!dropFaq) return wp;
   const head = wp.head.flatMap((t) => {
@@ -49,7 +63,7 @@ function wpHeadFor(wp: WpPage, dropFaq: boolean): WpPage {
  * the design's title and description. Every page gets the site navigation and
  * footer of its vertical (lib/chrome.ts).
  */
-export default function DesignPage({ path, Design, vertical = '/', top }: Props) {
+export default function DesignPage({ path, Design, vertical = '/', top, seo }: Props) {
   const info = (pages as PageInfo[]).find((p) => p.path === path);
   const jsonLd = info?.jsonLd ?? [];
   const wp = loadPage(path);
@@ -67,7 +81,7 @@ export default function DesignPage({ path, Design, vertical = '/', top }: Props)
   return (
     <>
       {wp ? (
-        <WpHead page={wpHeadFor(wp, true)} lean />
+        <WpHead page={wpHeadFor(withSeo(wp, seo), true)} lean />
       ) : (
         <>
           <title>{title}</title>

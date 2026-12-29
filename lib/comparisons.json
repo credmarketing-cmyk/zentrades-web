@@ -1,0 +1,3703 @@
+[
+ {
+  "path": "/zentrades-vs-jobber",
+  "brand": "ZenTrades",
+  "metaTitle": "ZenTrades vs Jobber: Which Is Better for Trade Shops?",
+  "metaDesc": "Compare ZenTrades and Jobber on trade workflows, scheduling, support, and setup. See which one fits your crew, then book a demo.",
+  "sources": [
+   [
+    "Jobber offline update",
+    "https://productupdates.getjobber.com/?page=2"
+   ],
+   [
+    "Jobber product overview",
+    "https://www.getjobber.com/llms.txt"
+   ]
+  ],
+  "h1": "ZenTrades vs Jobber: Which One Fits Your Trade?",
+  "intro": "Jobber is a popular tool for home service businesses. It is easy to start with, and many small teams like it. ZenTrades is made for skilled trades like HVAC, plumbing, electrical, and fire. Here is how the two compare.",
+  "diff": {
+   "h2": "ZenTrades vs Jobber: The Main Differences",
+   "intro": "Both tools handle quotes, jobs, invoices, and payments. The gaps show up when your work gets more technical, or your crew gets bigger.",
+   "items": [
+    [
+     "Built for your trade",
+     "Jobber serves many kinds of home service work, from lawn care and cleaning to HVAC. The same setup has to fit them all.",
+     "ZenTrades has a version for each trade. Your forms, checklists, and workflows are ready for the work you do."
+    ],
+    [
+     "Scheduling",
+     "Jobber has a drag-and-drop calendar. Your dispatcher picks the tech for each job.",
+     "ZenTrades matches techs to jobs by skill, location, and open time. It then builds the day for you."
+    ],
+    [
+     "Price list for techs",
+     "Techs can save services and add line items to a quote.",
+     "Techs quote from a full flat-rate price list in the app. They do not need to call the office for a price."
+    ],
+    [
+     "Support",
+     "The support you get can depend on your plan.",
+     "Every customer gets 24/7 support and an account manager, whatever the team size."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "What Jobber Users Say Could Be Better",
+   "intro": "Jobber gets good reviews, mostly from small teams. Some users on Capterra, GetApp, and Software Advice point to these limits.",
+   "items": [
+    [
+     "Reports",
+     "Some users move data to a spreadsheet to see job profit or tech performance."
+    ],
+    [
+     "Invoicing from the field",
+     "Some users say there is a delay between finishing a job and sending the invoice."
+    ],
+    [
+     "Trade forms",
+     "Some HVAC, electrical, and plumbing users build their own workarounds for trade tasks."
+    ],
+    [
+     "Busy schedules",
+     "Users with bigger crews say last-minute changes take more work by hand."
+    ],
+    [
+     "Complex jobs",
+     "Some techs want more detail in the app for jobs with many steps."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Trade Contractors Choose ZenTrades",
+   "items": [
+    [
+     "Ready for your trade",
+     "You start with forms and checklists made for your work. You do not build them from a blank page."
+    ],
+    [
+     "Office and field stay in step",
+     "When a tech updates a job, the office sees it right away. Nobody has to call for a status."
+    ],
+    [
+     "Quote to payment on site",
+     "Techs build the quote, get it signed, send the invoice and take payment before they leave."
+    ],
+    [
+     "AI plans the day",
+     "The schedule is built around skills, location, priority and drive time. Your dispatcher handles the exceptions."
+    ],
+    [
+     "Works with no signal",
+     "Techs can finish jobs, forms and signatures in a basement. It all syncs later."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from Jobber to ZenTrades",
+  "faqH2": "ZenTrades vs Jobber FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenTrades and Jobber?",
+    "Jobber is made for many types of home service work. ZenTrades is made for skilled trades, with a version for each one. ZenTrades also plans the schedule with AI."
+   ],
+   [
+    "Is Jobber good for growing trade businesses?",
+    "Jobber works well for small teams with simple jobs. Some users say reports, scheduling and custom forms get harder as they add crews. If that sounds like you, compare both on a demo."
+   ],
+   [
+    "Do ZenTrades and Jobber work offline?",
+    "Yes, both do. Jobber added offline support in 2026. With ZenTrades, techs can finish jobs, fill out forms, log parts, and get signatures with no signal."
+   ],
+   [
+    "How does ZenTrades pricing compare to Jobber?",
+    "Jobber lists its plans on its site. ZenTrades builds a quote around your team and the licenses you need. Book a demo to get yours."
+   ],
+   [
+    "Does ZenTrades offer 24/7 support?",
+    "Yes. You can reach support day or night, and you get an account manager who knows your setup."
+   ]
+  ],
+  "rival": "Jobber",
+  "rivalLogo": "/redesign/competitors/jobber.webp",
+  "table": [
+   [
+    "Scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Mobile app",
+    1,
+    1
+   ],
+   [
+    "QuickBooks integration",
+    1,
+    1
+   ],
+   [
+    "Estimates and quotes",
+    1,
+    1
+   ],
+   [
+    "Invoicing",
+    1,
+    1
+   ],
+   [
+    "Payment processing",
+    1,
+    1
+   ],
+   [
+    "Customer management (CRM)",
+    1,
+    1
+   ],
+   [
+    "Service agreements / recurring jobs",
+    1,
+    1
+   ],
+   [
+    "AI-powered scheduling and dispatch",
+    "Limited",
+    1
+   ],
+   [
+    "Reporting and analytics",
+    "Limited",
+    1
+   ],
+   [
+    "GPS tracking",
+    1,
+    1
+   ],
+   [
+    "Hyper-vertical trade-specific workflows",
+    0,
+    1
+   ],
+   [
+    "Time tracking",
+    1,
+    1
+   ],
+   [
+    "Offline mode (full functionality)",
+    1,
+    1
+   ],
+   [
+    "Custom forms and checklists",
+    "Limited",
+    1
+   ],
+   [
+    "Signature capture",
+    1,
+    1
+   ],
+   [
+    "Automated follow-ups and notifications",
+    1,
+    1
+   ],
+   [
+    "Client hub / self-service portal",
+    1,
+    1
+   ],
+   [
+    "Flat-rate pricing catalog",
+    "Limited",
+    1
+   ]
+  ],
+  "score": {
+   "total": 19,
+   "us": 19,
+   "them": 14,
+   "part": 4
+  }
+ },
+ {
+  "path": "/zentrades-vs-buildops",
+  "brand": "ZenTrades",
+  "metaTitle": "ZenTrades vs BuildOps: Which Fits Your Trade Business?",
+  "metaDesc": "Compare ZenTrades and BuildOps on fire inspections, scheduling, setup time and support. See which one fits your team, then book a demo.",
+  "sources": [
+   [
+    "BuildOps mobile app",
+    "https://buildops.com/platform/technician-mobile-app"
+   ],
+   [
+    "BuildOps and Inspect Point",
+    "https://buildops.com/resources/buildops-inspect-point-FLS/"
+   ]
+  ],
+  "h1": "ZenTrades vs BuildOps: Which One Fits Your Team?",
+  "intro": "BuildOps is a strong tool for commercial contractors, mostly in mechanical, electrical, and plumbing work. ZenTrades has a version for each trade and works for shops of any size, from one truck up. Here is how they compare.",
+  "diff": {
+   "h2": "ZenTrades vs BuildOps: The Main Differences",
+   "intro": "Both tools cover scheduling, quotes, invoices, and payments. They differ most in fieldwork, setup, and who they are made for.",
+   "items": [
+    [
+     "Who it is made for",
+     "BuildOps is built for commercial contractors with larger service and project teams.",
+     "ZenTrades works for solo owners, small shops, and growing crews. You can add people as you grow."
+    ],
+    [
+     "Fire inspections",
+     "BuildOps connects to Inspect Point for fire inspections. That is a second product to run.",
+     "Fire teams use ZenFire, our own fire product. NFPA forms, deficiencies, quotes, and invoices are all in one place."
+    ],
+    [
+     "Scheduling",
+     "Smart Dispatch looks at skills and certifications when it suggests a tech.",
+     "ZenTrades looks at skill, location and open time, then builds the full day. For fire teams, it also plans inspection routes."
+    ],
+    [
+     "Getting started",
+     "Some users say setup took weeks or months.",
+     "Setup takes 1 to 2 weeks for most teams. An onboarding manager works with you the whole way."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "What BuildOps Users Say Could Be Better",
+   "intro": "Many commercial teams like BuildOps. Some users on G2 and Capterra point to these issues.",
+   "items": [
+    [
+     "Learning time",
+     "Some users say it takes weeks to learn and set up well."
+    ],
+    [
+     "Reports",
+     "Some users check reports by hand before they match them with accounting."
+    ],
+    [
+     "First support contact",
+     "One G2 user said a bot answered first and did not fix the problem."
+    ],
+    [
+     "Fire work",
+     "Fire teams need a second product for inspections."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Contractors Choose ZenTrades",
+   "items": [
+    [
+     "One system for fire work",
+     "A tech flags a deficiency. It becomes a quote, then a work order, then an invoice. Nobody types it twice."
+    ],
+    [
+     "Quote and invoice on site",
+     "Techs build the quote, get it signed, and send the invoice from the field."
+    ],
+    [
+     "Works with no signal",
+     "Techs can finish forms and log parts in a basement or plant room. It all syncs later."
+    ],
+    [
+     "Live job updates",
+     "The office sees each job update as it happens. Fewer calls, less paper."
+    ],
+    [
+     "Help from a person",
+     "You get an onboarding manager first, then your own account manager."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from BuildOps to ZenTrades",
+  "faqH2": "ZenTrades vs BuildOps FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenTrades and BuildOps?",
+    "BuildOps is made for commercial contractors. ZenTrades has a version for each trade and suits small shops as well as growing teams. ZenTrades also has its own fire product, ZenFire."
+   ],
+   [
+    "Is BuildOps good for fire protection companies?",
+    "BuildOps supports fire work through Inspect Point. That can suit teams happy to run two tools. ZenFire keeps inspections, quotes, and invoices in one system."
+   ],
+   [
+    "Do ZenTrades and BuildOps work offline?",
+    "Yes, both apps save work with no signal and sync it later."
+   ],
+   [
+    "How long does it take to set up ZenTrades?",
+    "Most teams are ready in 1 to 2 weeks. We move your data, set up your account, and train your team."
+   ],
+   [
+    "How does ZenTrades pricing compare to BuildOps?",
+    "Both give you a quote based on your team. Book a demo, and we will build a quote around the licenses you need."
+   ]
+  ],
+  "rival": "BuildOps",
+  "rivalLogo": "/redesign/competitors/buildops.webp",
+  "table": [
+   [
+    "Scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Mobile app",
+    1,
+    1
+   ],
+   [
+    "QuickBooks integration",
+    1,
+    1
+   ],
+   [
+    "Estimates and quotes",
+    1,
+    1
+   ],
+   [
+    "Fire inspection workflows",
+    "Through Inspect Point",
+    1
+   ],
+   [
+    "Invoicing",
+    1,
+    1
+   ],
+   [
+    "Payment processing",
+    1,
+    1
+   ],
+   [
+    "Customer management",
+    1,
+    1
+   ],
+   [
+    "Service agreements",
+    1,
+    1
+   ],
+   [
+    "AI-powered inspection scheduling",
+    "Partial",
+    1
+   ],
+   [
+    "Reporting and analytics",
+    1,
+    1
+   ],
+   [
+    "GPS tracking",
+    1,
+    1
+   ],
+   [
+    "Hyper-vertical trade-specific workflows",
+    "Partial",
+    1
+   ],
+   [
+    "Time tracking",
+    1,
+    1
+   ],
+   [
+    "NFPA/compliance-focused workflows",
+    "Through Inspect Point",
+    1
+   ],
+   [
+    "Custom forms",
+    1,
+    1
+   ],
+   [
+    "Signature capture",
+    1,
+    1
+   ],
+   [
+    "Offline mode for field technicians",
+    1,
+    1
+   ],
+   [
+    "Deficiency-to-invoice automation",
+    "Through Inspect Point",
+    1
+   ]
+  ],
+  "score": {
+   "total": 19,
+   "us": 19,
+   "them": 14,
+   "part": 5
+  }
+ },
+ {
+  "path": "/zenfire-vs-fireinspection-360",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs Fire Inspection 360: Which One Do You Need? | ZenFire",
+  "metaDesc": "ZenFire is made for fire contractors. Fire Inspection 360 is made for fire departments. Compare the two and see which one you need.",
+  "sources": [
+   [
+    "Fire Inspection 360 FAQ",
+    "https://www.fireinspection360.com/fi360/faq"
+   ],
+   [
+    "Fire Inspection 360 inspections",
+    "https://www.fireinspection360.com/fi360/inspections"
+   ]
+  ],
+  "h1": "ZenFire vs Fire Inspection 360: Which One Do You Need?",
+  "intro": "These two tools sound alike, but they are made for different people. Fire Inspection 360 is for fire departments that inspect buildings and enforce fire code. ZenFire is for fire protection companies that test, fix, and service fire systems. Here is how to tell which one you need.",
+  "diff": {
+   "h2": "ZenFire vs Fire Inspection 360: The Main Differences",
+   "intro": "Ask one question first: do you enforce the fire code, or do you do the work that keeps a building up to code?",
+   "items": [
+    [
+     "Who uses it",
+     "Fire departments and fire prevention bureaus.",
+     "Fire contractors who work on sprinklers, alarms, extinguishers, and other systems."
+    ],
+    [
+     "What an inspection leads to",
+     "A failed inspection leads to a violation, a follow-up visit, or a permit step.",
+     "A failed item becomes a deficiency. ZenFire turns it into a quote, a work order, and an invoice."
+    ],
+    [
+     "Money",
+     "The department can bill its fees and take payment online.",
+     "You bill your customers for inspections and repairs. Invoices sync with QuickBooks."
+    ],
+    [
+     "How contractors fit in",
+     "Contractors use a portal to send test reports to the fire department.",
+     "Contractors run the full job in ZenFire, then create a report that is ready for the fire department."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "Which One Should You Choose?",
+   "intro": "",
+   "items": [
+    [
+     "Choose Fire Inspection 360",
+     "if you work for a fire department and need to track inspections, violations, and permits."
+    ],
+    [
+     "Choose ZenFire",
+     "if you run a fire protection company and need to schedule techs, complete NFPA forms, quote repairs, and get paid."
+    ],
+    [
+     "You may use both",
+     "if your local fire department takes reports through Fire Inspection 360. You run the job in ZenFire and send the report through their portal."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "What Fire Contractors Get with ZenFire",
+   "items": [
+    [
+     "NFPA forms on day one",
+     "Forms for NFPA 10, 13, 25, 72, and 80 are ready in the app."
+    ],
+    [
+     "Works with no signal",
+     "Techs can finish an inspection in a basement. It syncs when they are back online."
+    ],
+    [
+     "Repairs do not get lost",
+     "Each deficiency can become a quote, a work order, and an invoice."
+    ],
+    [
+     "Routes planned by AI",
+     "ZenFire plans the day by location, skill, and priority."
+    ],
+    [
+     "Customer portal",
+     "Property managers can view reports and approve quotes online."
+    ],
+    [
+     "Risk score for each site",
+     "See which properties need attention first."
+    ]
+   ]
+  },
+  "switchH2": "How to Move Your Fire Business to ZenFire",
+  "faqH2": "ZenFire vs Fire Inspection 360 FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and Fire Inspection 360?",
+    "Fire Inspection 360 is for fire departments. ZenFire is for fire protection contractors. One helps enforce the code. The other helps you do the work and get paid for it."
+   ],
+   [
+    "Can a fire contractor use Fire Inspection 360?",
+    "Contractors can send test reports to a fire department that uses it. It is not made to run a contractor’s jobs, quotes, or customer invoices."
+   ],
+   [
+    "Does ZenFire make reports for the fire department?",
+    "Yes. ZenFire creates inspection reports that are ready to send to your AHJ."
+   ],
+   [
+    "Does ZenFire work offline?",
+    "Yes. Techs can complete the inspection with no signal, and the data syncs later."
+   ],
+   [
+    "Does ZenFire work with QuickBooks?",
+    "Yes. Your invoice data goes to QuickBooks, so your office does not type it again."
+   ]
+  ],
+  "rival": "Fire Inspection 360",
+  "rivalLogo": "",
+  "table": [
+   [
+    "Made for fire contractors",
+    0,
+    1
+   ],
+   [
+    "Made for fire departments",
+    1,
+    0
+   ],
+   [
+    "Work offline",
+    1,
+    1
+   ],
+   [
+    "NFPA test reports",
+    "Sent in by contractors",
+    1
+   ],
+   [
+    "Permits and code violations",
+    1,
+    0
+   ],
+   [
+    "Deficiency to quote",
+    "Not listed",
+    1
+   ],
+   [
+    "Work orders",
+    "Not listed",
+    1
+   ],
+   [
+    "Customer invoices",
+    "Department fees",
+    1
+   ],
+   [
+    "QuickBooks sync",
+    "Not listed",
+    1
+   ],
+   [
+    "AI route planning for techs",
+    "Not listed",
+    1
+   ],
+   [
+    "Property risk score",
+    "Not listed",
+    1
+   ]
+  ],
+  "score": null
+ },
+ {
+  "path": "/zenfire-vs-ember",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs Ember: Fire Inspection Software Compared",
+  "metaDesc": "Compare ZenFire and Ember on NFPA forms, scheduling, quotes, customer portal, and support. See which one fits your fire business.",
+  "sources": [
+   [
+    "Ember Software",
+    "https://embersoftware.com/"
+   ],
+   [
+    "Ember features article",
+    "https://www.embersoftware.com/resources/take-control-of-your-fire-inspection-business-with-ember-software"
+   ]
+  ],
+  "h1": "ZenFire vs Ember: Which One Fits Your Fire Business?",
+  "intro": "Ember and ZenFire are both made for fire inspection companies. Both help you leave paper behind. Ember covers the core steps well. ZenFire adds AI scheduling, a customer portal, and risk scores for each property. Here is how they compare.",
+  "diff": {
+   "h2": "ZenFire vs Ember: The Main Differences",
+   "intro": "Both tools have NFPA forms, work offline, and turn inspections into quotes. These are the places where they differ.",
+   "items": [
+    [
+     "Planning the day",
+     "Ember has one calendar for the team, tech locations and reminders for repeat inspections.",
+     "ZenFire has those too. Its AI also plans each day’s routes by location, skill, and priority."
+    ],
+    [
+     "From deficiency to invoice",
+     "Ember helps you turn an inspection into a proposal and send invoices.",
+     "ZenFire builds the proposal when a tech flags a deficiency. Once it is approved, it becomes a work order and then an invoice."
+    ],
+    [
+     "Customer portal",
+     "We did not find a customer portal on Ember’s site. Ask about it during a demo.",
+     "Customers can approve quotes, see reports, and check past service online."
+    ],
+    [
+     "Risk by property",
+     "We did not find a risk score on Ember’s site.",
+     "You set risk values for each site. ZenFire turns them into one score, so you know where to look first."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "5 Things to Check Before You Choose",
+   "intro": "",
+   "items": [
+    [
+     "Your forms",
+     "Bring your hardest inspection to both demos. See how much setup it needs."
+    ],
+    [
+     "Repairs",
+     "Flag a deficiency and watch how many steps it takes to reach an invoice."
+    ],
+    [
+     "Routes",
+     "Ask each tool to plan a real day for your techs."
+    ],
+    [
+     "Customer calls",
+     "Ask how a property manager gets a report without calling you."
+    ],
+    [
+     "Support",
+     "Ask who picks up on a Saturday night."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Fire Companies Choose ZenFire",
+   "items": [
+    [
+     "NFPA forms on day one",
+     "NFPA 10, 13, 25, 72, and 80 forms are ready in the app."
+    ],
+    [
+     "More inspections in a day",
+     "Routes are planned around the work, so techs spend less time driving."
+    ],
+    [
+     "Repairs turn into jobs",
+     "The deficiency, quote, work order, and invoice stay linked."
+    ],
+    [
+     "Fewer calls to the office",
+     "Customers find reports and quotes in the portal."
+    ],
+    [
+     "24/7 support",
+     "You can reach us day or night."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from Ember to ZenFire",
+  "faqH2": "ZenFire vs Ember FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and Ember?",
+    "Both handle fire inspections, quotes, and invoices. ZenFire adds AI route planning, a customer portal, and a risk score for each property."
+   ],
+   [
+    "Is Ember good for a company leaving paper?",
+    "Yes. Ember covers forms, scheduling and reports. If you also want AI scheduling and a customer portal, compare it with ZenFire."
+   ],
+   [
+    "Can ZenFire make reports for the AHJ?",
+    "Yes. ZenFire creates reports that are ready to send to your AHJ."
+   ],
+   [
+    "Do ZenFire and Ember work offline?",
+    "Yes. Techs can use both with no signal."
+   ],
+   [
+    "Can I change ZenFire forms for my state?",
+    "Yes. You can edit fields and checklists to match local rules."
+   ]
+  ],
+  "rival": "Ember",
+  "rivalLogo": "",
+  "table": [
+   [
+    "§",
+    "Inspection Forms & Compliance"
+   ],
+   [
+    "Pre-Built NFPA Forms (10,13,25,72,80)",
+    1,
+    1
+   ],
+   [
+    "Compliance Engine Integration",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Scheduling & Dispatch"
+   ],
+   [
+    "AI-Powered Scheduling",
+    "Not listed",
+    1
+   ],
+   [
+    "Route Optimization",
+    "Not listed",
+    1
+   ],
+   [
+    "Recurring Inspection Scheduling",
+    1,
+    1
+   ],
+   [
+    "Automated Reminders",
+    1,
+    1
+   ],
+   [
+    "Single Dashboard Scheduling",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Mobile & Field Operations"
+   ],
+   [
+    "True Offline Mode",
+    1,
+    1
+   ],
+   [
+    "iOS Mobile App",
+    1,
+    1
+   ],
+   [
+    "Real-Time Sync on Reconnect",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Deficiency & Workflow Management"
+   ],
+   [
+    "Deficiency Management",
+    1,
+    1
+   ],
+   [
+    "Deficiency to Branded Proposal",
+    1,
+    1
+   ],
+   [
+    "Automated Deficiency-to-Invoice",
+    "Partial (manual trigger)",
+    1
+   ],
+   [
+    "Fire-Specific Deficiency Pipeline",
+    0,
+    1
+   ],
+   [
+    "Zero Re-Entry Across Workflow",
+    0,
+    1
+   ],
+   [
+    "§",
+    "Property & Risk Management"
+   ],
+   [
+    "Property Risk Assessment",
+    "Not listed",
+    1
+   ],
+   [
+    "Property Risk Scoring",
+    "Not listed",
+    1
+   ],
+   [
+    "Multi-Site Portfolio Management",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Customer Portal & Communication"
+   ],
+   [
+    "Customer Self-Service Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Online Quote Approval via Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Client Access to Service History",
+    "Not listed",
+    1
+   ],
+   [
+    "Client Access to Compliance Reports",
+    "Not listed",
+    1
+   ],
+   [
+    "Automated Client Notifications",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Billing & Accounting"
+   ],
+   [
+    "Automated Invoicing",
+    1,
+    1
+   ],
+   [
+    "QuickBooks Integration",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Support & Onboarding"
+   ],
+   [
+    "24/7 Customer Support",
+    "Not listed",
+    1
+   ],
+   [
+    "Learning Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Dedicated Support Team",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Platform & Scalability"
+   ],
+   [
+    "Purpose-Built for Fire Protection",
+    1,
+    1
+   ],
+   [
+    "Cloud-Based Platform",
+    1,
+    1
+   ],
+   [
+    "Platform Customization",
+    "Not listed",
+    1
+   ],
+   [
+    "Bi-Weekly Feature Updates (Free)",
+    0,
+    1
+   ],
+   [
+    "Self-Certification Support",
+    0,
+    1
+   ]
+  ],
+  "score": {
+   "total": 33,
+   "us": 33,
+   "them": 16,
+   "part": 1
+  }
+ },
+ {
+  "path": "/zenfire-vs-inspectpoint",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs Inspect Point: Which Fits Your Fire Business?",
+  "metaDesc": "Compare ZenFire and Inspect Point on NFPA forms, scheduling, risk scores, and support. See which one fits your team, then book a demo.",
+  "sources": [
+   [
+    "Inspect Point platform",
+    "https://www.inspectpoint.com/platform"
+   ],
+   [
+    "Inspect Point customer portal",
+    "https://www.inspectpoint.com/pdf/customer-portal/"
+   ],
+   [
+    "Inspect Point features",
+    "https://www.inspectpoint.com/features/"
+   ]
+  ],
+  "h1": "ZenFire vs Inspect Point: Which One Fits Your Fire Business?",
+  "intro": "Inspect Point and ZenFire are both made for fire protection companies. Both cover NFPA forms, quotes, work orders, and invoices. So the choice comes down to how you plan your day, how you track risk, and how much help you want. Here is how they compare.",
+  "diff": {
+   "h2": "ZenFire vs Inspect Point: The Main Differences",
+   "intro": "The two tools share a lot. These are the points to look at closely.",
+   "items": [
+    [
+     "Planning the day",
+     "Your office works from calendar, map, and dispatch views. Scheduling tools help with tech routes.",
+     "ZenFire’s AI builds the day for you. It looks at location, skill, and which jobs matter most."
+    ],
+    [
+     "Risk by property",
+     "Deficiencies are tracked until they are fixed.",
+     "ZenFire does this too, and gives each property a risk score. You can see your riskiest sites in one list."
+    ],
+    [
+     "Setup and support",
+     "Ask about support hours and who helps you during setup.",
+     "You get an onboarding manager, then your own account manager. Support is open 24/7."
+    ],
+    [
+     "Form library",
+     "Inspect Point has a wide set of fire forms.",
+     "ZenFire has NFPA 10, 13, 25, 72, and 80 forms ready to use. You can edit them to fit your work."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "5 Things to Check Before You Choose",
+   "intro": "",
+   "items": [
+    [
+     "Your day",
+     "Ask each tool to plan a full day for three techs."
+    ],
+    [
+     "Your forms",
+     "Bring the forms you use most. Check that each one is there or easy to add."
+    ],
+    [
+     "Repairs",
+     "Flag a deficiency and count the steps to a paid invoice."
+    ],
+    [
+     "Risk",
+     "Ask how you would find your ten riskiest sites."
+    ],
+    [
+     "Support",
+     "Ask who answers after hours."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Fire Companies Choose ZenFire",
+   "items": [
+    [
+     "The day is planned for you",
+     "AI sorts the routes, so your dispatcher does not start from a blank board."
+    ],
+    [
+     "Repairs keep moving",
+     "A deficiency becomes a quote, a work order, and an invoice."
+    ],
+    [
+     "You see risk early",
+     "Each property has a score, so you know who to call first."
+    ],
+    [
+     "Works with no signal",
+     "Data is saved on the device and syncs later."
+    ],
+    [
+     "Help at any hour",
+     "Support is open 24/7."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from Inspect Point to ZenFire",
+  "faqH2": "ZenFire vs Inspect Point FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and Inspect Point?",
+    "Both cover the full job, from inspection to invoice. ZenFire adds AI day planning, a risk score for each property, and 24/7 support."
+   ],
+   [
+    "Does ZenFire have as many forms as Inspect Point?",
+    "Inspect Point has a larger form library. ZenFire comes with NFPA 10, 13, 25, 72, and 80 forms, and you can edit them."
+   ],
+   [
+    "Do both have a customer portal?",
+    "Yes. Customers can see reports and approve quotes online in both."
+   ],
+   [
+    "Is ZenFire hard to learn?",
+    "No. Your office and techs get live training, and there are videos to go back to."
+   ],
+   [
+    "Can ZenFire make reports for the AHJ?",
+    "Yes. Reports list all findings and deficiencies and are ready to send."
+   ]
+  ],
+  "rival": "Inspect Point",
+  "rivalLogo": "",
+  "table": [
+   [
+    "§",
+    "Inspection Forms & Compliance"
+   ],
+   [
+    "Pre-Built NFPA 10 Form",
+    1,
+    1
+   ],
+   [
+    "Pre-Built NFPA 13 Form",
+    1,
+    1
+   ],
+   [
+    "Pre-Built NFPA 25 Form",
+    1,
+    1
+   ],
+   [
+    "Pre-Built NFPA 72 Form",
+    1,
+    1
+   ],
+   [
+    "Pre-Built NFPA 80 Form",
+    1,
+    1
+   ],
+   [
+    "Customizable Inspection Forms",
+    1,
+    1
+   ],
+   [
+    "Configurable Drop-Down Fields",
+    1,
+    1
+   ],
+   [
+    "Multiple Checklists per Inspection",
+    1,
+    1
+   ],
+   [
+    "AHJ Submission-Ready Reports",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Scheduling & Dispatch"
+   ],
+   [
+    "AI-Powered Scheduling",
+    "Not listed",
+    1
+   ],
+   [
+    "Recurring Inspection Automation",
+    1,
+    1
+   ],
+   [
+    "Route Optimization",
+    1,
+    1
+   ],
+   [
+    "Automated Client Reminders",
+    1,
+    1
+   ],
+   [
+    "Technician Route Assignment",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Mobile & Field Operations"
+   ],
+   [
+    "True Offline Mode",
+    1,
+    1
+   ],
+   [
+    "Data Syncs on Reconnect",
+    1,
+    1
+   ],
+   [
+    "Locally Stored Inspection Data",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Deficiency & Workflow Management"
+   ],
+   [
+    "Automated Deficiency-to-Proposal",
+    1,
+    1
+   ],
+   [
+    "Proposal-to-Work Order Conversion",
+    1,
+    1
+   ],
+   [
+    "Work Order-to-Invoice Conversion",
+    1,
+    1
+   ],
+   [
+    "Full Deficiency Pipeline (No Re-entry)",
+    1,
+    1
+   ],
+   [
+    "Deficiency Photo Documentation",
+    1,
+    1
+   ],
+   [
+    "Deficiency Tracking Dashboard",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Property & Risk Management"
+   ],
+   [
+    "Property Risk Score",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Customer Portal & Communication"
+   ],
+   [
+    "Customer Self-Service Portal",
+    1,
+    1
+   ],
+   [
+    "Online Quote Approval",
+    1,
+    1
+   ],
+   [
+    "Client Access to Service History",
+    1,
+    1
+   ],
+   [
+    "Client Access to Compliance Reports",
+    1,
+    1
+   ],
+   [
+    "Client Job Status Tracking",
+    1,
+    1
+   ],
+   [
+    "Automated Client Notifications",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Billing & Accounting"
+   ],
+   [
+    "Automated Invoicing",
+    1,
+    1
+   ],
+   [
+    "QuickBooks Integration",
+    "Via open API",
+    1
+   ],
+   [
+    "Accounting Software Integration",
+    "Via open API",
+    1
+   ],
+   [
+    "Configurable Billing Options",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Support & Onboarding"
+   ],
+   [
+    "24/7 Customer Support",
+    "Not listed",
+    1
+   ],
+   [
+    "Learning Portal / Training Resources",
+    1,
+    1
+   ],
+   [
+    "Live Onboarding Sessions",
+    "Not listed",
+    1
+   ],
+   [
+    "Dedicated Support Team",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Platform"
+   ],
+   [
+    "Purpose-Built for Fire Protection",
+    1,
+    1
+   ],
+   [
+    "Cloud-Based Platform",
+    1,
+    1
+   ],
+   [
+    "Platform Customization",
+    "Not listed",
+    1
+   ],
+   [
+    "Bi-Weekly Feature Updates(No Extra Cost)",
+    0,
+    1
+   ],
+   [
+    "Self-Certification Support",
+    0,
+    1
+   ]
+  ],
+  "score": {
+   "total": 43,
+   "us": 43,
+   "them": 32,
+   "part": 2
+  }
+ },
+ {
+  "path": "/zenfire-vs-buildingreports",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs BuildingReports: Fire Software Compared",
+  "metaDesc": "Compare ZenFire and BuildingReports on reports, scheduling, quotes, and invoices. See which one fits your fire business, then book a demo.",
+  "sources": [
+   [
+    "BuildingReports products",
+    "https://buildingreports.com/m/?p=25173"
+   ],
+   [
+    "BuildingReports product updates",
+    "https://buildingreports.com/m/?p=27502"
+   ],
+   [
+    "BuildingReports on Capterra",
+    "https://www.capterra.com/p/128826/ScanSeries/"
+   ]
+  ],
+  "h1": "ZenFire vs BuildingReports: Which One Do You Need?",
+  "intro": "BuildingReports is known for its inspection and compliance reports. ZenFire covers the inspection and the work that comes after it: the quote, the repair, and the invoice. Here is how they compare.",
+  "diff": {
+   "h2": "ZenFire vs BuildingReports: The Main Differences",
+   "intro": "Both tools help you inspect fire systems and create reports. The main difference is what happens once the report is done.",
+   "items": [
+    [
+     "After the inspection",
+     "The focus is the report and the record of each device.",
+     "Each deficiency can become a quote, then a work order, then an invoice."
+    ],
+    [
+     "One product or several",
+     "Inspections are in ScanSeries. Scheduling is in ManagerSeries. Custom forms are in BRForms.",
+     "Inspections, scheduling, quotes and invoices are all in one place."
+    ],
+    [
+     "Planning the day",
+     "ManagerSeries lets you schedule, dispatch and track work on a calendar.",
+     "ZenFire’s AI plans each day by location, skill and priority."
+    ],
+    [
+     "Tracking devices",
+     "Barcode scanning is a big strength. It suits sites with many devices to track one by one.",
+     "ZenFire tracks systems and equipment for each site. If you scan every device, ask us about it on a demo."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "5 Things to Check Before You Choose",
+   "intro": "",
+   "items": [
+    [
+     "Your main need",
+     "Is it better reports, or running the whole job?"
+    ],
+    [
+     "Repairs",
+     "Ask how a deficiency becomes a quote and an invoice."
+    ],
+    [
+     "Number of tools",
+     "Count the products you need to schedule, inspect, and bill."
+    ],
+    [
+     "Scanning",
+     "Check whether your customers need every device scanned."
+    ],
+    [
+     "Accounting",
+     "Ask how invoice data gets to QuickBooks."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Fire Companies Choose ZenFire",
+   "items": [
+    [
+     "Repairs do not slip by",
+     "Every open deficiency stays on your list until it is fixed."
+    ],
+    [
+     "Quotes go out faster",
+     "Techs can write a quote before they leave the site."
+    ],
+    [
+     "NFPA forms are ready",
+     "NFPA 10, 13, 25, 72, and 80 forms are in the app."
+    ],
+    [
+     "You see risk by site",
+     "Each property gets a score, so renewals are easier to plan."
+    ],
+    [
+     "Less typing in the office",
+     "Invoice data goes to QuickBooks."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from BuildingReports to ZenFire",
+  "faqH2": "ZenFire vs BuildingReports FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and BuildingReports?",
+    "BuildingReports focuses on inspection reports and device records. ZenFire also covers the quote, the repair job, and the invoice."
+   ],
+   [
+    "Does BuildingReports have scheduling?",
+    "Yes, through a product called ManagerSeries. ZenFire has scheduling built in and uses AI to plan the day."
+   ],
+   [
+    "Can ZenFire make reports for the AHJ?",
+    "Yes. Reports include findings, photos, and deficiencies, and are ready to send."
+   ],
+   [
+    "Can ZenFire handle large sites with many systems?",
+    "Yes. You can track alarms, sprinklers, extinguishers, and other systems under one account, across many buildings."
+   ],
+   [
+    "Does ZenFire work with QuickBooks?",
+    "Yes. Invoice data goes to QuickBooks, so you do not type it twice."
+   ]
+  ],
+  "rival": "BuildingReports",
+  "rivalLogo": "",
+  "table": [
+   [
+    "§",
+    "Inspection Forms & Compliance"
+   ],
+   [
+    "Pre-Built NFPA Forms (10,13,25,72,80)",
+    1,
+    1
+   ],
+   [
+    "AHJ Compliance Reporting",
+    1,
+    1
+   ],
+   [
+    "Customizable Inspection Forms",
+    1,
+    1
+   ],
+   [
+    "Life Safety System Coverage",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Compliance Documentation"
+   ],
+   [
+    "ScanHistory & LiveArchive Tools",
+    1,
+    0
+   ],
+   [
+    "Inspection Records Over Time",
+    1,
+    1
+   ],
+   [
+    "AHJ Submission-Ready Reports",
+    1,
+    1
+   ],
+   [
+    "National Account / Large Portfolio Support",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Scheduling & Dispatch"
+   ],
+   [
+    "AI-Powered Scheduling",
+    "Not listed",
+    1
+   ],
+   [
+    "Route Optimization",
+    "Not listed",
+    1
+   ],
+   [
+    "Recurring Inspection Automation",
+    1,
+    1
+   ],
+   [
+    "Dispatching & Tracking Tools",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Mobile & Field Operations"
+   ],
+   [
+    "True Offline Mode",
+    1,
+    1
+   ],
+   [
+    "iOS Mobile App (ScanSeries)",
+    1,
+    1
+   ],
+   [
+    "Real-Time Data Sync",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Deficiency & Workflow Management"
+   ],
+   [
+    "Deficiency Tracking",
+    1,
+    1
+   ],
+   [
+    "Automated Deficiency-to-Proposal",
+    "Not listed",
+    1
+   ],
+   [
+    "Proposal Generation",
+    "Not listed",
+    1
+   ],
+   [
+    "Work Order-to-Invoice Automation",
+    "Not listed",
+    1
+   ],
+   [
+    "Full End-to-End Pipeline",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Property & Risk Management"
+   ],
+   [
+    "Property Risk Assessment",
+    1,
+    1
+   ],
+   [
+    "Property Risk Scoring",
+    "Not listed",
+    1
+   ],
+   [
+    "Building Inspection History Access",
+    1,
+    1
+   ],
+   [
+    "Multi-Facility Management",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Customer Portal & Communication"
+   ],
+   [
+    "Customer Self-Service Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Client Quote Approval via Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Client Access to Compliance Reports",
+    1,
+    1
+   ],
+   [
+    "Automated Client Notifications",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Billing & Accounting"
+   ],
+   [
+    "Automated Invoicing",
+    "Not listed",
+    1
+   ],
+   [
+    "QuickBooks Integration",
+    "Not listed",
+    1
+   ],
+   [
+    "Deficiency-to-Invoice Pipeline",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Support & Onboarding"
+   ],
+   [
+    "24/7 Customer Support",
+    "Not listed",
+    1
+   ],
+   [
+    "Dedicated Support Team",
+    "Not listed",
+    1
+   ],
+   [
+    "Learning Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Platform & Scalability"
+   ],
+   [
+    "Purpose-Built for Fire Protection",
+    1,
+    1
+   ],
+   [
+    "End-to-End Business Management",
+    0,
+    1
+   ],
+   [
+    "Cloud-Based Platform",
+    1,
+    1
+   ],
+   [
+    "AI-Powered Features",
+    "Not listed",
+    1
+   ],
+   [
+    "Self-Certification Support",
+    0,
+    1
+   ],
+   [
+    "Bi-Weekly Feature Updates (Free)",
+    0,
+    1
+   ]
+  ],
+  "score": {
+   "total": 40,
+   "us": 39,
+   "them": 20,
+   "part": 0
+  }
+ },
+ {
+  "path": "/zentrades-vs-housecall-pro",
+  "brand": "ZenTrades",
+  "metaTitle": "ZenTrades vs Housecall Pro: Which Fits Your Trade?",
+  "metaDesc": "Compare ZenTrades and Housecall Pro on trade forms, offline work, scheduling and support. See which one fits your crew, then book a demo.",
+  "sources": [
+   [
+    "Housecall Pro AI booking and dispatch",
+    "https://www.housecallpro.com/resources/ai-booking-dispatch-home-services/"
+   ],
+   [
+    "Housecall Pro AI Team",
+    "https://help.housecallpro.com/en/articles/9311875"
+   ],
+   [
+    "Simpro app comparison, December 2026",
+    "https://www.simprogroup.com/blog/best-mobile-app-for-field-service-technicians"
+   ]
+  ],
+  "h1": "ZenTrades vs Housecall Pro: Which One Fits Your Trade?",
+  "intro": "Housecall Pro is a well-known tool for home service businesses. It is easy to use and has a growing set of AI tools. ZenTrades is made for skilled trades that need deeper forms, checklists, and job steps. Here is how they compare.",
+  "diff": {
+   "h2": "ZenTrades vs Housecall Pro: The Main Differences",
+   "intro": "Both tools cover scheduling, quotes, invoices, and payments. These are the places where they differ most.",
+   "items": [
+    [
+     "Built for your trade",
+     "It serves many home service businesses, from cleaning to HVAC.",
+     "There is a version for each trade, like HVAC, plumbing, electrical, and fire. Forms and checklists match the work."
+    ],
+    [
+     "Working with no signal",
+     "Techs can open their schedule and job details offline. One December 2026 review says they cannot edit jobs until they are back online.",
+     "Techs can finish the job, fill out forms, log parts, and get signatures offline. It all syncs later."
+    ],
+    [
+     "Scheduling",
+     "AI helps match jobs to techs by location, skill, and open time.",
+     "AI matches the tech and also builds the full day’s schedule, with drive time in mind."
+    ],
+    [
+     "Support",
+     "The support you get can depend on your plan.",
+     "Every customer gets 24/7 support and an account manager."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "What Housecall Pro Users Say Could Be Better",
+   "intro": "Many small home service teams like Housecall Pro. Some trade users point to these limits.",
+   "items": [
+    [
+     "Bigger jobs",
+     "Some users say it handles simple jobs well but gets harder with multi-step trade work."
+    ],
+    [
+     "Quotes in the field",
+     "Some want an easier way to change a quote and get it approved mid-job."
+    ],
+    [
+     "Reports",
+     "Some want more detail by tech, job type or service."
+    ],
+    [
+     "Support",
+     "Some say reply times change with the plan."
+    ],
+    [
+     "Growing teams",
+     "Some users find job costing and custom steps harder as the crew grows."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Trade Contractors Choose ZenTrades",
+   "items": [
+    [
+     "Forms for your trade",
+     "Start with checklists and job types made for your work."
+    ],
+    [
+     "Real work offline",
+     "Techs do not stop when the signal drops."
+    ],
+    [
+     "Found work becomes paid work",
+     "A tech flags a problem. It becomes a quote, a work order, and an invoice."
+    ],
+    [
+     "Approval on the spot",
+     "Customers sign on the tech’s device or approve by email."
+    ],
+    [
+     "Room to grow",
+     "Start small and add users as you hire."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from Housecall Pro to ZenTrades",
+  "faqH2": "ZenTrades vs Housecall Pro FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenTrades and Housecall Pro?",
+    "Housecall Pro is made for home service businesses of many kinds. ZenTrades is made for skilled trades, with forms and job steps for each one."
+   ],
+   [
+    "Is Housecall Pro good for electricians and plumbers?",
+    "It can work well for small teams with simple jobs. If you need trade forms, offline work, and multi-step jobs, compare it with ZenTrades."
+   ],
+   [
+    "Does Housecall Pro work offline?",
+    "In part. Techs can see their schedule and job details. With ZenTrades, they can also finish the job and get a signature."
+   ],
+   [
+    "Do both have AI scheduling?",
+    "Yes. Both help match techs to jobs. ZenTrades also builds the full day’s schedule."
+   ],
+   [
+    "How does ZenTrades pricing compare to Housecall Pro?",
+    "Housecall Pro lists its plans on its site. ZenTrades builds a quote around your team and the licenses you need. Book a demo to get yours."
+   ]
+  ],
+  "rival": "Housecall Pro",
+  "rivalLogo": "/redesign/competitors/housecallpro.webp",
+  "table": [
+   [
+    "Scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Mobile app",
+    1,
+    1
+   ],
+   [
+    "QuickBooks integration",
+    1,
+    1
+   ],
+   [
+    "Estimates and quotes",
+    1,
+    1
+   ],
+   [
+    "Invoicing",
+    1,
+    1
+   ],
+   [
+    "Payment processing",
+    1,
+    1
+   ],
+   [
+    "Offline mode for field technicians",
+    "Partial (view only)",
+    1
+   ],
+   [
+    "Customer management",
+    1,
+    1
+   ],
+   [
+    "Smart routing / best-tech assignment",
+    1,
+    1
+   ],
+   [
+    "Service agreements / memberships",
+    1,
+    1
+   ],
+   [
+    "GPS tracking",
+    1,
+    1
+   ],
+   [
+    "Reporting and analytics",
+    1,
+    1
+   ],
+   [
+    "Custom forms and checklists",
+    1,
+    1
+   ],
+   [
+    "Signature capture",
+    1,
+    1
+   ],
+   [
+    "Automated call transcription / AI intake",
+    "✓ Paid add-on",
+    1
+   ],
+   [
+    "Notifications and alerts",
+    1,
+    1
+   ],
+   [
+    "Time tracking",
+    1,
+    1
+   ],
+   [
+    "AI-powered scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Hyper-vertical trade-specific workflows",
+    "Partial",
+    1
+   ],
+   [
+    "Deficiency-to-invoice automation",
+    "Not listed",
+    1
+   ]
+  ],
+  "score": {
+   "total": 20,
+   "us": 20,
+   "them": 17,
+   "part": 2
+  }
+ },
+ {
+  "path": "/zentrades-vs-servicetitan",
+  "brand": "ZenTrades",
+  "metaTitle": "ZenTrades vs ServiceTitan: Which Fits Your Shop?",
+  "metaDesc": "Compare ZenTrades and ServiceTitan on setup time, ease of use, offline work and support. See which one fits your shop, then book a demo.",
+  "sources": [
+   [
+    "ServiceTitan offline help page",
+    "https://help.servicetitan.com/docs/servicetitan-field-mobile-app-offline-capabilities"
+   ],
+   [
+    "Housecall Pro guide to AI tools (Dispatch Pro)",
+    "https://www.housecallpro.com/?p=57127"
+   ]
+  ],
+  "h1": "ZenTrades vs ServiceTitan: Which One Fits Your Shop?",
+  "intro": "ServiceTitan is a large, powerful platform. It suits big teams that need many tools and have people to run them. ZenTrades is a simpler choice for solo owners, small shops, and growing crews. Here is how they compare.",
+  "diff": {
+   "h2": "ZenTrades vs ServiceTitan: The Main Differences",
+   "intro": "Both cover scheduling, quotes, invoices, payments and reports. The real question is how much software your shop needs.",
+   "items": [
+    [
+     "Size and fit",
+     "It has a very wide set of features. Some small teams say it is more than they need.",
+     "It works for a shop of any size, even one truck. You get the tools you need for daily work without a long setup."
+    ],
+    [
+     "Getting started",
+     "Some users say setup took longer than they expected.",
+     "Setup takes 1 to 2 weeks for most teams. An onboarding manager helps at each step."
+    ],
+    [
+     "Built for your trade",
+     "One platform serves many trades, both residential and commercial.",
+     "Each trade has its own version. Your forms and checklists are ready when you start."
+    ],
+    [
+     "Account support",
+     "The account help you get can depend on your contract.",
+     "Every customer gets an account manager, whatever the team size."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "What ServiceTitan Users Say Could Be Better",
+   "intro": "ServiceTitan has strong ratings and many loyal users. Some smaller teams on Capterra and GetApp point to these issues.",
+   "items": [
+    [
+     "Total cost",
+     "Some users paid more than they planned once they added extra tools."
+    ],
+    [
+     "Long setup",
+     "Some teams needed a lot of time before they could use it fully."
+    ],
+    [
+     "Learning time",
+     "Some say there is a lot to learn for a small office."
+    ],
+    [
+     "Custom steps",
+     "Some plumbing and electrical users wanted more ways to fit it to their work."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Growing Shops Choose ZenTrades",
+   "items": [
+    [
+     "Less to learn",
+     "Your team gets live training, then videos to go back to."
+    ],
+    [
+     "AI plans the day",
+     "The schedule is built around skills, location, priority and drive time."
+    ],
+    [
+     "Works with no signal",
+     "Techs can finish jobs, forms and signatures offline."
+    ],
+    [
+     "Quote to payment on site",
+     "Quote from your price list, get it signed and take payment before you leave."
+    ],
+    [
+     "One person to call",
+     "Your account manager knows your setup."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from ServiceTitan to ZenTrades",
+  "faqH2": "ZenTrades vs ServiceTitan FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenTrades and ServiceTitan?",
+    "ServiceTitan is a large platform with a very wide set of tools. ZenTrades is simpler to set up and works for shops of any size, with a version for each trade."
+   ],
+   [
+    "Is ServiceTitan too much for a small business?",
+    "It depends on what you need. Some small teams say they do not use most of it. If you want the core tools and a quick start, look at ZenTrades."
+   ],
+   [
+    "Does ServiceTitan work offline?",
+    "Most core work does. A few tasks, such as purchase orders and card swipes, need a connection. ZenTrades also lets techs finish jobs, forms and signatures offline."
+   ],
+   [
+    "How does ZenTrades pricing compare to ServiceTitan?",
+    "Both give you a quote based on your team. Book a demo and we will build yours around the licenses you need."
+   ],
+   [
+    "Does ZenTrades offer 24/7 support?",
+    "Yes. You can reach support day or night, and every customer has an account manager."
+   ]
+  ],
+  "rival": "ServiceTitan",
+  "rivalLogo": "/redesign/competitors/servicetitan.webp",
+  "table": [
+   [
+    "Scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Mobile app (iOS and Android)",
+    1,
+    1
+   ],
+   [
+    "QuickBooks integration",
+    1,
+    1
+   ],
+   [
+    "Estimates and quotes",
+    1,
+    1
+   ],
+   [
+    "Invoicing",
+    1,
+    1
+   ],
+   [
+    "Payment processing",
+    1,
+    1
+   ],
+   [
+    "Customer management (CRM)",
+    1,
+    1
+   ],
+   [
+    "Service agreements and recurring jobs",
+    1,
+    1
+   ],
+   [
+    "Asset and equipment tracking",
+    1,
+    1
+   ],
+   [
+    "GPS tracking",
+    1,
+    1
+   ],
+   [
+    "Time tracking",
+    1,
+    1
+   ],
+   [
+    "Custom forms and checklists",
+    "Limited",
+    1
+   ],
+   [
+    "Signature capture",
+    1,
+    1
+   ],
+   [
+    "Reporting and analytics",
+    1,
+    1
+   ],
+   [
+    "AI-powered auto-scheduling",
+    1,
+    1
+   ],
+   [
+    "Separate version for each trade",
+    "Partial",
+    1
+   ],
+   [
+    "Full offline mode",
+    "Partial (most core work)",
+    1
+   ],
+   [
+    "Flat-rate pricing catalog",
+    1,
+    1
+   ],
+   [
+    "Dedicated account manager (all plans)",
+    "Varies by tier",
+    1
+   ]
+  ],
+  "score": {
+   "total": 19,
+   "us": 19,
+   "them": 15,
+   "part": 4
+  }
+ },
+ {
+  "path": "/zentrades-vs-service-trade",
+  "brand": "ZenTrades",
+  "metaTitle": "ZenTrades vs ServiceTrade: Features Compared",
+  "metaDesc": "Compare ZenTrades and ServiceTrade on trades covered, scheduling, offline work, setup and support. See which one fits your team, then book a demo.",
+  "sources": [
+   [
+    "ServiceTrade app 2.0",
+    "https://servicetrade.com/resources/blog/announcing-servicetrade-mobile-app-version-2-0/"
+   ],
+   [
+    "ServiceTrade reviews on Capterra",
+    "https://www.capterra.com/p/132690/ServiceTrade-Commercial/reviews/"
+   ],
+   [
+    "Connecteam review",
+    "https://connecteam.com/reviews/servicetrade/"
+   ]
+  ],
+  "h1": "ZenTrades vs ServiceTrade: Which One Fits Your Trade?",
+  "intro": "ZenTrades and ServiceTrade both help field service contractors run jobs without paper. ServiceTrade is built mainly for commercial HVAC, mechanical and fire teams. ZenTrades covers more trades and works for shops of any size. Here is how they compare.",
+  "diff": {
+   "h2": "ZenTrades vs ServiceTrade: The Main Differences",
+   "intro": "ServiceTrade is a good tool, and many commercial HVAC and mechanical teams like it. The real question is which one fits your trade and your crew. These are the main differences.",
+   "items": [
+    [
+     "Trades covered",
+     "ServiceTrade focuses on commercial HVAC, mechanical and fire contractors.",
+     "ZenTrades has a version for each trade, including HVAC, plumbing, electrical and fire. Forms, checklists and workflows match the work your techs do."
+    ],
+    [
+     "Scheduling",
+     "ServiceTrade has a drag-and-drop board. Its AI can suggest a tech and a time slot.",
+     "ZenTrades matches techs to jobs by skill, location and open time. It then builds the day’s schedule for you."
+    ],
+    [
+     "Working offline",
+     "ServiceTrade has an offline mode. One Capterra user called it spotty and said notes went missing after a sync.",
+     "Techs can finish jobs, fill out forms, log parts and get signatures with no signal. It all syncs when they are back online."
+    ],
+    [
+     "Account support",
+     "The level of account help can depend on your plan.",
+     "Every customer gets an onboarding manager for setup. After that, you get your own account manager, whatever your team size."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "What ServiceTrade Users Say Could Be Better",
+   "intro": "ServiceTrade gets high ratings overall. Still, some users on Capterra, GetApp and Software Advice point to the same few problems.",
+   "items": [
+    [
+     "Reports",
+     "Some users say reports are hard to use. It can take time to learn where the numbers are."
+    ],
+    [
+     "Setup",
+     "Some users found setup harder than they expected, mostly when adding assets and repeat jobs."
+    ],
+    [
+     "Updates",
+     "One user was stuck at a customer site for an extra half hour because of an update."
+    ],
+    [
+     "Custom options",
+     "Users outside HVAC and mechanical work say there are fewer ways to change job types, forms and workflows."
+    ],
+    [
+     "Mobile app",
+     "One user said video clips are capped at 10 seconds. Another missed having a back button."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Contractors Choose ZenTrades",
+   "items": [
+    [
+     "AI plans the day",
+     "The AI looks at skills, location, job priority and drive time. Your dispatcher spends less time moving jobs around."
+    ],
+    [
+     "Works with no signal",
+     "Basements and back roads do not stop the job. Techs keep working, and the app syncs later."
+    ],
+    [
+     "Set up for your trade",
+     "Your forms, checklists and price lists fit your trade. Your techs do not start with a blank screen."
+    ],
+    [
+     "Quote to payment on site",
+     "Techs can build a quote, get it signed, send the invoice and take payment on site."
+    ],
+    [
+     "One person to call",
+     "Your account manager knows your setup. You do not start over with a new agent each time."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from ServiceTrade to ZenTrades",
+  "faqH2": "ZenTrades vs ServiceTrade FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenTrades and ServiceTrade?",
+    "ServiceTrade is made mainly for commercial HVAC, mechanical and fire contractors. ZenTrades covers more trades, with forms and workflows for each one."
+   ],
+   [
+    "Is ServiceTrade a good fit for all trades?",
+    "It fits commercial HVAC, mechanical and fire work best. Plumbing and electrical teams can use it, but some users say it is harder to change for other trades."
+   ],
+   [
+    "Does ServiceTrade work offline?",
+    "Yes, though some users report sync problems. ZenTrades lets techs finish jobs, forms and signatures offline. Test both apps with no signal before you choose."
+   ],
+   [
+    "How does ZenTrades pricing compare to ServiceTrade?",
+    "Both give you a quote based on your team. Book a demo and we will build a quote around the licenses you need."
+   ],
+   [
+    "Does ZenTrades offer 24/7 support?",
+    "Yes. You can reach ZenTrades support day or night. You also get an account manager who knows your setup."
+   ]
+  ],
+  "rival": "ServiceTrade",
+  "rivalLogo": "/redesign/competitors/servicetrade.webp",
+  "table": [
+   [
+    "Scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Mobile app (iOS and Android)",
+    1,
+    1
+   ],
+   [
+    "QuickBooks integration",
+    1,
+    1
+   ],
+   [
+    "Estimates and quotes",
+    1,
+    1
+   ],
+   [
+    "Custom forms and checklists",
+    "Limited",
+    1
+   ],
+   [
+    "Invoicing",
+    1,
+    1
+   ],
+   [
+    "AI-powered scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Payment processing",
+    1,
+    1
+   ],
+   [
+    "Customer management (CRM)",
+    1,
+    1
+   ],
+   [
+    "Hyper-vertical trade-specific workflows",
+    "Partial",
+    1
+   ],
+   [
+    "Service agreements / recurring jobs",
+    1,
+    1
+   ],
+   [
+    "Asset and equipment tracking",
+    1,
+    1
+   ],
+   [
+    "GPS tracking",
+    1,
+    1
+   ],
+   [
+    "Time tracking",
+    1,
+    1
+   ],
+   [
+    "Flat-rate pricing catalog",
+    "Limited",
+    1
+   ],
+   [
+    "Signature capture",
+    1,
+    1
+   ],
+   [
+    "Reporting and analytics",
+    1,
+    1
+   ],
+   [
+    "Full offline mode",
+    "Partial",
+    1
+   ],
+   [
+    "Dedicated account manager (all plans)",
+    "Varies by tier",
+    1
+   ]
+  ],
+  "score": {
+   "total": 19,
+   "us": 19,
+   "them": 14,
+   "part": 5
+  }
+ },
+ {
+  "path": "/zentrades-vs-fieldedge",
+  "brand": "ZenTrades",
+  "metaTitle": "ZenTrades vs FieldEdge: Which Fits Your Shop?",
+  "metaDesc": "Compare ZenTrades and FieldEdge on scheduling, trade forms, the tech app and support. See which one fits your shop, then book a demo.",
+  "sources": [
+   [
+    "Simpro app comparison, December 2026",
+    "https://www.simprogroup.com/blog/best-mobile-app-for-field-service-technicians"
+   ],
+   [
+    "FieldEdge on Capterra",
+    "https://www.capterra.com/p/111740/FieldEdge/"
+   ]
+  ],
+  "h1": "ZenTrades vs FieldEdge: Which One Fits Your Shop?",
+  "intro": "FieldEdge has served HVAC, plumbing and electrical shops for many years. It has a solid dispatch board and service agreements. ZenTrades adds AI scheduling and a version for each trade, including fire. Here is how they compare.",
+  "diff": {
+   "h2": "ZenTrades vs FieldEdge: The Main Differences",
+   "intro": "Both tools cover dispatch, quotes, invoices and QuickBooks. These are the places where they differ.",
+   "items": [
+    [
+     "Scheduling",
+     "FieldEdge has a drag-and-drop board. Your dispatcher decides who goes where.",
+     "ZenTrades matches techs to jobs by skill, location and open time. It then builds the day for you."
+    ],
+    [
+     "Built for your trade",
+     "One product serves HVAC, plumbing, electrical and other home service trades.",
+     "Each trade has its own version, with forms and checklists that fit the work."
+    ],
+    [
+     "Fire work",
+     "Its main focus is home service trades, not fire inspections.",
+     "Fire teams use ZenFire, with NFPA forms and a path from deficiency to invoice."
+    ],
+    [
+     "Support",
+     "The support you get can depend on your plan.",
+     "Every customer gets 24/7 support and an account manager."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "What FieldEdge Users Say Could Be Better",
+   "intro": "Some users on Capterra and Trustpilot point to these issues.",
+   "items": [
+    [
+     "Invoices",
+     "Some users report wrong invoices or work that did not save."
+    ],
+    [
+     "Tech app",
+     "Some users had trouble with the older app. Ask to see the new version on a demo."
+    ],
+    [
+     "Reports",
+     "One user wanted commission reports and a list of jobs not yet invoiced."
+    ],
+    [
+     "Tech performance",
+     "One review wanted more ways to track how techs spend their time."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Contractors Choose ZenTrades",
+   "items": [
+    [
+     "AI plans the day",
+     "Your dispatcher starts with a full schedule and fixes only what changes."
+    ],
+    [
+     "Found work becomes paid work",
+     "A tech flags a problem. It turns into a quote, a work order and an invoice."
+    ],
+    [
+     "Approval on the spot",
+     "Customers sign on an iPad or approve by email."
+    ],
+    [
+     "Office and field stay in step",
+     "The office sees each job update as it happens."
+    ],
+    [
+     "Works with no signal",
+     "Techs can finish jobs and forms offline."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from FieldEdge to ZenTrades",
+  "faqH2": "ZenTrades vs FieldEdge FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenTrades and FieldEdge?",
+    "FieldEdge is one product for home service trades. ZenTrades has a version for each trade and uses AI to plan the day."
+   ],
+   [
+    "Is FieldEdge good for fire protection companies?",
+    "Fire inspections are not its main focus. If you need NFPA forms and deficiency tracking, look at ZenFire."
+   ],
+   [
+    "Do ZenTrades and FieldEdge work offline?",
+    "Yes. FieldEdge now lists an offline mode for its app. ZenTrades lets techs finish jobs, forms and signatures with no signal."
+   ],
+   [
+    "Does FieldEdge have AI scheduling?",
+    "FieldEdge uses a dispatch board that your office runs. ZenTrades uses AI to match techs to jobs and build the day."
+   ],
+   [
+    "How does ZenTrades pricing compare to FieldEdge?",
+    "Both give you a quote based on your team. Book a demo and we will build a quote around the licenses you need."
+   ]
+  ],
+  "rival": "FieldEdge",
+  "rivalLogo": "/redesign/competitors/fieldedge.webp",
+  "table": [
+   [
+    "Scheduling and dispatch",
+    1,
+    1
+   ],
+   [
+    "Mobile app",
+    1,
+    1
+   ],
+   [
+    "QuickBooks integration",
+    1,
+    1
+   ],
+   [
+    "Estimates and quotes",
+    1,
+    1
+   ],
+   [
+    "Fire inspection workflows",
+    0,
+    1
+   ],
+   [
+    "Invoicing",
+    1,
+    1
+   ],
+   [
+    "Payment processing",
+    1,
+    1
+   ],
+   [
+    "Customer management",
+    1,
+    1
+   ],
+   [
+    "Service agreements",
+    1,
+    1
+   ],
+   [
+    "Smart routing / best-tech assignment",
+    0,
+    1
+   ],
+   [
+    "Reporting and analytics",
+    1,
+    1
+   ],
+   [
+    "GPS tracking",
+    1,
+    1
+   ],
+   [
+    "Hyper-vertical trade-specific workflows",
+    0,
+    1
+   ],
+   [
+    "Time tracking",
+    1,
+    1
+   ],
+   [
+    "NFPA/compliance-focused workflows",
+    0,
+    1
+   ],
+   [
+    "Custom forms",
+    1,
+    1
+   ],
+   [
+    "Signature capture",
+    1,
+    1
+   ],
+   [
+    "Notifications and alerts",
+    1,
+    1
+   ],
+   [
+    "AI-powered scheduling and dispatch",
+    0,
+    1
+   ]
+  ],
+  "score": {
+   "total": 19,
+   "us": 19,
+   "them": 14,
+   "part": 0
+  }
+ },
+ {
+  "path": "/zenfire-vs-uptick",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs Uptick: Fire Protection Software Compared",
+  "metaDesc": "Compare ZenFire and Uptick on scheduling, quotes, risk scores and support. See which one fits your fire business, then book a demo.",
+  "sources": [
+   [
+    "ServiceTrade comparison of Uptick",
+    "https://servicetrade.com/?p=78642"
+   ],
+   [
+    "Uptick on Software Finder",
+    "https://softwarefinder.com/field-service/uptick"
+   ],
+   [
+    "Uptick on Software Advice",
+    "https://www.softwareadvice.com/product/200605-Maintenance/"
+   ]
+  ],
+  "h1": "ZenFire vs Uptick: Which One Fits Your Fire Business?",
+  "intro": "Uptick and ZenFire are both made for fire protection companies. Uptick began in Australia and now works in the US too. ZenFire is built around NFPA work in the US. Here is how they compare.",
+  "diff": {
+   "h2": "ZenFire vs Uptick: The Main Differences",
+   "intro": "Both tools have NFPA forms, quotes, invoices and a customer portal. Look at these points before you choose.",
+   "items": [
+    [
+     "Home market",
+     "Uptick is widely used in Australia, New Zealand and the UK. It also has a US team and NFPA forms.",
+     "ZenFire is made for fire contractors who work with NFPA codes and local AHJs."
+    ],
+    [
+     "Planning the day",
+     "You can schedule by tech, place or skill, and it helps with routes.",
+     "ZenFire’s AI builds the day by location, skill and priority. Your office checks it and makes changes."
+    ],
+    [
+     "From deficiency to invoice",
+     "Techs can record a deficiency and create a quote. Customers can approve it online.",
+     "The quote is built when the tech flags the deficiency. After approval, it becomes a work order and then an invoice."
+    ],
+    [
+     "Risk by property",
+     "We did not find a risk score in the sources we checked. Ask about it on a demo.",
+     "Each property gets a risk score based on values you set."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "5 Things to Check Before You Choose",
+   "intro": "",
+   "items": [
+    [
+     "Your codes",
+     "Bring a real NFPA 25 or NFPA 72 job to both demos."
+    ],
+    [
+     "Your AHJ",
+     "Ask to see a report your fire department would accept."
+    ],
+    [
+     "Repairs",
+     "Count the steps from deficiency to paid invoice."
+    ],
+    [
+     "Support hours",
+     "Ask when you can reach a person in your time zone."
+    ],
+    [
+     "Risk",
+     "Ask how you would find the sites that need work first."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Fire Companies Choose ZenFire",
+   "items": [
+    [
+     "Made for NFPA work",
+     "Forms for NFPA 10, 13, 25, 72 and 80 are ready on day one."
+    ],
+    [
+     "The day is planned for you",
+     "AI sorts the routes each morning."
+    ],
+    [
+     "Repairs keep moving",
+     "The deficiency, quote, work order and invoice stay linked."
+    ],
+    [
+     "You see risk early",
+     "Each property has a score."
+    ],
+    [
+     "24/7 support",
+     "You can reach us day or night."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from Uptick to ZenFire",
+  "faqH2": "ZenFire vs Uptick FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and Uptick?",
+    "Both cover inspections, quotes and invoices. ZenFire adds AI day planning, a risk score for each property and 24/7 support."
+   ],
+   [
+    "Does Uptick work for US fire companies?",
+    "Yes. Uptick has a US team and NFPA forms. ZenFire is built around NFPA work, so compare how each one handles your forms."
+   ],
+   [
+    "Do both have a customer portal?",
+    "Yes. Customers can see their records and approve quotes online in both."
+   ],
+   [
+    "Does ZenFire work with no signal?",
+    "Yes. Data is saved on the device and syncs when the tech is back online."
+   ],
+   [
+    "Can ZenFire handle repeat inspections?",
+    "Yes. You set the schedule once. ZenFire then sends reminders and assigns the jobs."
+   ]
+  ],
+  "rival": "Uptick",
+  "rivalLogo": "",
+  "table": [
+   [
+    "§",
+    "Inspection Forms & Compliance"
+   ],
+   [
+    "Pre-Built NFPA Forms (10,13,25,72,80)",
+    1,
+    1
+   ],
+   [
+    "Customizable Inspection Forms",
+    1,
+    1
+   ],
+   [
+    "Configurable Checklists",
+    1,
+    1
+   ],
+   [
+    "AHJ Submission-Ready Reports",
+    1,
+    1
+   ],
+   [
+    "Compliance Tracking Engine",
+    1,
+    1
+   ],
+   [
+    "Photo Capture During Inspection",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Scheduling & Dispatch"
+   ],
+   [
+    "AI-Powered Scheduling",
+    1,
+    1
+   ],
+   [
+    "Route Optimization",
+    1,
+    1
+   ],
+   [
+    "Recurring Inspection Automation",
+    1,
+    1
+   ],
+   [
+    "Automated Reminders to Clients",
+    1,
+    1
+   ],
+   [
+    "Drag-and-Drop Scheduler",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Mobile & Field Operations"
+   ],
+   [
+    "True Offline Mode",
+    1,
+    1
+   ],
+   [
+    "iOS Mobile App",
+    1,
+    1
+   ],
+   [
+    "Real-Time Field Updates",
+    1,
+    1
+   ],
+   [
+    "Local Data Storage on Device",
+    1,
+    1
+   ],
+   [
+    "Auto-Sync on Reconnect",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Deficiency & Workflow Management"
+   ],
+   [
+    "Deficiency Tracking",
+    1,
+    1
+   ],
+   [
+    "Automated Deficiency-to-Proposal",
+    "Partial",
+    1
+   ],
+   [
+    "Proposal-to-Work Order Automation",
+    "Not listed",
+    1
+   ],
+   [
+    "Work Order-to-Invoice Automation",
+    "Not listed",
+    1
+   ],
+   [
+    "Full Pipeline Without Manual Triggers",
+    "Not listed",
+    1
+   ],
+   [
+    "Zero Re-Entry Across Pipeline",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Property & Risk Management"
+   ],
+   [
+    "Property Risk Assessment",
+    "Not listed",
+    1
+   ],
+   [
+    "Property Risk Scoring",
+    "Not listed",
+    1
+   ],
+   [
+    "Asset & Equipment Management",
+    1,
+    1
+   ],
+   [
+    "Multi-Site Portfolio Management",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Customer Portal"
+   ],
+   [
+    "Customer Self-Service Portal",
+    1,
+    1
+   ],
+   [
+    "Online Quote Approval via Portal",
+    1,
+    1
+   ],
+   [
+    "Client Access to Service History",
+    1,
+    1
+   ],
+   [
+    "Client Access to Compliance Reports",
+    1,
+    1
+   ],
+   [
+    "Automated Client Notifications",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Billing & Accounting"
+   ],
+   [
+    "Invoicing Tools",
+    1,
+    1
+   ],
+   [
+    "Quoting Tools",
+    1,
+    1
+   ],
+   [
+    "QuickBooks Integration",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Support & Onboarding"
+   ],
+   [
+    "24/7 Customer Support",
+    "Not listed",
+    1
+   ],
+   [
+    "Dedicated Support Team",
+    "Not listed",
+    1
+   ],
+   [
+    "Learning Portal / Training Resources",
+    "Not listed",
+    1
+   ],
+   [
+    "Live Onboarding Sessions",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Platform"
+   ],
+   [
+    "Purpose-Built for Fire Protection",
+    1,
+    1
+   ],
+   [
+    "Cloud-Based Platform",
+    1,
+    1
+   ],
+   [
+    "Real-Time Reporting Dashboards",
+    1,
+    1
+   ],
+   [
+    "Platform Customization",
+    "Not listed",
+    1
+   ],
+   [
+    "Self-Certification Support",
+    0,
+    1
+   ],
+   [
+    "Bi-Weekly New Feature Updates",
+    0,
+    1
+   ]
+  ],
+  "score": {
+   "total": 44,
+   "us": 44,
+   "them": 29,
+   "part": 1
+  }
+ },
+ {
+  "path": "/zenfire-vs-inspectntrack",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs InspectNTrack: Which One Fits You? | ZenFire",
+  "metaDesc": "Compare ZenFire and InspectNTrack on inspections, scanning, quotes and invoices. See which one fits your fire business, then book a demo.",
+  "sources": [
+   [
+    "InspectNTrack on Capterra",
+    "https://www.capterra.com/p/211507/InspectNTrack/"
+   ],
+   [
+    "InspectNTrack on GetApp",
+    "https://www.getapp.com/operations-management-software/a/inspectntrack/"
+   ]
+  ],
+  "h1": "ZenFire vs InspectNTrack: Which One Fits You?",
+  "intro": "InspectNTrack is a scanning app for safety inspections. It helps you track each device and prove it was checked. ZenFire is for fire companies that also need to quote, repair and bill. Here is how they compare.",
+  "diff": {
+   "h2": "ZenFire vs InspectNTrack: The Main Differences",
+   "intro": "Both tools let you inspect on a phone or tablet, even with no signal. They differ in what they help you do next.",
+   "items": [
+    [
+     "Who it is made for",
+     "It suits safety teams that check their own equipment, such as plants, airports and colleges.",
+     "It is made for fire contractors who inspect and repair systems for customers."
+    ],
+    [
+     "Scanning",
+     "Barcode, QR code and RFID scanning are its main strength.",
+     "ZenFire tracks systems and equipment by site. If you scan every device, ask about it on a demo."
+    ],
+    [
+     "After the inspection",
+     "It records failed items and keeps the history.",
+     "A deficiency becomes a quote, then a work order, then an invoice."
+    ],
+    [
+     "Planning the day",
+     "It tracks due dates and schedules inspections.",
+     "AI also plans each tech’s route by location, skill and priority."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "5 Things to Check Before You Choose",
+   "intro": "",
+   "items": [
+    [
+     "Whose equipment is it?",
+     "Do you check your own sites, or do you serve customers?"
+    ],
+    [
+     "Scanning",
+     "Do you need to scan each device?"
+    ],
+    [
+     "Repairs",
+     "Do you quote and fix what you find?"
+    ],
+    [
+     "Billing",
+     "Do you need invoices in the same tool?"
+    ],
+    [
+     "Growth",
+     "Will you add alarms, sprinklers or hoods next year?"
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Fire Companies Choose ZenFire",
+   "items": [
+    [
+     "One tool for the full job",
+     "Inspect, quote, repair and bill in one place."
+    ],
+    [
+     "NFPA forms on day one",
+     "NFPA 10, 13, 25, 72 and 80 forms are ready to use."
+    ],
+    [
+     "Techs drive less",
+     "AI plans the route for each day."
+    ],
+    [
+     "Open repairs stay in view",
+     "Each one stays on your list until it is done."
+    ],
+    [
+     "Easy for customers",
+     "They can approve quotes and see reports online."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from InspectNTrack to ZenFire",
+  "faqH2": "ZenFire vs InspectNTrack FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and InspectNTrack?",
+    "InspectNTrack helps you scan, check and record equipment. ZenFire also helps fire contractors quote repairs, plan routes and send invoices."
+   ],
+   [
+    "Can InspectNTrack handle more than extinguishers?",
+    "Yes. It can be set up for many types of equipment. ZenFire comes with NFPA forms for sprinklers, alarms and other systems."
+   ],
+   [
+    "Does ZenFire support barcode scanning?",
+    "ZenFire tracks equipment for each site. If scanning every device matters to you, bring it up on your demo and we will show you what is possible."
+   ],
+   [
+    "Is ZenFire good for a small extinguisher company?",
+    "Yes. You can start with extinguishers and add alarms or sprinklers later. ZenFire also works for solo owners."
+   ],
+   [
+    "What devices does ZenFire work on?",
+    "The app works on iPhone and iPad, with full offline use."
+   ]
+  ],
+  "rival": "InspectNTrack",
+  "rivalLogo": "",
+  "table": [
+   [
+    "§",
+    "Inspection Forms & Compliance"
+   ],
+   [
+    "Pre-Built NFPA Forms (10,13,25,72,80)",
+    1,
+    1
+   ],
+   [
+    "Broad Fire System Inspection Coverage",
+    1,
+    1
+   ],
+   [
+    "Fire Alarm Inspection Support",
+    "Set up with custom forms",
+    1
+   ],
+   [
+    "Sprinkler Inspection Support",
+    "Set up with custom forms",
+    1
+   ],
+   [
+    "Fire Extinguisher Inspection Support",
+    1,
+    1
+   ],
+   [
+    "OSHA & EHS Compliance Forms",
+    1,
+    0
+   ],
+   [
+    "AHJ Submission-Ready Reports",
+    "Not listed",
+    1
+   ],
+   [
+    "Customizable Checklists per Inspection",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Scheduling & Dispatch"
+   ],
+   [
+    "AI-Powered Scheduling",
+    "Not listed",
+    1
+   ],
+   [
+    "Route Optimization",
+    "Not listed",
+    1
+   ],
+   [
+    "Recurring Inspection Automation",
+    1,
+    1
+   ],
+   [
+    "Technician Route Assignments",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Mobile & Field Operations"
+   ],
+   [
+    "True Offline Mode",
+    1,
+    1
+   ],
+   [
+    "iOS Mobile App",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Deficiency & Workflow Management"
+   ],
+   [
+    "Deficiency Tracking",
+    1,
+    1
+   ],
+   [
+    "Automated Deficiency-to-Proposal",
+    "Not listed",
+    1
+   ],
+   [
+    "Proposal-to-Work Order Automation",
+    "Not listed",
+    1
+   ],
+   [
+    "Work Order-to-Invoice Automation",
+    "Not listed",
+    1
+   ],
+   [
+    "Full Pipeline (No Separate Tool)",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Property & Risk Management"
+   ],
+   [
+    "Property Risk Assessment",
+    "Not listed",
+    1
+   ],
+   [
+    "Property Risk Scoring",
+    "Not listed",
+    1
+   ],
+   [
+    "Multi-Site Portfolio Management",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Customer Portal & Communication"
+   ],
+   [
+    "Customer Self-Service Portal",
+    1,
+    1
+   ],
+   [
+    "Client Inspection Data Access",
+    1,
+    1
+   ],
+   [
+    "Client Quote Approval via Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Client Access to Compliance Reports",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Billing & Accounting"
+   ],
+   [
+    "Automated Invoicing",
+    "Not listed",
+    1
+   ],
+   [
+    "Native Deficiency-to-Invoice Pipeline",
+    "Not listed",
+    1
+   ],
+   [
+    "QuickBooks Integration",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Support & Onboarding"
+   ],
+   [
+    "24/7 Customer Support",
+    "Not listed",
+    1
+   ],
+   [
+    "Learning Portal",
+    "Not listed",
+    1
+   ],
+   [
+    "Dedicated Onboarding Team",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Platform & Scalability"
+   ],
+   [
+    "Purpose-Built for Fire Protection",
+    "Safety inspections of any equipment",
+    1
+   ],
+   [
+    "End-to-End Business Management",
+    0,
+    1
+   ],
+   [
+    "Cloud-Based Platform",
+    1,
+    1
+   ],
+   [
+    "Apple App Store Available",
+    1,
+    1
+   ],
+   [
+    "Self-Certification Support",
+    0,
+    1
+   ],
+   [
+    "AI-Powered Features",
+    "Not listed",
+    1
+   ],
+   [
+    "Bi-Weekly Feature Updates (Free)",
+    0,
+    1
+   ]
+  ],
+  "score": {
+   "total": 39,
+   "us": 38,
+   "them": 14,
+   "part": 3
+  }
+ },
+ {
+  "path": "/zenfire-vs-servicetrade",
+  "brand": "ZenFire",
+  "metaTitle": "ZenFire vs ServiceTrade: Fire Software Compared",
+  "metaDesc": "Compare ZenFire and ServiceTrade for fire protection work: NFPA forms, scheduling, risk scores and support. See which one fits your team.",
+  "sources": [
+   [
+    "ServiceTrade on fire protection features",
+    "https://servicetrade.com/?p=72323"
+   ],
+   [
+    "ServiceTrade reviews on Capterra",
+    "https://www.capterra.com/p/132690/ServiceTrade-Commercial/reviews/"
+   ],
+   [
+    "Connecteam review",
+    "https://connecteam.com/reviews/servicetrade/"
+   ]
+  ],
+  "h1": "ZenFire vs ServiceTrade: Which One Fits Your Fire Business?",
+  "intro": "ServiceTrade serves commercial HVAC, mechanical and fire contractors. ZenFire is made only for fire protection. If you run several trades, ServiceTrade may suit you. If fire is your main work, here is what to compare.",
+  "diff": {
+   "h2": "ZenFire vs ServiceTrade: The Main Differences",
+   "intro": "Both tools have fire inspection forms, quotes, scheduling, invoices and a customer portal. These are the points that set them apart.",
+   "items": [
+    [
+     "Focus",
+     "It is built for several commercial trades. Fire is one of them.",
+     "Fire is all we do in ZenFire. The forms, words and steps match your work."
+    ],
+    [
+     "Planning the day",
+     "It has a dispatch board and map. Its AI can suggest a tech and a time slot.",
+     "ZenFire’s AI builds the full day of inspections by location, skill and priority."
+    ],
+    [
+     "Risk by property",
+     "It keeps a full history of assets and jobs for each site.",
+     "ZenFire also gives each property a risk score, so you know where to look first."
+    ],
+    [
+     "Support",
+     "Users rate its support well. Ask what hours you can call.",
+     "Support is open 24/7, and you get your own account manager."
+    ]
+   ]
+  },
+  "mid": {
+   "h2": "5 Things to Check Before You Choose",
+   "intro": "",
+   "items": [
+    [
+     "Your trades",
+     "Is fire your main work, or one of several trades?"
+    ],
+    [
+     "Your forms",
+     "Bring your hardest NFPA inspection to both demos."
+    ],
+    [
+     "No signal",
+     "Turn off the signal and finish a full inspection."
+    ],
+    [
+     "Your day",
+     "Ask each tool to plan ten inspections for two techs."
+    ],
+    [
+     "After hours",
+     "Ask who answers when a tech is stuck at night."
+    ]
+   ]
+  },
+  "why": {
+   "h2": "Why Fire Companies Choose ZenFire",
+   "items": [
+    [
+     "Made only for fire",
+     "You do not work around HVAC or mechanical tools you never use."
+    ],
+    [
+     "NFPA forms on day one",
+     "NFPA 10, 13, 25, 72 and 80 forms are ready to use."
+    ],
+    [
+     "The day is planned for you",
+     "AI sorts the inspections and the routes."
+    ],
+    [
+     "You see risk early",
+     "Each property has a score."
+    ],
+    [
+     "Works for any size",
+     "Solo owners and growing teams both use it."
+    ]
+   ]
+  },
+  "switchH2": "How to Switch from ServiceTrade to ZenFire",
+  "faqH2": "ZenFire vs ServiceTrade FAQs",
+  "faqs": [
+   [
+    "What is the main difference between ZenFire and ServiceTrade?",
+    "ServiceTrade covers several commercial trades. ZenFire is only for fire protection, with AI day planning and a risk score for each property."
+   ],
+   [
+    "Is ServiceTrade good for fire protection companies?",
+    "Yes, many fire contractors use it. It can suit companies that also do HVAC or mechanical work. If you only do fire, compare it with ZenFire."
+   ],
+   [
+    "Does ZenFire work offline?",
+    "Yes. Techs can finish an inspection with no signal. The data syncs when they are back online."
+   ],
+   [
+    "Does ZenFire work with QuickBooks?",
+    "Yes. Invoice data goes to QuickBooks, so your office does not type it twice."
+   ],
+   [
+    "What size of company is ZenFire for?",
+    "ZenFire works for solo owners, small shops and larger teams."
+   ]
+  ],
+  "rival": "ServiceTrade",
+  "rivalLogo": "",
+  "table": [
+   [
+    "§",
+    "Inspection Forms & Compliance"
+   ],
+   [
+    "Pre-Built NFPA Forms (10,13,25,72,80)",
+    1,
+    1
+   ],
+   [
+    "Purpose-Built Fire Inspection Forms",
+    1,
+    1
+   ],
+   [
+    "AHJ Submission-Ready Reports",
+    1,
+    1
+   ],
+   [
+    "Customizable Inspection Forms",
+    1,
+    1
+   ],
+   [
+    "Compliance Tracking",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Scheduling & Dispatch"
+   ],
+   [
+    "AI-Powered Scheduling",
+    "Partial",
+    1
+   ],
+   [
+    "Route Optimization",
+    "Not listed",
+    1
+   ],
+   [
+    "Recurring Inspection Automation",
+    1,
+    1
+   ],
+   [
+    "Scheduling & Dispatching Tools",
+    1,
+    1
+   ],
+   [
+    "Automated Client Reminders",
+    "Not listed",
+    1
+   ],
+   [
+    "§",
+    "Mobile & Field Operations"
+   ],
+   [
+    "True Offline Mode",
+    "Partial",
+    1
+   ],
+   [
+    "iOS Mobile App",
+    1,
+    1
+   ],
+   [
+    "Real-Time Field Updates",
+    1,
+    1
+   ],
+   [
+    "Photo Capture in Field",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Deficiency & Workflow Management"
+   ],
+   [
+    "Deficiency Tracking",
+    1,
+    1
+   ],
+   [
+    "Automated Deficiency-to-Proposal",
+    1,
+    1
+   ],
+   [
+    "Full Pipeline (Inspection → Invoice)",
+    1,
+    1
+   ],
+   [
+    "Property Risk Assessment",
+    "Not listed",
+    1
+   ],
+   [
+    "Property Risk Scoring",
+    "Not listed",
+    1
+   ],
+   [
+    "Multi-Site Account Management",
+    1,
+    1
+   ],
+   [
+    "Commercial Account History",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Customer Portal & Communication"
+   ],
+   [
+    "Customer Self-Service Portal",
+    1,
+    1
+   ],
+   [
+    "Client Access to Service History",
+    1,
+    1
+   ],
+   [
+    "Client Access to Inspection Reports",
+    1,
+    1
+   ],
+   [
+    "Online Quote Approval",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Billing & Accounting"
+   ],
+   [
+    "Automated Invoicing",
+    1,
+    1
+   ],
+   [
+    "QuickBooks Integration",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Support & Onboarding"
+   ],
+   [
+    "24/7 Customer Support",
+    "Not listed",
+    1
+   ],
+   [
+    "Quoting Tools",
+    1,
+    1
+   ],
+   [
+    "§",
+    "Platform & Scalability"
+   ],
+   [
+    "Purpose-Built for Fire Protection",
+    "One of several trades",
+    1
+   ],
+   [
+    "Cloud-Based Platform",
+    1,
+    1
+   ],
+   [
+    "CRM / Customer Management",
+    1,
+    1
+   ],
+   [
+    "Reporting & Analytics",
+    1,
+    1
+   ],
+   [
+    "Platform Customization",
+    "Not listed",
+    1
+   ],
+   [
+    "Self-Certification Support",
+    0,
+    1
+   ],
+   [
+    "AI-Based Features",
+    1,
+    1
+   ]
+  ],
+  "score": {
+   "total": 36,
+   "us": 36,
+   "them": 26,
+   "part": 3
+  }
+ }
+]
