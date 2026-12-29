@@ -1220,7 +1220,7 @@
  "/zenfire/blog": {
   "file": "zenfire__blog.json",
   "type": "page",
-  "modified": "2026-12-10T15:41:48+00:00",
+  "modified": "2026-12-29T19:29:30+00:00",
   "title": "ZenFire Blog: Fire Protection and Inspection Tips",
   "noindex": false
  },
@@ -11939,6 +11939,62 @@
   "type": "post",
   "modified": "2026-12-10T15:41:48+00:00",
   "title": "Brycer Compliance Engine: A Contractor's Filing Guide",
+  "noindex": false
+ },
+ "/zenfire/blog/fire-safety-system-maintenance": {
+  "file": "zenfire__blog__fire-safety-system-maintenance.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "Fire Safety System Maintenance: NFPA Schedule Guide",
+  "noindex": false
+ },
+ "/zenfire/blog/clean-agent-fire-suppression-system": {
+  "file": "zenfire__blog__clean-agent-fire-suppression-system.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "Clean Agent Fire Suppression System: Agents, Cost, NFPA 2001",
+  "noindex": false
+ },
+ "/zenfire/blog/fire-hydrant-history": {
+  "file": "zenfire__blog__fire-hydrant-history.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "Fire Hydrant History: From Wooden Plugs to Smart Hydrants",
+  "noindex": false
+ },
+ "/zenfire/blog/fire-damper-inspection": {
+  "file": "zenfire__blog__fire-damper-inspection.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "Fire Damper Inspection: NFPA 80 Intervals, Tests and Records",
+  "noindex": false
+ },
+ "/zenfire/blog/best-erp-for-growing-fire-protection-business": {
+  "file": "zenfire__blog__best-erp-for-growing-fire-protection-business.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "Best ERP for a Growing Fire Protection Business (2026)",
+  "noindex": false
+ },
+ "/zenfire/blog/quarterly-fire-sprinkler-inspection": {
+  "file": "zenfire__blog__quarterly-fire-sprinkler-inspection.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "Quarterly Fire Sprinkler Inspection: NFPA 25 Checklist",
+  "noindex": false
+ },
+ "/zenfire/blog/fm200-clean-agent-fire-suppression-system": {
+  "file": "zenfire__blog__fm200-clean-agent-fire-suppression-system.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "FM200 Clean Agent Fire Suppression System: How It Works",
+  "noindex": false
+ },
+ "/zenfire/blog/what-does-ahj-stand-for": {
+  "file": "zenfire__blog__what-does-ahj-stand-for.json",
+  "type": "post",
+  "modified": "2026-12-29T19:29:30+00:00",
+  "title": "What Does AHJ Stand For? A Guide for Fire Contractors",
   "noindex": false
  }
 }

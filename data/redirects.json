@@ -1062,12 +1062,6 @@
         "regex": false
     },
     {
-        "source": "/zenfire/blog/fire-hydrant-history",
-        "destination": "/zenfire/blog/why-fire-hydrant-system-works",
-        "permanent": true,
-        "regex": false
-    },
-    {
         "source": "/zenelectrical/blog/_wp_link_placeholder",
         "destination": "/zenelectrical/blog",
         "permanent": true,
