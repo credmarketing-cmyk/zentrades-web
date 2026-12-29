@@ -1072,5 +1072,95 @@
         "destination": "/zenfire/podcast",
         "permanent": true,
         "regex": false
+    },
+    {
+        "source": "/home",
+        "destination": "/",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zentrades-new-lp",
+        "destination": "/",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/vertical-lp",
+        "destination": "/zenfire",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zentrades-pricing",
+        "destination": "/pricing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/pricing-calculator-abel",
+        "destination": "/pricing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/features/estimates-proposals",
+        "destination": "/feature/estimate-proposals",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/feature/estimating-and-invoicing",
+        "destination": "/feature/invoicing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/invoicing-payments",
+        "destination": "/feature/invoicing",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/event",
+        "destination": "/events",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/eve",
+        "destination": "/events",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/upcoming-events",
+        "destination": "/events",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/previous-events",
+        "destination": "/events",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/checklistgrid",
+        "destination": "/zenfire/checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/checklist/checklist",
+        "destination": "/zenfire/checklist",
+        "permanent": true,
+        "regex": false
+    },
+    {
+        "source": "/zenfire/blog/fascinating-history-of-sprinklers-you-should-know",
+        "destination": "/zenfire/blog/history-of-fire-sprinklers",
+        "permanent": true,
+        "regex": false
     }
 ]

@@ -164,7 +164,7 @@ const GENERAL_FEATURES: [RegExp, string][] = [
   [/^project management$/, '/feature/project-management'],
   [/^inventory management$/, '/features/inventory-management'],
   [/^recurring inspections?$/, '/feature/recurring-inspection'],
-  [/^job costing$/, '/feature/estimating-and-invoicing'],
+  [/^job costing$/, '/feature/job-costing'],
 ];
 
 // Menu and footer labels that go to the redesigned pages (Redesign 26), on
