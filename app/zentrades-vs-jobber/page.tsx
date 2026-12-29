@@ -1,6 +1,5 @@
-import DesignPage from '@/components/DesignPage';
-import VsJobber from '@/components/redesign/VsJobber';
+import ComparisonPage from '@/components/ComparisonPage';
 
 export default function Page() {
-  return <DesignPage path="/zentrades-vs-jobber" vertical="/" Design={VsJobber} />;
+  return <ComparisonPage path="/zentrades-vs-jobber" />;
 }

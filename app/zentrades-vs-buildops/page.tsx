@@ -1,6 +1,5 @@
-import DesignPage from '@/components/DesignPage';
-import VsBuildOps from '@/components/redesign/VsBuildOps';
+import ComparisonPage from '@/components/ComparisonPage';
 
 export default function Page() {
-  return <DesignPage path="/zentrades-vs-buildops" vertical="/" Design={VsBuildOps} />;
+  return <ComparisonPage path="/zentrades-vs-buildops" />;
 }

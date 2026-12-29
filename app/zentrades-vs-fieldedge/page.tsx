@@ -1,6 +1,5 @@
-import DesignPage from '@/components/DesignPage';
-import VsFieldEdge from '@/components/redesign/VsFieldEdge';
+import ComparisonPage from '@/components/ComparisonPage';
 
 export default function Page() {
-  return <DesignPage path="/zentrades-vs-fieldedge" vertical="/" Design={VsFieldEdge} />;
+  return <ComparisonPage path="/zentrades-vs-fieldedge" />;
 }
