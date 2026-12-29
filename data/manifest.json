@@ -293,13 +293,6 @@
   "title": "Fire Alarm Inspection FAQs | ZenFire",
   "noindex": false
  },
- "/zentrades-new-lp": {
-  "file": "zentrades-new-lp.json",
-  "type": "page",
-  "modified": "2025-10-30T20:32:10+00:00",
-  "title": "One Platform for Every Trade | ZenTrades",
-  "noindex": false
- },
  "/zenfire/faq/fire-inspection-checklist": {
   "file": "zenfire__faq__fire-inspection-checklist.json",
   "type": "page",
@@ -937,25 +930,11 @@
   "title": "Book a Demo: ZenElectrical at WDEC",
   "noindex": false
  },
- "/features/estimates-proposals": {
-  "file": "features__estimates-proposals.json",
-  "type": "page",
-  "modified": "2024-12-12T09:59:28+00:00",
-  "title": "Estimates and Proposals Software | ZenTrades",
-  "noindex": false
- },
  "/zenfire/wdec/book-demo": {
   "file": "zenfire__wdec__book-demo.json",
   "type": "page",
   "modified": "2024-10-25T13:06:37+00:00",
   "title": "Book a Demo: ZenFire at WDEC",
-  "noindex": false
- },
- "/invoicing-payments": {
-  "file": "invoicing-payments.json",
-  "type": "page",
-  "modified": "2024-11-04T13:41:15+00:00",
-  "title": "Invoicing and Payments Software for Trades | ZenTrades",
   "noindex": false
  },
  "/zenelectrical/wdec": {
@@ -1220,7 +1199,7 @@
  "/zenfire/blog": {
   "file": "zenfire__blog.json",
   "type": "page",
-  "modified": "2026-12-29T19:29:30+00:00",
+  "modified": "2026-12-29T19:50:13+00:00",
   "title": "ZenFire Blog: Fire Protection and Inspection Tips",
   "noindex": false
  },
@@ -1252,13 +1231,6 @@
   "title": "AI Tools for Field Service Businesses | ZenTrades",
   "noindex": false
  },
- "/pricing-calculator-abel": {
-  "file": "pricing-calculator-abel.json",
-  "type": "page",
-  "modified": "2024-10-14T10:46:17+00:00",
-  "title": "Custom Pricing Calculator | ZenTrades",
-  "noindex": false
- },
  "/coming-soon": {
   "file": "coming-soon.json",
   "type": "page",
@@ -1278,13 +1250,6 @@
   "type": "page",
   "modified": "2025-03-17T17:14:18+00:00",
   "title": "Fire Protection Glossary: Terms A to Z | ZenFire",
-  "noindex": false
- },
- "/checklistgrid": {
-  "file": "checklistgrid.json",
-  "type": "page",
-  "modified": "2024-12-11T15:05:19+00:00",
-  "title": "Downloadable Fire Inspection Checklists | ZenFire",
   "noindex": false
  },
  "/zenelectrical/personalized-demo": {
@@ -1502,13 +1467,6 @@
   "type": "page",
   "modified": "2026-02-06T18:21:24+00:00",
   "title": "Privacy Policy | ZenTrades",
-  "noindex": false
- },
- "/feature/estimating-and-invoicing": {
-  "file": "feature__estimating-and-invoicing.json",
-  "type": "page",
-  "modified": "2025-03-31T21:59:13+00:00",
-  "title": "Estimating and Invoicing Software | ZenTrades",
   "noindex": false
  },
  "/feature/quickbooks-integration": {
@@ -2237,13 +2195,6 @@
   "type": "post",
   "modified": "2025-05-27T16:43:45+00:00",
   "title": "Smoke Detector History You Never Knew | ZenFire",
-  "noindex": false
- },
- "/zenfire/blog/fascinating-history-of-sprinklers-you-should-know": {
-  "file": "zenfire__blog__fascinating-history-of-sprinklers-you-should-know.json",
-  "type": "post",
-  "modified": "2025-05-27T16:17:36+00:00",
-  "title": "History of Fire Sprinklers You Should Know | ZenFire",
   "noindex": false
  },
  "/zenfire/blog/fire-department-inspection-or-fire-inspector-know-the-facts": {
@@ -3588,13 +3539,6 @@
   "type": "post",
   "modified": "2024-12-18T19:24:22+00:00",
   "title": "Fire Code Violations: What You Need to Know | ZenFire",
-  "noindex": false
- },
- "/zenfire/blog/history-of-fire-sprinklers": {
-  "file": "zenfire__blog__history-of-fire-sprinklers.json",
-  "type": "post",
-  "modified": "2024-11-19T16:45:31+00:00",
-  "title": "History of Fire Sprinklers | ZenFire",
   "noindex": false
  },
  "/zenfire/blog/stop-humidity-from-setting-off-fire-alarm": {
@@ -8847,13 +8791,6 @@
   "title": "Smoke Detector Functionality Checklist | ZenFire",
   "noindex": false
  },
- "/zenfire/checklist/checklist": {
-  "file": "zenfire__checklist__checklist.json",
-  "type": "post",
-  "modified": "2024-11-20T15:13:38+00:00",
-  "title": "Fire Safety Inspection Checklist | ZenFire",
-  "noindex": false
- },
  "/zenfire/blog/fire-alarm-certifications": {
   "file": "zenfire__blog__fire-alarm-certifications.json",
   "type": "post",
@@ -9211,53 +9148,11 @@
   "title": "Fire Marshal Duties Explained | ZenFire",
   "noindex": false
  },
- "/zentrades-pricing": {
-  "file": "zentrades-pricing.json",
-  "type": "page",
-  "modified": "2026-08-17T20:20:18+00:00",
-  "title": "Field Service Software Pricing | ZenTrades",
-  "noindex": false
- },
- "/event": {
-  "file": "event.json",
-  "type": "page",
-  "modified": "2025-07-01T01:47:12+00:00",
-  "title": "Find Trades Events and Conferences | ZenTrades",
-  "noindex": false
- },
- "/previous-events": {
-  "file": "previous-events.json",
-  "type": "page",
-  "modified": "2025-05-26T16:08:43+00:00",
-  "title": "Previous Events and Trade Shows | ZenTrades",
-  "noindex": false
- },
- "/upcoming-events": {
-  "file": "upcoming-events.json",
-  "type": "page",
-  "modified": "2025-05-26T18:05:16+00:00",
-  "title": "Upcoming Field Service Events | ZenTrades",
-  "noindex": false
- },
- "/vertical-lp": {
-  "file": "vertical-lp.json",
-  "type": "page",
-  "modified": "2025-07-16T20:51:37+00:00",
-  "title": "AI Fire Inspection Software for Fire Safety Pros",
-  "noindex": false
- },
  "/referral": {
   "file": "referral.json",
   "type": "page",
   "modified": "2025-03-06T12:25:12+00:00",
   "title": "Referral Program: Get 2 Free Months | ZenTrades",
-  "noindex": false
- },
- "/eve": {
-  "file": "eve.json",
-  "type": "page",
-  "modified": "2025-07-26T02:06:12+00:00",
-  "title": "ZenTrades Events: Meet Us at Trade Shows",
   "noindex": false
  },
  "/terms-and-conditions": {
@@ -9307,13 +9202,6 @@
   "type": "page",
   "modified": "2026-07-08T19:51:56+00:00",
   "title": "Book a Free Demo | ZenTrades Field Service Software",
-  "noindex": false
- },
- "/home": {
-  "file": "home.json",
-  "type": "page",
-  "modified": "2025-12-05T14:39:58+00:00",
-  "title": "AI Field Service Management Software | ZenTrades",
   "noindex": false
  },
  "/category/zenfire/checklist": {
@@ -11995,6 +11883,13 @@
   "type": "post",
   "modified": "2026-12-29T19:29:30+00:00",
   "title": "What Does AHJ Stand For? A Guide for Fire Contractors",
+  "noindex": false
+ },
+ "/zenfire/blog/history-of-fire-sprinklers": {
+  "file": "zenfire__blog__history-of-fire-sprinklers.json",
+  "type": "post",
+  "modified": "2026-12-29T19:50:13+00:00",
+  "title": "History of Fire Sprinklers: From da Vinci to NFPA 13",
   "noindex": false
  }
 }
